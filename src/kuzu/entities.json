@@ -5668,5 +5668,31 @@
         "owl manchester syntax"
       ]
     }
+  },
+  {
+    "filename": "Unifying Regulatory Compliance and Corporate Governance.txt",
+    "entities": {
+      "tag": [
+        "cypher",
+        "degree centrality",
+        "eu ai act",
+        "github",
+        "google colab",
+        "graph databases",
+        "iso 27001",
+        "jupyter notebook",
+        "natural language processing",
+        "neo4j",
+        "nist 800 series",
+        "nlp",
+        "owasp ai exchange",
+        "owasp top 10 for large language model applications",
+        "python",
+        "s3",
+        "sbom",
+        "spdx",
+        "yfiles"
+      ]
+    }
   }
 ]
