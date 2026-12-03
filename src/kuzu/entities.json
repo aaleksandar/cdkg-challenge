@@ -5694,5 +5694,56 @@
         "yfiles"
       ]
     }
+  },
+  {
+    "filename": "Taxonomy Design Best Practice for Knowledge Graphs.txt",
+    "entities": {
+      "tag": [
+        "knowledge graphs",
+        "data lake",
+        "data warehouse",
+        "graph database",
+        "triple store",
+        "labeled property graph",
+        "semantic search",
+        "rdf",
+        "rdf schema",
+        "owl",
+        "sparql",
+        "skos",
+        "naics",
+        "content management systems",
+        "digital asset management",
+        "linked data",
+        "machine learning",
+        "artificial intelligence",
+        "generative ai",
+        "large language models",
+        "retrieval augmented generation",
+        "natural language processing",
+        "text analytics",
+        "auto tagging",
+        "auto classification",
+        "faceted search",
+        "decision trees",
+        "marc",
+        "dublin core",
+        "zthes",
+        "iso 25964",
+        "ansi/niso",
+        "bartoc",
+        "eurovoc",
+        "integrated public services vocabulary",
+        "sharepoint",
+        "poolparty",
+        "vocbench",
+        "graphite",
+        "graphology",
+        "semaphore",
+        "topbraid edg",
+        "agrovoc",
+        "etl"
+      ]
+    }
   }
 ]
