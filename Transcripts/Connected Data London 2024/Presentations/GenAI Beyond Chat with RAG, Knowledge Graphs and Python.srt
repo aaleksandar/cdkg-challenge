@@ -1,0 +1,11256 @@
+1
+00:00:11,199 --> 00:00:17,100
+introduce myself. Um my name's Martin.
+
+2
+00:00:14,399 --> 00:00:19,899
+Um I am
+
+3
+00:00:17,100 --> 00:00:21,799
+I'm the technical technical curriculum
+
+4
+00:00:19,899 --> 00:00:23,399
+developer at the I was going to say I am
+
+5
+00:00:21,799 --> 00:00:24,799
+a technical curriculum developer but
+
+6
+00:00:23,399 --> 00:00:25,899
+there is only one.
+
+7
+00:00:24,799 --> 00:00:28,799
+So I'm
+
+8
+00:00:25,899 --> 00:00:30,799
+the technical curriculum developer at
+
+9
+00:00:28,799 --> 00:00:32,700
+makes me sound way more important
+
+10
+00:00:30,799 --> 00:00:35,599
+than I actually am.
+
+11
+00:00:32,700 --> 00:00:39,400
+Um but I work in developer relations at
+
+12
+00:00:35,599 --> 00:00:40,400
+Neo4j. Most of my job is creating
+
+13
+00:00:39,400 --> 00:00:42,099
+um
+
+14
+00:00:40,400 --> 00:00:43,000
+educational material.
+
+15
+00:00:42,099 --> 00:00:45,099
+Um
+
+16
+00:00:43,000 --> 00:00:46,900
+I am a
+
+17
+00:00:45,099 --> 00:00:48,400
+So
+
+18
+00:00:46,900 --> 00:00:50,200
+I always find it difficult to describe
+
+19
+00:00:48,400 --> 00:00:52,299
+what I do. So I'll try and describe what
+
+20
+00:00:50,200 --> 00:00:54,599
+I think it is people will relate to.
+
+21
+00:00:52,299 --> 00:00:57,099
+So like I think if I was a plumber
+
+22
+00:00:54,599 --> 00:00:58,400
+if I had a trade if I was a gas engineer
+
+23
+00:00:57,099 --> 00:00:59,900
+or whatever
+
+24
+00:00:58,400 --> 00:01:01,099
+software developer that's my that's the
+
+25
+00:00:59,900 --> 00:01:02,299
+thing that I do
+
+26
+00:01:01,099 --> 00:01:04,500
+but I've been doing
+
+27
+00:01:02,299 --> 00:01:05,900
+um education now for probably about 10
+
+28
+00:01:04,500 --> 00:01:06,699
+years.
+
+29
+00:01:05,900 --> 00:01:08,599
+Um
+
+30
+00:01:06,699 --> 00:01:10,699
+okay cool.
+
+31
+00:01:08,599 --> 00:01:12,800
+Should we talk about some stuff?
+
+32
+00:01:10,699 --> 00:01:12,800
+Yeah?
+
+33
+00:01:14,900 --> 00:01:17,000
+All right.
+
+34
+00:01:19,199 --> 00:01:22,099
+Some of this I'm going to have to
+
+35
+00:01:25,599 --> 00:01:28,199
+taller than I think.
+
+36
+00:01:30,199 --> 00:01:34,699
+All right? So you won't be able to see
+
+37
+00:01:31,500 --> 00:01:36,800
+my face or something. Anyway um so today
+
+38
+00:01:34,699 --> 00:01:36,800
+uh
+
+39
+00:01:37,199 --> 00:01:40,699
+a lot of
+
+40
+00:01:38,699 --> 00:01:42,300
+coding and a lot of and I'm going to be
+
+41
+00:01:40,699 --> 00:01:44,599
+doing live coding.
+
+42
+00:01:42,300 --> 00:01:45,400
+Um so
+
+43
+00:01:44,599 --> 00:01:47,099
+there's a very good chance this is going
+
+44
+00:01:45,400 --> 00:01:48,599
+to go wrong.
+
+45
+00:01:47,099 --> 00:01:50,300
+That's why we're all friends.
+
+46
+00:01:48,599 --> 00:01:51,599
+Right? We'll help each other through the
+
+47
+00:01:50,300 --> 00:01:53,000
+hard times.
+
+48
+00:01:51,599 --> 00:01:55,099
+We'll help each other through the syntax
+
+49
+00:01:53,000 --> 00:01:56,400
+errors and the things that don't work.
+
+50
+00:01:55,099 --> 00:01:57,900
+Um
+
+51
+00:01:56,400 --> 00:01:58,800
+we all good with that?
+
+52
+00:01:57,900 --> 00:02:00,792
+So
+
+53
+00:01:58,800 --> 00:02:03,692
+meet the eyes of somebody
+
+54
+00:02:00,792 --> 00:02:03,692
+because they're going to be your buddy.
+
+55
+00:02:05,992 --> 00:02:08,192
+Okay.
+
+56
+00:02:09,892 --> 00:02:13,092
+Be using uh we're going to be doing some
+
+57
+00:02:11,692 --> 00:02:15,592
+Python. We're going to be using uh
+
+58
+00:02:13,092 --> 00:02:16,992
+LangChain. We're going to be using
+
+59
+00:02:15,592 --> 00:02:17,692
+Neo4j.
+
+60
+00:02:16,992 --> 00:02:19,892
+Um
+
+61
+00:02:17,692 --> 00:02:21,292
+I work at Neo4j. Definitely be using
+
+62
+00:02:19,892 --> 00:02:23,092
+Neo4j.
+
+63
+00:02:21,292 --> 00:02:24,992
+Yeah.
+
+64
+00:02:23,092 --> 00:02:28,292
+Your graph database of choice. Uh
+
+65
+00:02:24,992 --> 00:02:30,692
+obviously Neo4j is the best one.
+
+66
+00:02:28,292 --> 00:02:31,592
+All right, lovely. Um
+
+67
+00:02:30,692 --> 00:02:33,292
+so
+
+68
+00:02:31,592 --> 00:02:35,292
+um
+
+69
+00:02:33,292 --> 00:02:37,192
+this master class I want
+
+70
+00:02:35,292 --> 00:02:39,292
+called GenAI beyond chat.
+
+71
+00:02:37,192 --> 00:02:41,892
+Um and uh let's just
+
+72
+00:02:39,292 --> 00:02:41,892
+fill some word
+
+73
+00:02:48,192 --> 00:02:51,892
+Oh
+
+74
+00:02:49,292 --> 00:02:51,892
+Is this better?
+
+75
+00:03:14,292 --> 00:03:17,157
+Hopefully.
+
+76
+00:03:15,492 --> 00:03:17,492
+Um you tell me.
+
+77
+00:03:17,157 --> 00:03:19,992
+[laughter]
+
+78
+00:03:17,492 --> 00:03:22,092
+>> Um can we just
+
+79
+00:03:19,992 --> 00:03:24,892
+Uh people online if you can hear us is
+
+80
+00:03:22,092 --> 00:03:27,092
+that is the mic is the uh audio better
+
+81
+00:03:24,892 --> 00:03:27,092
+now?
+
+82
+00:03:27,292 --> 00:03:30,092
+>> That's better. Okay. So if I speak
+
+83
+00:03:28,592 --> 00:03:30,592
+through my laptop is that okay?
+
+84
+00:03:30,092 --> 00:03:31,492
+>> so yeah.
+
+85
+00:03:30,592 --> 00:03:31,892
+>> Yeah?
+
+86
+00:03:31,492 --> 00:03:32,892
+All right.
+
+87
+00:03:31,892 --> 00:03:34,192
+>> Yeah, much better now. Great.
+
+88
+00:03:32,892 --> 00:03:36,692
+>> All right.
+
+89
+00:03:34,192 --> 00:03:38,792
+I will do my best to sit down and um
+
+90
+00:03:36,692 --> 00:03:41,192
+That's okay. All right. So anyway
+
+91
+00:03:38,792 --> 00:03:43,392
+um when I talk about GenAI let's just
+
+92
+00:03:41,192 --> 00:03:46,592
+kind of fill some terms in. I mean
+
+93
+00:03:43,392 --> 00:03:48,192
+generative AI. So I mean um artificial
+
+94
+00:03:46,592 --> 00:03:50,692
+intelligence models that could generate
+
+95
+00:03:48,192 --> 00:03:51,692
+new content. Yeah. And particularly what
+
+96
+00:03:50,692 --> 00:03:55,292
+we're going to be talking about in this
+
+97
+00:03:51,692 --> 00:03:56,992
+session is text generating GenAI models.
+
+98
+00:03:55,292 --> 00:03:58,792
+Um I'm going to do my best to kind of
+
+99
+00:03:56,992 --> 00:04:00,292
+like bring everybody up to a certain
+
+100
+00:03:58,792 --> 00:04:02,194
+level. Now that might means that I go
+
+101
+00:04:00,292 --> 00:04:03,894
+repeat things you already know. you
+
+102
+00:04:02,194 --> 00:04:04,972
+know just
+
+103
+00:04:03,894 --> 00:04:06,294
+enjoy it.
+
+104
+00:04:04,972 --> 00:04:07,094
+[laughter]
+
+105
+00:04:06,294 --> 00:04:08,494
+Um,
+
+106
+00:04:07,094 --> 00:04:10,094
+so yeah, that's what that's why I mean.
+
+107
+00:04:08,494 --> 00:04:11,594
+And when I mean beyond chat, what I
+
+108
+00:04:10,094 --> 00:04:15,194
+really mean for this particular session
+
+109
+00:04:11,594 --> 00:04:16,894
+is making LLMs make sense.
+
+110
+00:04:15,194 --> 00:04:17,993
+That's what I mean. All right.
+
+111
+00:04:16,894 --> 00:04:19,294
+Um,
+
+112
+00:04:17,993 --> 00:04:21,294
+because like, you know, they're not
+
+113
+00:04:19,294 --> 00:04:22,594
+perfect. And I
+
+114
+00:04:21,294 --> 00:04:24,494
+I have
+
+115
+00:04:22,594 --> 00:04:27,594
+been in a situation so many times
+
+116
+00:04:24,494 --> 00:04:29,394
+recently where somebody has said to me,
+
+117
+00:04:27,594 --> 00:04:31,094
+because I've got a problem normally,
+
+118
+00:04:29,394 --> 00:04:33,094
+like chat GPT, dude, you know, that's
+
+119
+00:04:31,094 --> 00:04:34,494
+the thing that's going to help you.
+
+120
+00:04:33,094 --> 00:04:37,294
+Yeah.
+
+121
+00:04:34,494 --> 00:04:38,594
+And but you end up invariably like what?
+
+122
+00:04:37,294 --> 00:04:39,294
+Uh no.
+
+123
+00:04:38,594 --> 00:04:40,794
+You
+
+124
+00:04:39,294 --> 00:04:42,694
+That's That's just wrong, right? It
+
+125
+00:04:40,794 --> 00:04:43,894
+doesn't make sense, right? It's wrong.
+
+126
+00:04:42,694 --> 00:04:45,694
+Um, so we're going to have a look at
+
+127
+00:04:43,894 --> 00:04:47,094
+some of some of those issues and how we
+
+128
+00:04:45,694 --> 00:04:48,094
+might resolve them. And we're going to
+
+129
+00:04:47,094 --> 00:04:49,694
+um
+
+130
+00:04:48,094 --> 00:04:51,694
+uh look at creating knowledge graphs
+
+131
+00:04:49,694 --> 00:04:53,094
+using Python uh to help us support that
+
+132
+00:04:51,694 --> 00:04:54,894
+and using vector indexing. But we'll get
+
+133
+00:04:53,094 --> 00:04:56,794
+on to all that. All right. So let's just
+
+134
+00:04:54,894 --> 00:04:58,294
+do a demo. Again, I'm going to take this
+
+135
+00:04:56,794 --> 00:05:00,594
+right back to basics.
+
+136
+00:04:58,294 --> 00:05:03,094
+I want everybody to uh start off on the
+
+137
+00:05:00,594 --> 00:05:05,094
+same same page. All right. So
+
+138
+00:05:03,094 --> 00:05:08,894
+um this is uh
+
+139
+00:05:05,094 --> 00:05:11,294
+OpenAI's playground, right? Um,
+
+140
+00:05:08,894 --> 00:05:12,594
+uh it is a way by by which you can send
+
+141
+00:05:11,294 --> 00:05:14,494
+messages to
+
+142
+00:05:12,594 --> 00:05:15,794
+the LLM and get responses back. That's
+
+143
+00:05:14,494 --> 00:05:17,694
+it. Um,
+
+144
+00:05:15,794 --> 00:05:19,494
+um so
+
+145
+00:05:17,694 --> 00:05:21,694
+has anybody ever done this?
+
+146
+00:05:19,494 --> 00:05:23,894
+Like just out of fun just sent to an LLM
+
+147
+00:05:21,694 --> 00:05:25,394
+like what's the weather?
+
+148
+00:05:23,894 --> 00:05:26,694
+And you get back like sorry is an
+
+149
+00:05:25,394 --> 00:05:28,794
+artificial intelligence
+
+150
+00:05:26,694 --> 00:05:31,594
+I don't have access to real-time data.
+
+151
+00:05:28,794 --> 00:05:34,294
+And like fundamentally this very simple
+
+152
+00:05:31,594 --> 00:05:36,694
+question or very simple prompt response
+
+153
+00:05:34,294 --> 00:05:38,894
+describes two significant issues. The
+
+154
+00:05:36,694 --> 00:05:40,994
+first one is is it doesn't have access
+
+155
+00:05:38,894 --> 00:05:43,194
+to real-time data. I mean actually I'm
+
+156
+00:05:40,994 --> 00:05:46,094
+using GPT 4. Doesn't have access to data
+
+157
+00:05:43,194 --> 00:05:48,194
+past about I think it's September 2022.
+
+158
+00:05:46,094 --> 00:05:50,594
+It's always out of date. The instant it
+
+159
+00:05:48,194 --> 00:05:52,294
+is created it is out of date.
+
+160
+00:05:50,594 --> 00:05:53,594
+So yeah, it doesn't have access to real
+
+161
+00:05:52,294 --> 00:05:55,694
+real-time data
+
+162
+00:05:53,594 --> 00:05:57,694
+or in this case data that was
+
+163
+00:05:55,694 --> 00:05:59,794
+less than two years old.
+
+164
+00:05:57,694 --> 00:06:01,894
+Um, but it's not just real-time data or
+
+165
+00:05:59,794 --> 00:06:03,894
+recent data. It also only has access to
+
+166
+00:06:01,894 --> 00:06:05,695
+public data unless you give it access to
+
+167
+00:06:03,894 --> 00:06:07,195
+access to data.
+
+168
+00:06:05,695 --> 00:06:08,695
+You like that? Yeah.
+
+169
+00:06:07,195 --> 00:06:11,495
+Um,
+
+170
+00:06:08,695 --> 00:06:11,495
+okay cool.
+
+171
+00:06:12,295 --> 00:06:17,195
+The
+
+172
+00:06:13,095 --> 00:06:19,495
+other thing that's sort of wrong here is
+
+173
+00:06:17,195 --> 00:06:21,895
+I want to show you something. So I've
+
+174
+00:06:19,495 --> 00:06:23,995
+created a preset here.
+
+175
+00:06:21,895 --> 00:06:26,195
+So
+
+176
+00:06:23,995 --> 00:06:26,195
+um
+
+177
+00:06:27,295 --> 00:06:30,795
+so every time I send a message to this
+
+178
+00:06:29,195 --> 00:06:32,395
+LLM, I'm going to include a system
+
+179
+00:06:30,795 --> 00:06:34,995
+prompt. Basically it's just a
+
+180
+00:06:32,395 --> 00:06:36,295
+in fact let's copy that. We'll clear it.
+
+181
+00:06:34,995 --> 00:06:37,595
+We'll do
+
+182
+00:06:36,295 --> 00:06:39,695
+uh
+
+183
+00:06:37,595 --> 00:06:39,695
+oh
+
+184
+00:06:41,495 --> 00:06:45,195
+If I enter a message it says you're a
+
+185
+00:06:43,295 --> 00:06:46,595
+surfer dude having a conversation about
+
+186
+00:06:45,195 --> 00:06:48,295
+surf conditions on the beach. Respond
+
+187
+00:06:46,595 --> 00:06:51,395
+using surfer slang.
+
+188
+00:06:48,295 --> 00:06:51,395
+And I ask it what's the weather.
+
+189
+00:06:51,995 --> 00:06:54,595
+You have done this.
+
+190
+00:06:55,395 --> 00:06:59,895
+All right, it's totally glassy out there
+
+191
+00:06:57,695 --> 00:07:01,895
+dude, right? Uh sun's out. There's a
+
+192
+00:06:59,895 --> 00:07:03,295
+real sweet offshore wind. Okay, so it's
+
+193
+00:07:01,895 --> 00:07:05,095
+responded in a way that's sort of
+
+194
+00:07:03,295 --> 00:07:09,195
+slightly quirky, but it's also responded
+
+195
+00:07:05,095 --> 00:07:10,695
+in a way that is absolutely incorrect.
+
+196
+00:07:09,195 --> 00:07:13,095
+It is
+
+197
+00:07:10,695 --> 00:07:14,195
+not based in fact, right?
+
+198
+00:07:13,095 --> 00:07:15,695
+It's not sunny out there. I don't know
+
+199
+00:07:14,195 --> 00:07:17,495
+if you've been outside recently. It is
+
+200
+00:07:15,695 --> 00:07:21,095
+horrible right?
+
+201
+00:07:17,495 --> 00:07:21,095
+It is not sunny out there. Um
+
+202
+00:07:21,895 --> 00:07:25,195
+it's made this up, right?
+
+203
+00:07:23,440 --> 00:07:26,995
+[laughter] Yeah, it's absolutely made
+
+204
+00:07:25,195 --> 00:07:29,495
+made this up. Um and the reason it's
+
+205
+00:07:26,995 --> 00:07:31,695
+made made this up is you know like
+
+206
+00:07:29,495 --> 00:07:34,295
+fundamentally
+
+207
+00:07:31,695 --> 00:07:36,695
+large language models, generative
+
+208
+00:07:34,295 --> 00:07:38,895
+generative AI models that create text
+
+209
+00:07:36,695 --> 00:07:41,495
+aren't thinking, right? You know they
+
+210
+00:07:38,895 --> 00:07:42,495
+are filling in the rest of a sentence.
+
+211
+00:07:41,495 --> 00:07:44,295
+And that's what this has done. I have
+
+212
+00:07:42,495 --> 00:07:45,795
+given it a more sophisticated sentence
+
+213
+00:07:44,295 --> 00:07:48,295
+and it's filled the gap for me.
+
+214
+00:07:45,795 --> 00:07:49,895
+Yeah, but it's made it up, right?
+
+215
+00:07:48,295 --> 00:07:53,695
+Um
+
+216
+00:07:49,895 --> 00:07:54,995
+so all right. Like so
+
+217
+00:07:53,695 --> 00:07:56,795
+and if we don't know this is this is
+
+218
+00:07:54,995 --> 00:07:59,895
+known as a hallucination, right? It is
+
+219
+00:07:56,795 --> 00:08:01,795
+something that is presented as fact, but
+
+220
+00:07:59,895 --> 00:08:03,295
+it's wrong, right? But it you you know
+
+221
+00:08:01,795 --> 00:08:04,295
+for all intents and purposes thinks it's
+
+222
+00:08:03,295 --> 00:08:06,295
+right.
+
+223
+00:08:04,295 --> 00:08:08,497
+Um and it's because they are
+
+224
+00:08:06,295 --> 00:08:12,297
+designed to generate human-like text.
+
+225
+00:08:08,497 --> 00:08:14,797
+They are not designed to generate facts.
+
+226
+00:08:12,297 --> 00:08:16,297
+Yeah, human-like text, right?
+
+227
+00:08:14,797 --> 00:08:18,197
+Cool. So,
+
+228
+00:08:16,297 --> 00:08:20,497
+let's so like
+
+229
+00:08:18,197 --> 00:08:21,897
+let's think about how we fix that.
+
+230
+00:08:20,497 --> 00:08:24,397
+So,
+
+231
+00:08:21,897 --> 00:08:27,297
+um I was I kind of briefly showed these
+
+232
+00:08:24,397 --> 00:08:28,897
+um these system messages. All sys system
+
+233
+00:08:27,297 --> 00:08:30,397
+messages is every time it sends a
+
+234
+00:08:28,897 --> 00:08:32,297
+prompt, it'll include the system message
+
+235
+00:08:30,397 --> 00:08:33,697
+at the start of the prompt, right?
+
+236
+00:08:32,297 --> 00:08:35,597
+Um
+
+237
+00:08:33,697 --> 00:08:37,197
+so
+
+238
+00:08:35,597 --> 00:08:39,697
+I'm going to I'm going to do this.
+
+239
+00:08:37,197 --> 00:08:41,396
+What's the current weather? Is uh
+
+240
+00:08:39,697 --> 00:08:42,896
+windy,
+
+241
+00:08:41,396 --> 00:08:43,997
+raining,
+
+242
+00:08:42,896 --> 00:08:44,997
+cold.
+
+243
+00:08:43,997 --> 00:08:47,197
+And I asked the same thing. What's the
+
+244
+00:08:44,997 --> 00:08:47,197
+weather?
+
+245
+00:08:47,797 --> 00:08:49,997
+Right?
+
+246
+00:08:52,797 --> 00:08:56,397
+So, I get a different response back,
+
+247
+00:08:54,897 --> 00:08:57,897
+right? Like
+
+248
+00:08:56,397 --> 00:09:00,197
+it's like totally gnarly out there. The
+
+249
+00:08:57,897 --> 00:09:01,597
+wind's ripping, right?
+
+250
+00:09:00,197 --> 00:09:02,397
+Um I'm guessing that means it's windy,
+
+251
+00:09:01,597 --> 00:09:03,897
+right?
+
+252
+00:09:02,397 --> 00:09:05,697
+Uh the sky's crying buckets. It's
+
+253
+00:09:03,897 --> 00:09:07,997
+raining a lot, right? And it's chillier
+
+254
+00:09:05,697 --> 00:09:09,597
+than a penguin's toes, right? It's cold,
+
+255
+00:09:07,997 --> 00:09:11,397
+right? It has generated something,
+
+256
+00:09:09,597 --> 00:09:13,397
+right? Which has followed the prompt
+
+257
+00:09:11,397 --> 00:09:15,197
+that I gave it, but it is grounded in
+
+258
+00:09:13,397 --> 00:09:16,897
+fact, well based on the fact that I've
+
+259
+00:09:15,197 --> 00:09:19,097
+given it, which is it's windy and
+
+260
+00:09:16,897 --> 00:09:20,197
+raining and it's cold outside, right?
+
+261
+00:09:19,097 --> 00:09:22,097
+Um
+
+262
+00:09:20,197 --> 00:09:23,897
+and you know, I can extend that to say
+
+263
+00:09:22,097 --> 00:09:25,797
+okay, well actually
+
+264
+00:09:23,897 --> 00:09:27,197
+let's extend that. So,
+
+265
+00:09:25,797 --> 00:09:28,997
+I've now got a system message that says
+
+266
+00:09:27,197 --> 00:09:30,997
+the same thing. You're a surfer dude, um
+
+267
+00:09:28,997 --> 00:09:34,397
+but I've got you know a piece of JSON
+
+268
+00:09:30,997 --> 00:09:35,797
+data, which where I've got surf reports.
+
+269
+00:09:34,397 --> 00:09:38,297
+You know, so I could say you know what's
+
+270
+00:09:35,797 --> 00:09:38,297
+happening
+
+271
+00:09:38,697 --> 00:09:42,297
+at Fistral? Anyone know what Fistral's
+
+272
+00:09:40,497 --> 00:09:45,297
+is?
+
+273
+00:09:42,297 --> 00:09:46,397
+Hopefully some of you know.
+
+274
+00:09:45,297 --> 00:09:48,097
+Now, I can say like what's happening at
+
+275
+00:09:46,397 --> 00:09:49,897
+Fistral. Fistral's firing. We've got
+
+276
+00:09:48,097 --> 00:09:51,297
+some gnarly 6-ft waves, offshore winds,
+
+277
+00:09:49,897 --> 00:09:53,497
+right? Again, it's
+
+278
+00:09:51,297 --> 00:09:54,397
+it's used the information that I gave
+
+279
+00:09:53,497 --> 00:09:55,997
+it right?
+
+280
+00:09:54,397 --> 00:09:58,597
+It's used the information that I give
+
+281
+00:09:55,997 --> 00:10:01,197
+that I gave it to uh create something
+
+282
+00:09:58,597 --> 00:10:02,597
+that is based in fact, right? All right.
+
+283
+00:10:01,197 --> 00:10:04,997
+Cool.
+
+284
+00:10:02,597 --> 00:10:04,997
+Um
+
+285
+00:10:07,697 --> 00:10:12,798
+uh like do people have people understand
+
+286
+00:10:10,197 --> 00:10:13,798
+and heard the word RAG?
+
+287
+00:10:12,798 --> 00:10:16,298
+Yeah?
+
+288
+00:10:13,798 --> 00:10:17,098
+Okay, so retrieval augmented generation.
+
+289
+00:10:16,298 --> 00:10:18,798
+Um
+
+290
+00:10:17,098 --> 00:10:19,898
+that is what I've just done.
+
+291
+00:10:18,798 --> 00:10:22,698
+Right? And let's talk about how that
+
+292
+00:10:19,898 --> 00:10:24,898
+works and what what it happens. Like um
+
+293
+00:10:22,698 --> 00:10:26,098
+I kind of don't like RAG. I much prefer
+
+294
+00:10:24,898 --> 00:10:29,098
+GAR,
+
+295
+00:10:26,098 --> 00:10:30,498
+right? Uh because actually if we think
+
+296
+00:10:29,098 --> 00:10:32,298
+about what we're doing here, we are
+
+297
+00:10:30,498 --> 00:10:33,798
+instructing an LLM to generate some
+
+298
+00:10:32,298 --> 00:10:35,398
+text. In this case, what's the weather
+
+299
+00:10:33,798 --> 00:10:36,298
+or what's the conditions of a beach,
+
+300
+00:10:35,398 --> 00:10:38,598
+right?
+
+301
+00:10:36,298 --> 00:10:40,898
+Um that has been augmented or improved.
+
+302
+00:10:38,598 --> 00:10:42,598
+So I gave it a piece of data that it
+
+303
+00:10:40,898 --> 00:10:44,198
+could create something that was more
+
+304
+00:10:42,598 --> 00:10:46,498
+factually based. Yeah? I gave it that
+
+305
+00:10:44,198 --> 00:10:48,498
+piece of JSON um by the retrieval of
+
+306
+00:10:46,498 --> 00:10:50,598
+additional information. I put it inside
+
+307
+00:10:48,498 --> 00:10:52,698
+the the prompt, but I could easily have
+
+308
+00:10:50,598 --> 00:10:57,098
+gained that from an API or any other
+
+309
+00:10:52,698 --> 00:10:58,898
+mechanism that was available to me.
+
+310
+00:10:57,098 --> 00:11:00,498
+Okay so
+
+311
+00:10:58,898 --> 00:11:02,098
+but there's a really kind of interesting
+
+312
+00:11:00,498 --> 00:11:04,798
+question here which is
+
+313
+00:11:02,098 --> 00:11:06,198
+using my very simple example of a surfer
+
+314
+00:11:04,798 --> 00:11:08,298
+dude who's responding about the
+
+315
+00:11:06,198 --> 00:11:10,498
+conditions on the beach, what data
+
+316
+00:11:08,298 --> 00:11:12,098
+should I include?
+
+317
+00:11:10,498 --> 00:11:13,998
+I can't include
+
+318
+00:11:12,098 --> 00:11:16,198
+all of the surf conditions for all of
+
+319
+00:11:13,998 --> 00:11:18,998
+the beaches in the world.
+
+320
+00:11:16,198 --> 00:11:20,798
+Yeah? How do I understand what data
+
+321
+00:11:18,998 --> 00:11:23,498
+should I include?
+
+322
+00:11:20,798 --> 00:11:25,498
+Um and it's it's a difficult question.
+
+323
+00:11:23,498 --> 00:11:27,398
+But ultimately that's what it boils down
+
+324
+00:11:25,498 --> 00:11:28,498
+to is how do I determine, you know,
+
+325
+00:11:27,398 --> 00:11:29,698
+based on the question I've been
+
+326
+00:11:28,498 --> 00:11:32,298
+answered, based on the information I
+
+327
+00:11:29,698 --> 00:11:35,898
+know about about about my user,
+
+328
+00:11:32,298 --> 00:11:37,098
+what data do I should I include?
+
+329
+00:11:35,898 --> 00:11:37,898
+Cool.
+
+330
+00:11:37,098 --> 00:11:40,998
+All right.
+
+331
+00:11:37,898 --> 00:11:42,698
+So that is my pre-ramble to the stuff we
+
+332
+00:11:40,998 --> 00:11:43,998
+are going to do today.
+
+333
+00:11:42,698 --> 00:11:45,398
+Uh and we are going to look to try and
+
+334
+00:11:43,998 --> 00:11:48,298
+answer that question
+
+335
+00:11:45,398 --> 00:11:50,298
+of what data should you include?
+
+336
+00:11:48,298 --> 00:11:51,498
+All right. So uh you know, you're going
+
+337
+00:11:50,298 --> 00:11:53,298
+to learn about knowledge graphs and
+
+338
+00:11:51,498 --> 00:11:55,298
+about RAG and about how they can support
+
+339
+00:11:53,298 --> 00:11:56,098
+your GenAI projects.
+
+340
+00:11:55,298 --> 00:11:57,498
+Right?
+
+341
+00:11:56,098 --> 00:11:59,098
+Uh we're going to use vector indexes.
+
+342
+00:11:57,498 --> 00:12:02,698
+We're using embeddings in the We're
+
+343
+00:11:59,098 --> 00:12:05,898
+using Python, LangChain, stuff. Yeah? Uh
+
+344
+00:12:02,698 --> 00:12:08,198
+to explore that concept of how do I make
+
+345
+00:12:05,898 --> 00:12:11,298
+my responses better and what data do I
+
+346
+00:12:08,198 --> 00:12:13,098
+include in order to make them better?
+
+347
+00:12:11,298 --> 00:12:15,499
+All right.
+
+348
+00:12:13,098 --> 00:12:17,099
+So I just want to start with a question
+
+349
+00:12:15,499 --> 00:12:18,799
+like right?
+
+350
+00:12:17,099 --> 00:12:20,599
+How comfortable do we all feel about we
+
+351
+00:12:18,799 --> 00:12:21,699
+know what a graph is?
+
+352
+00:12:20,599 --> 00:12:23,399
+So I don't mean these, I don't mean
+
+353
+00:12:21,699 --> 00:12:25,899
+charts right?
+
+354
+00:12:23,399 --> 00:12:27,299
+I mean a graph.
+
+355
+00:12:25,899 --> 00:12:28,799
+Um I'm going to
+
+356
+00:12:27,299 --> 00:12:29,899
+um I'm going to pose it another way
+
+357
+00:12:28,799 --> 00:12:32,399
+which is
+
+358
+00:12:29,899 --> 00:12:32,399
+um
+
+359
+00:12:32,499 --> 00:12:36,199
+we're going to use Neo4j.
+
+360
+00:12:34,799 --> 00:12:38,399
+Would it be helpful and I'm going to
+
+361
+00:12:36,199 --> 00:12:40,599
+gauge the sort of the look of people in
+
+362
+00:12:38,399 --> 00:12:42,999
+the room, would it be helpful for me to
+
+363
+00:12:40,599 --> 00:12:47,099
+give a five minute introduction to what
+
+364
+00:12:42,999 --> 00:12:48,999
+is Neo4j as a graph database?
+
+365
+00:12:47,099 --> 00:12:50,099
+There's nodding. Okay, should we do
+
+366
+00:12:48,999 --> 00:12:50,899
+that?
+
+367
+00:12:50,099 --> 00:12:52,999
+No.
+
+368
+00:12:50,899 --> 00:12:54,499
+Ah we got one saying no and about five
+
+369
+00:12:52,999 --> 00:12:56,399
+saying yes.
+
+370
+00:12:54,499 --> 00:12:58,799
+Yeah yeah so we'll do it okay. All right
+
+371
+00:12:56,399 --> 00:12:59,799
+all right so
+
+372
+00:12:58,799 --> 00:13:02,899
+okay
+
+373
+00:12:59,799 --> 00:13:02,899
+let's have a quick look at it. So
+
+374
+00:13:03,199 --> 00:13:07,299
+Neo4j is a graph database is other graph
+
+375
+00:13:05,499 --> 00:13:08,099
+databases are available Neo4j is the
+
+376
+00:13:07,299 --> 00:13:11,399
+best
+
+377
+00:13:08,099 --> 00:13:12,999
+right? Um so Neo4j stores its data as a
+
+378
+00:13:11,399 --> 00:13:16,199
+graph right? So we're going to have a
+
+379
+00:13:12,999 --> 00:13:18,199
+quick look at uh how Neo4j stores data
+
+380
+00:13:16,199 --> 00:13:20,199
+and we're going to have uh a look at
+
+381
+00:13:18,199 --> 00:13:21,499
+very quickly at cipher
+
+382
+00:13:20,199 --> 00:13:22,899
+because
+
+383
+00:13:21,499 --> 00:13:25,199
+uh I think it will help you with a kind
+
+384
+00:13:22,899 --> 00:13:26,499
+of to to progress the workshop. All
+
+385
+00:13:25,199 --> 00:13:29,299
+right.
+
+386
+00:13:26,499 --> 00:13:29,299
+So um
+
+387
+00:13:29,499 --> 00:13:33,899
+this is a database of movies.
+
+388
+00:13:33,999 --> 00:13:36,199
+Uh
+
+389
+00:13:36,299 --> 00:13:41,199
+so if we if we scroll in we can see that
+
+390
+00:13:39,099 --> 00:13:42,999
+there are nodes, there are nodes within
+
+391
+00:13:41,199 --> 00:13:46,099
+this database that represent movies. So
+
+392
+00:13:42,999 --> 00:13:48,799
+there is a a node for the movie Balto.
+
+393
+00:13:46,099 --> 00:13:48,799
+We can see
+
+394
+00:13:48,999 --> 00:13:51,699
+what's going
+
+395
+00:13:49,999 --> 00:13:53,099
+uh hang on.
+
+396
+00:13:51,699 --> 00:13:54,999
+So I lost my mouse for a second. Uh
+
+397
+00:13:53,099 --> 00:13:56,499
+there is a there is a movie there is a
+
+398
+00:13:54,999 --> 00:13:58,099
+node here that represents the movie
+
+399
+00:13:56,499 --> 00:14:00,499
+Balto. We know it's a movie because it
+
+400
+00:13:58,099 --> 00:14:04,299
+has a movie label. Yeah uh nodes have
+
+401
+00:14:00,499 --> 00:14:06,099
+labels um and nodes have properties.
+
+402
+00:14:04,299 --> 00:14:08,099
+And in this case the properties against
+
+403
+00:14:06,099 --> 00:14:10,599
+the movie are things like its title,
+
+404
+00:14:08,099 --> 00:14:12,599
+when it was released uh and loads of
+
+405
+00:14:10,599 --> 00:14:15,401
+other things its plot um and all sorts
+
+406
+00:14:12,599 --> 00:14:16,101
+of other IDs that that might be useful.
+
+407
+00:14:15,401 --> 00:14:18,801
+Um,
+
+408
+00:14:16,101 --> 00:14:21,001
+this database also contains uh
+
+409
+00:14:18,801 --> 00:14:23,101
+actors and people. Um,
+
+410
+00:14:21,001 --> 00:14:26,401
+so for example,
+
+411
+00:14:23,101 --> 00:14:28,501
+here are other nodes that
+
+412
+00:14:26,401 --> 00:14:30,801
+so this is for who's this?
+
+413
+00:14:28,501 --> 00:14:32,501
+This is an an
+
+414
+00:14:30,801 --> 00:14:35,301
+uh an actor called Eric Campbell who
+
+415
+00:14:32,501 --> 00:14:36,101
+died in 1917. Not particularly relevant.
+
+416
+00:14:35,301 --> 00:14:37,701
+All right, let's find somebody else in
+
+417
+00:14:36,101 --> 00:14:38,601
+1954 we can
+
+418
+00:14:37,701 --> 00:14:40,901
+Um,
+
+419
+00:14:38,601 --> 00:14:43,501
+but it's it is a graph that contains
+
+420
+00:14:40,901 --> 00:14:44,901
+nodes, nodes are stored against data uh
+
+421
+00:14:43,501 --> 00:14:46,501
+and
+
+422
+00:14:44,901 --> 00:14:48,601
+nodes can have relationships to other
+
+423
+00:14:46,501 --> 00:14:51,601
+nodes. So if we expand the relationships
+
+424
+00:14:48,601 --> 00:14:54,501
+from this node, we find that this actor,
+
+425
+00:14:51,601 --> 00:14:54,501
+whoever he is,
+
+426
+00:14:55,101 --> 00:14:57,601
+Um,
+
+427
+00:14:55,901 --> 00:14:59,701
+he has an acted in relationship. There
+
+428
+00:14:57,601 --> 00:15:03,301
+is a a relationship between Francois
+
+429
+00:14:59,701 --> 00:15:05,501
+Lamint and the movie
+
+430
+00:15:03,301 --> 00:15:08,001
+Trip to the Moon.
+
+431
+00:15:05,501 --> 00:15:09,801
+All cool. So yeah, data is stored
+
+432
+00:15:08,001 --> 00:15:12,001
+against movie, against nodes and
+
+433
+00:15:09,801 --> 00:15:14,301
+relationships. And and if we look at the
+
+434
+00:15:12,001 --> 00:15:16,201
+relationship between
+
+435
+00:15:14,301 --> 00:15:17,901
+uh the actor node and the movie node, we
+
+436
+00:15:16,201 --> 00:15:20,301
+can see that there is a property which
+
+437
+00:15:17,901 --> 00:15:23,501
+tells us the role that this person
+
+438
+00:15:20,301 --> 00:15:23,501
+played on that movie. All right.
+
+439
+00:15:25,501 --> 00:15:29,801
+As I've been sort of clicking around uh
+
+440
+00:15:28,101 --> 00:15:34,101
+this has appeared at the top. This is
+
+441
+00:15:29,801 --> 00:15:34,101
+cipher. Cipher's query language. Um,
+
+442
+00:15:34,901 --> 00:15:38,201
+and I can use this query language to
+
+443
+00:15:36,501 --> 00:15:41,501
+interrogate the graph.
+
+444
+00:15:38,201 --> 00:15:41,501
+So for example,
+
+445
+00:15:47,401 --> 00:15:51,801
+here is a piece of cipher that finds a
+
+446
+00:15:50,101 --> 00:15:54,501
+node. We know it's a node because it's
+
+447
+00:15:51,801 --> 00:15:56,401
+got round brackets, right? Uh
+
+448
+00:15:54,501 --> 00:15:58,801
+that has a person label,
+
+449
+00:15:56,401 --> 00:16:01,201
+that has a name property equal to Keanu
+
+450
+00:15:58,801 --> 00:16:03,801
+Reeves. And if I run it, I should get
+
+451
+00:16:01,201 --> 00:16:04,601
+one node back, which is the node Keanu
+
+452
+00:16:03,801 --> 00:16:05,601
+Reeves.
+
+453
+00:16:04,601 --> 00:16:06,601
+Yeah.
+
+454
+00:16:05,601 --> 00:16:08,201
+All good.
+
+455
+00:16:06,601 --> 00:16:10,501
+Um,
+
+456
+00:16:08,201 --> 00:16:12,101
+I can extend that cipher to say, okay,
+
+457
+00:16:10,501 --> 00:16:15,101
+well, we'll do the same thing. I'm going
+
+458
+00:16:12,101 --> 00:16:16,501
+to match a node. Who's the node?
+
+459
+00:16:15,101 --> 00:16:18,902
+The node that has a person label that
+
+460
+00:16:16,501 --> 00:16:20,102
+has a name property equal to Reeves. And
+
+461
+00:16:18,902 --> 00:16:21,702
+I'm going to use the acted in
+
+462
+00:16:20,102 --> 00:16:24,202
+relationship.
+
+463
+00:16:21,702 --> 00:16:25,902
+In this case, we can see
+
+464
+00:16:24,202 --> 00:16:27,302
+it's a relationship defined by In fact,
+
+465
+00:16:25,902 --> 00:16:29,102
+it's got square brackets and a little
+
+466
+00:16:27,302 --> 00:16:30,402
+arrow, you know, it's
+
+467
+00:16:29,102 --> 00:16:32,102
+a dash and
+
+468
+00:16:30,402 --> 00:16:34,302
+and a chevron
+
+469
+00:16:32,102 --> 00:16:36,502
+or greater than the equal sign, uh and
+
+470
+00:16:34,302 --> 00:16:38,202
+two other movie nodes. So this will
+
+471
+00:16:36,502 --> 00:16:39,802
+match
+
+472
+00:16:38,202 --> 00:16:41,602
+a person node with the name Keanu Reeves
+
+473
+00:16:39,802 --> 00:16:43,902
+use the acted in relationships to find
+
+474
+00:16:41,602 --> 00:16:45,502
+movie to find movie nodes related to
+
+475
+00:16:43,902 --> 00:16:47,602
+Keanu Reeves. And it's then going to
+
+476
+00:16:45,502 --> 00:16:49,702
+return
+
+477
+00:16:47,602 --> 00:16:52,302
+person node and the movie node. If I run
+
+478
+00:16:49,702 --> 00:16:54,202
+this, I get a graph back. I get a graph
+
+479
+00:16:52,302 --> 00:16:56,002
+of Keanu Reeves,
+
+480
+00:16:54,202 --> 00:16:57,902
+the acted in relationships to the movies
+
+481
+00:16:56,002 --> 00:16:59,502
+that Keanu Reeves is acted in.
+
+482
+00:16:57,902 --> 00:17:01,602
+Is this all good?
+
+483
+00:16:59,502 --> 00:17:03,502
+Cool. Right. Okay. Um let's just do one
+
+484
+00:17:01,602 --> 00:17:04,302
+last thing.
+
+485
+00:17:03,502 --> 00:17:06,202
+These
+
+486
+00:17:04,302 --> 00:17:08,501
+relationships between nodes can go in
+
+487
+00:17:06,202 --> 00:17:09,702
+any can can There are multiple nodes in
+
+488
+00:17:08,501 --> 00:17:11,302
+multiple directions and we can use
+
+489
+00:17:09,702 --> 00:17:12,501
+Cypher to exploit that.
+
+490
+00:17:11,302 --> 00:17:13,501
+So in this case, I'm going to go off and
+
+491
+00:17:12,501 --> 00:17:14,902
+find
+
+492
+00:17:13,501 --> 00:17:16,602
+the person Keanu Reeves. I'm going to
+
+493
+00:17:14,902 --> 00:17:18,702
+use the acted in relationship with as I
+
+494
+00:17:16,602 --> 00:17:20,501
+just did to find the movies that Keanu
+
+495
+00:17:18,702 --> 00:17:23,001
+Reeves acted in. Then I'm going to use
+
+496
+00:17:20,501 --> 00:17:25,402
+the acted in relationship again
+
+497
+00:17:23,001 --> 00:17:26,702
+to find the people
+
+498
+00:17:25,402 --> 00:17:28,602
+who acted in the movies that Keanu
+
+499
+00:17:26,702 --> 00:17:30,202
+Reeves acted in.
+
+500
+00:17:28,602 --> 00:17:31,802
+That So that Is this feeling mind
+
+501
+00:17:30,202 --> 00:17:33,202
+bending yet or is that Is this all cool?
+
+502
+00:17:31,802 --> 00:17:34,202
+Give me nods of appreciation would be
+
+503
+00:17:33,202 --> 00:17:35,502
+helpful.
+
+504
+00:17:34,202 --> 00:17:36,602
+Yeah. All right. Cool. And if I run
+
+505
+00:17:35,502 --> 00:17:39,002
+this, I get a bigger graph back, you
+
+506
+00:17:36,602 --> 00:17:41,302
+know. I get a graph back that shows
+
+507
+00:17:39,002 --> 00:17:42,102
+Keanu Reeves right at the center of it.
+
+508
+00:17:41,302 --> 00:17:43,902
+Yeah.
+
+509
+00:17:42,102 --> 00:17:45,502
+The movies that Keanu Reeves acted in
+
+510
+00:17:43,902 --> 00:17:47,002
+and then the
+
+511
+00:17:45,502 --> 00:17:48,902
+the people that acted in the movies that
+
+512
+00:17:47,002 --> 00:17:50,102
+Keanu Reeves acted in.
+
+513
+00:17:48,902 --> 00:17:52,302
+That is your
+
+514
+00:17:50,102 --> 00:17:55,702
+5-minute crash course into graph
+
+515
+00:17:52,302 --> 00:17:57,902
+databases Cypher and Neo4j.
+
+516
+00:17:55,702 --> 00:17:57,902
+All right.
+
+517
+00:17:58,002 --> 00:18:02,602
+Before we move on, is there anything
+
+518
+00:17:59,602 --> 00:18:02,602
+that anybody wants to talk about?
+
+519
+00:18:04,702 --> 00:18:07,102
+>> Why is it showing director as what is
+
+520
+00:18:06,202 --> 00:18:08,602
+acted
+
+521
+00:18:07,102 --> 00:18:10,802
+>> Uh
+
+522
+00:18:08,602 --> 00:18:12,502
+Yeah. So um so uh the question that was
+
+523
+00:18:10,802 --> 00:18:14,402
+just asked was why are we seeing
+
+524
+00:18:12,502 --> 00:18:17,702
+director
+
+525
+00:18:14,402 --> 00:18:20,502
+director as well as actor and person? Um
+
+526
+00:18:17,702 --> 00:18:22,203
+nodes within within a uh within Neo4j
+
+527
+00:18:20,502 --> 00:18:24,303
+can have multiple labels. It just so
+
+528
+00:18:22,203 --> 00:18:25,403
+happens that Keanu Reeves uh is a
+
+529
+00:18:24,303 --> 00:18:27,103
+person.
+
+530
+00:18:25,403 --> 00:18:29,003
+He is also an actor and he is also
+
+531
+00:18:27,103 --> 00:18:32,203
+directed movies. So there will be a
+
+532
+00:18:29,003 --> 00:18:33,103
+directed relationship between
+
+533
+00:18:32,203 --> 00:18:34,903
+the
+
+534
+00:18:33,103 --> 00:18:36,703
+person node Keanu Reeves and whatever
+
+535
+00:18:34,903 --> 00:18:38,803
+movie he directed, which I can't
+
+536
+00:18:36,703 --> 00:18:39,303
+remember what it was.
+
+537
+00:18:38,803 --> 00:18:40,603
+That's one.
+
+538
+00:18:39,303 --> 00:18:43,103
+>> Yeah.
+
+539
+00:18:40,603 --> 00:18:43,103
+>> Cool cool cool.
+
+540
+00:18:43,503 --> 00:18:47,003
+Right, all good?
+
+541
+00:18:46,103 --> 00:18:49,003
+Nice.
+
+542
+00:18:47,003 --> 00:18:50,403
+Right.
+
+543
+00:18:49,003 --> 00:18:52,003
+Let's uh
+
+544
+00:18:50,403 --> 00:18:53,503
+let's kick off with
+
+545
+00:18:52,003 --> 00:18:54,903
+workshop proper.
+
+546
+00:18:53,503 --> 00:18:55,903
+I told you all,
+
+547
+00:18:54,903 --> 00:18:57,303
+promised you
+
+548
+00:18:55,903 --> 00:19:00,603
+that you will be doing real real stuff.
+
+549
+00:18:57,303 --> 00:19:00,603
+Um so um
+
+550
+00:19:01,103 --> 00:19:05,303
+we are going to use um
+
+551
+00:19:03,803 --> 00:19:06,803
+in terms of like making sure that you
+
+552
+00:19:05,303 --> 00:19:08,703
+guys have got the materials that you're
+
+553
+00:19:06,803 --> 00:19:10,403
+going to use throughout throughout this
+
+554
+00:19:08,703 --> 00:19:12,703
+workshop and so you so you can take them
+
+555
+00:19:10,403 --> 00:19:14,603
+away with you. We're going to use um
+
+556
+00:19:12,703 --> 00:19:16,603
+near near for J's Graph Academy. It's
+
+557
+00:19:14,603 --> 00:19:18,203
+our like online training platform. Um
+
+558
+00:19:16,603 --> 00:19:20,018
+and I've created a workshop there for
+
+559
+00:19:18,203 --> 00:19:21,503
+you for you to use.
+
+560
+00:19:20,018 --> 00:19:23,803
+[snorts] So there are a few things I
+
+561
+00:19:21,503 --> 00:19:26,603
+would like you to do. So first of all,
+
+562
+00:19:23,803 --> 00:19:27,303
+if you could go to uh Graph Academy,
+
+563
+00:19:26,603 --> 00:19:30,303
+which is this one here,
+
+564
+00:19:27,303 --> 00:19:30,303
+graphacademy.nearforj.com.
+
+565
+00:19:33,703 --> 00:19:37,303
+Yeah. Um
+
+566
+00:19:35,103 --> 00:19:38,903
+and log in. That would be a great place
+
+567
+00:19:37,303 --> 00:19:40,403
+to start. Yeah.
+
+568
+00:19:38,903 --> 00:19:42,503
+Uh and we'll find the materials from
+
+569
+00:19:40,403 --> 00:19:42,503
+there.
+
+570
+00:19:45,303 --> 00:19:47,503
+So
+
+571
+00:19:54,103 --> 00:19:57,503
+So when you go to Graph Academy, you're
+
+572
+00:19:56,103 --> 00:20:00,303
+going to see Oh,
+
+573
+00:19:57,503 --> 00:20:02,603
+I'm already logged in. I'm going to sign
+
+574
+00:20:00,303 --> 00:20:02,603
+Sign out.
+
+575
+00:20:03,003 --> 00:20:05,603
+Uh
+
+576
+00:20:03,903 --> 00:20:08,503
+this is this is what we're going to see.
+
+577
+00:20:05,603 --> 00:20:10,303
+Um just need you to sign in.
+
+578
+00:20:08,503 --> 00:20:13,303
+Sign in, we can get access to the access
+
+579
+00:20:10,303 --> 00:20:13,303
+access the materials.
+
+580
+00:20:14,203 --> 00:20:17,303
+So that's this link here.
+
+581
+00:20:51,064 --> 00:20:53,084
+[snorts]
+
+582
+00:21:13,705 --> 00:21:16,505
+>> Um
+
+583
+00:21:15,305 --> 00:21:19,305
+once you've kind of got got through that
+
+584
+00:21:16,505 --> 00:21:21,505
+sign sign up process um or sign in
+
+585
+00:21:19,305 --> 00:21:22,805
+process there is uh there's a set of
+
+586
+00:21:21,505 --> 00:21:25,305
+course materials
+
+587
+00:21:22,805 --> 00:21:27,705
+uh that you can that you can um engage
+
+588
+00:21:25,305 --> 00:21:30,705
+with follow along um which are at
+
+589
+00:21:27,705 --> 00:21:30,705
+graphacademy.neo4j.com/courses/genai-workshop.
+
+590
+00:21:31,005 --> 00:21:35,405
+I can probably put these links in the
+
+591
+00:21:33,005 --> 00:21:37,805
+chat for people who are online kind of
+
+592
+00:21:35,405 --> 00:21:37,805
+I should do that.
+
+593
+00:21:54,405 --> 00:21:56,505
+All right.
+
+594
+00:21:58,505 --> 00:22:04,805
+So you should find yourself um
+
+595
+00:22:01,705 --> 00:22:04,805
+oh I need to sign in.
+
+596
+00:22:09,405 --> 00:22:13,595
+You should find yourself
+
+597
+00:22:12,905 --> 00:22:15,405
+here
+
+598
+00:22:13,595 --> 00:22:19,105
+[snorts] at this gen AI hands-on
+
+599
+00:22:15,405 --> 00:22:21,505
+workshop um when you sort of followed
+
+600
+00:22:19,105 --> 00:22:21,505
+this link.
+
+601
+00:22:29,706 --> 00:22:35,806
+>> Anybody have any any degree of success?
+
+602
+00:22:33,706 --> 00:22:37,206
+That look me in the eyes and give me a
+
+603
+00:22:35,806 --> 00:22:38,606
+yeah, the modicum of yes, brilliant.
+
+604
+00:22:37,206 --> 00:22:40,206
+Okay, right. There's definitely people
+
+605
+00:22:38,606 --> 00:22:41,105
+who have managed to do something.
+
+606
+00:22:40,206 --> 00:22:43,206
+Right.
+
+607
+00:22:41,105 --> 00:22:45,506
+[snorts] Uh great. Yeah, so um yeah, so
+
+608
+00:22:43,206 --> 00:22:49,006
+you should find yourself uh here at this
+
+609
+00:22:45,506 --> 00:22:50,406
+Gen AI hands-on workshop.
+
+610
+00:22:49,006 --> 00:22:53,106
+Uh and let's say this is the course
+
+611
+00:22:50,406 --> 00:22:55,306
+material that we are going to use. Um
+
+612
+00:22:53,106 --> 00:22:56,706
+this you know, once you've signed up and
+
+613
+00:22:55,306 --> 00:22:58,306
+enrolled enrolled in this course, this
+
+614
+00:22:56,706 --> 00:23:01,006
+material is yours forever. You can take
+
+615
+00:22:58,306 --> 00:23:02,406
+it away. You can you know, um
+
+616
+00:23:01,006 --> 00:23:03,506
+you know, we started late, so we will
+
+617
+00:23:02,406 --> 00:23:05,206
+not get through the whole of this
+
+618
+00:23:03,506 --> 00:23:06,806
+workshop. You can take it away, continue
+
+619
+00:23:05,206 --> 00:23:08,906
+it continue at home, blah blah blah blah
+
+620
+00:23:06,806 --> 00:23:10,906
+blah. Yeah, so you you can continue it
+
+621
+00:23:08,906 --> 00:23:13,006
+there. And this course is yours forever
+
+622
+00:23:10,906 --> 00:23:16,206
+forever. Um
+
+623
+00:23:13,006 --> 00:23:17,106
+I will go through the exercises
+
+624
+00:23:16,206 --> 00:23:19,406
+um
+
+625
+00:23:17,106 --> 00:23:20,106
+but don't feel you have to wait for me.
+
+626
+00:23:19,406 --> 00:23:21,606
+Yeah.
+
+627
+00:23:20,106 --> 00:23:22,606
+Right? Yeah, if you want to carry on, if
+
+628
+00:23:21,606 --> 00:23:24,806
+you know, you're feeling like you're
+
+629
+00:23:22,606 --> 00:23:27,206
+working at pace, you know, don't stifle
+
+630
+00:23:24,806 --> 00:23:27,206
+your own
+
+631
+00:23:27,306 --> 00:23:31,806
+vibe, I don't know, for want of a better
+
+632
+00:23:28,806 --> 00:23:33,806
+word. Just carry on. Right. Right. Um
+
+633
+00:23:31,806 --> 00:23:36,106
+all the material is here.
+
+634
+00:23:33,806 --> 00:23:37,306
+All right, so um like I said right at
+
+635
+00:23:36,106 --> 00:23:38,906
+the start, we are going to we are going
+
+636
+00:23:37,306 --> 00:23:41,006
+to use Python in this workshop, so we
+
+637
+00:23:38,906 --> 00:23:43,206
+need to set ourselves up an environment
+
+638
+00:23:41,006 --> 00:23:46,506
+to do that.
+
+639
+00:23:43,206 --> 00:23:47,906
+Now, um if we go to
+
+640
+00:23:46,506 --> 00:23:50,306
+move on, if we go to like getting
+
+641
+00:23:47,906 --> 00:23:52,806
+started, before I'm just going to take a
+
+642
+00:23:50,306 --> 00:23:56,006
+vote in the room before I move off, has
+
+643
+00:23:52,806 --> 00:23:56,006
+everybody got those links?
+
+644
+00:23:56,206 --> 00:24:00,706
+Yeah? All right. Okay, cool.
+
+645
+00:23:58,006 --> 00:24:02,606
+Um I've noticed that my colleague Alexis
+
+646
+00:24:00,706 --> 00:24:05,106
+turned up at the back, so I might point
+
+647
+00:24:02,606 --> 00:24:06,406
+him at people if I need to.
+
+648
+00:24:05,106 --> 00:24:10,406
+Hey Alexis.
+
+649
+00:24:06,406 --> 00:24:10,406
+Um all right, brilliant. So
+
+650
+00:24:12,706 --> 00:24:17,006
+I've created a repository. It's got like
+
+651
+00:24:14,606 --> 00:24:19,306
+starter code in and setup and all that
+
+652
+00:24:17,006 --> 00:24:21,306
+sort of stuff to kind of got uh get get
+
+653
+00:24:19,306 --> 00:24:22,606
+you all moving. Um
+
+654
+00:24:21,306 --> 00:24:23,806
+there are two ways that you can do this.
+
+655
+00:24:22,606 --> 00:24:25,406
+You can either develop this on your
+
+656
+00:24:23,806 --> 00:24:27,206
+local machine if you want to. So if you
+
+657
+00:24:25,406 --> 00:24:29,406
+have Python already already installed
+
+658
+00:24:27,206 --> 00:24:30,907
+and sufficient access to install Python
+
+659
+00:24:29,406 --> 00:24:32,207
+packages and all that sort of stuff. You
+
+660
+00:24:30,907 --> 00:24:33,107
+can do it on your local machine if you
+
+661
+00:24:32,207 --> 00:24:34,507
+want.
+
+662
+00:24:33,107 --> 00:24:36,507
+Um, if you would prefer, and I would
+
+663
+00:24:34,507 --> 00:24:38,507
+properly recommend it,
+
+664
+00:24:36,507 --> 00:24:40,807
+and if you have a GitHub account, is it
+
+665
+00:24:38,507 --> 00:24:42,507
+is that you use Gitpod. So Gitpod is an
+
+666
+00:24:40,807 --> 00:24:44,207
+online development environment. You
+
+667
+00:24:42,507 --> 00:24:46,307
+won't have to install anything. You get
+
+668
+00:24:44,207 --> 00:24:47,707
+a browser with an online dev where you
+
+669
+00:24:46,307 --> 00:24:49,807
+can run your Python code. It's got VS
+
+670
+00:24:47,707 --> 00:24:51,807
+Code in a browser.
+
+671
+00:24:49,807 --> 00:24:53,807
+Um, that's what I'm going to do.
+
+672
+00:24:51,807 --> 00:24:55,107
+Um, and when I do that, so I'm just
+
+673
+00:24:53,807 --> 00:24:57,507
+going to do it. So I'm going to open up
+
+674
+00:24:55,107 --> 00:24:58,907
+the Gitpod workspace.
+
+675
+00:24:57,507 --> 00:25:00,307
+Uh, it's going to ask me to create a
+
+676
+00:24:58,907 --> 00:25:01,907
+workspace.
+
+677
+00:25:00,307 --> 00:25:03,607
+Uh, the things that just to kind of
+
+678
+00:25:01,907 --> 00:25:05,807
+note um
+
+679
+00:25:03,607 --> 00:25:06,907
+you can use VS Code on your machine or
+
+680
+00:25:05,807 --> 00:25:08,107
+you can use it in the browser. Use it in
+
+681
+00:25:06,907 --> 00:25:10,307
+the browser.
+
+682
+00:25:08,107 --> 00:25:11,907
+Just saves a lot of trouble.
+
+683
+00:25:10,307 --> 00:25:14,007
+Um, once you've done that, you know,
+
+684
+00:25:11,907 --> 00:25:16,407
+click continue
+
+685
+00:25:14,007 --> 00:25:18,507
+uh, and you'll be and uh, it will create
+
+686
+00:25:16,407 --> 00:25:20,307
+a dev environment for you to use for
+
+687
+00:25:18,507 --> 00:25:21,607
+this workshop.
+
+688
+00:25:20,307 --> 00:25:23,307
+Um,
+
+689
+00:25:21,607 --> 00:25:25,007
+which is what's happening now.
+
+690
+00:25:23,307 --> 00:25:27,007
+Uh, so it's going to create uh, this
+
+691
+00:25:25,007 --> 00:25:28,807
+environment. Uh, and if you kind of
+
+692
+00:25:27,007 --> 00:25:30,107
+wait, it's going to clone the repository
+
+693
+00:25:28,807 --> 00:25:32,007
+that I've created that's got all the
+
+694
+00:25:30,107 --> 00:25:33,707
+starter code in it and the solutions and
+
+695
+00:25:32,007 --> 00:25:34,507
+everything for you to take away and it's
+
+696
+00:25:33,707 --> 00:25:35,707
+going to go off and it's going to
+
+697
+00:25:34,507 --> 00:25:39,407
+install
+
+698
+00:25:35,707 --> 00:25:39,407
+um, everything everything that you need.
+
+699
+00:25:41,507 --> 00:25:45,162
+Cool. Can have some feedback in the
+
+700
+00:25:43,107 --> 00:25:45,907
+room. How are people doing?
+
+701
+00:25:45,162 --> 00:25:48,407
+[clears throat]
+
+702
+00:25:45,907 --> 00:25:50,307
+Yes, thumbs up. Definitely one.
+
+703
+00:25:48,407 --> 00:25:51,607
+Brilliant. Okay, right.
+
+704
+00:25:50,307 --> 00:25:53,507
+Um,
+
+705
+00:25:51,607 --> 00:25:55,707
+Okay, yeah. So it's going to go go go go
+
+706
+00:25:53,507 --> 00:25:56,807
+go ahead and do this.
+
+707
+00:25:55,707 --> 00:25:58,307
+Um,
+
+708
+00:25:56,807 --> 00:26:00,407
+first thing we need to do is we need to
+
+709
+00:25:58,307 --> 00:26:02,007
+set up some environment variables. So we
+
+710
+00:26:00,407 --> 00:26:03,807
+need to set up our our environment.
+
+711
+00:26:02,007 --> 00:26:05,607
+There are basically only two things that
+
+712
+00:26:03,807 --> 00:26:08,207
+this that this project needs is it it
+
+713
+00:26:05,607 --> 00:26:10,007
+needs an open AI API key. I am going to
+
+714
+00:26:08,207 --> 00:26:10,907
+give that to you if you don't already
+
+715
+00:26:10,007 --> 00:26:13,507
+have one.
+
+716
+00:26:10,907 --> 00:26:15,307
+And you need a Neo for J connection in
+
+717
+00:26:13,507 --> 00:26:16,707
+your database. Um,
+
+718
+00:26:15,307 --> 00:26:20,107
+so
+
+719
+00:26:16,707 --> 00:26:21,007
+um, we need to create a dot ENV file.
+
+720
+00:26:20,107 --> 00:26:23,607
+So I'm just going to do that now. I'm
+
+721
+00:26:21,007 --> 00:26:26,007
+going to do dot ENV, which is going to
+
+722
+00:26:23,607 --> 00:26:27,507
+store my environment variables.
+
+723
+00:26:26,007 --> 00:26:28,907
+Um and
+
+724
+00:26:27,507 --> 00:26:31,707
+there's an example here. I'm just going
+
+725
+00:26:28,907 --> 00:26:33,509
+to copy that so I don't have to Oh.
+
+726
+00:26:31,707 --> 00:26:35,709
+I'm going to the
+
+727
+00:26:33,509 --> 00:26:37,509
+example, put those in there.
+
+728
+00:26:35,709 --> 00:26:39,309
+Um and
+
+729
+00:26:37,509 --> 00:26:40,909
+you can find the Neo for J connection
+
+730
+00:26:39,309 --> 00:26:43,209
+details just here. So you'll need this
+
+731
+00:26:40,909 --> 00:26:45,809
+URL, you need this username and this
+
+732
+00:26:43,209 --> 00:26:48,109
+password. That is a Neo for J instance
+
+733
+00:26:45,809 --> 00:26:50,809
+that's been created just for you to do
+
+734
+00:26:48,109 --> 00:26:54,509
+this workshop. So you you
+
+735
+00:26:50,809 --> 00:26:54,509
+Um, so I'm going to do that.
+
+736
+00:26:57,809 --> 00:27:00,909
+And I'm going to need my password.
+
+737
+00:27:01,709 --> 00:27:03,909
+All right.
+
+738
+00:27:04,609 --> 00:27:07,609
+Okay, cool. So
+
+739
+00:27:12,409 --> 00:27:16,609
+while you're doing that, I'm just going
+
+740
+00:27:13,909 --> 00:27:19,009
+to So the next thing that you need is
+
+741
+00:27:16,609 --> 00:27:20,609
+you need an open AI API key, right? If
+
+742
+00:27:19,009 --> 00:27:23,309
+you have your own, use it. I don't I
+
+743
+00:27:20,609 --> 00:27:25,209
+don't mind. If you don't have one,
+
+744
+00:27:23,309 --> 00:27:26,809
+uh
+
+745
+00:27:25,209 --> 00:27:29,009
+Sorry, I just realized that I'd left
+
+746
+00:27:26,809 --> 00:27:31,209
+this in here.
+
+747
+00:27:29,009 --> 00:27:33,809
+If you don't have one,
+
+748
+00:27:31,209 --> 00:27:36,709
+you can go to this link here,
+
+749
+00:27:33,809 --> 00:27:39,809
+dev.neo4j.com/martinsnotes,
+
+750
+00:27:36,709 --> 00:27:42,509
+yeah? And it you should see a document
+
+751
+00:27:39,809 --> 00:27:44,509
+that looks like this that has an open AI
+
+752
+00:27:42,509 --> 00:27:46,909
+API key in it.
+
+753
+00:27:44,509 --> 00:27:49,009
+I do not recommend typing it out by
+
+754
+00:27:46,909 --> 00:27:51,009
+hand.
+
+755
+00:27:49,009 --> 00:27:53,109
+So I control C, control V is a good
+
+756
+00:27:51,009 --> 00:27:53,109
+thing.
+
+757
+00:27:55,909 --> 00:28:01,109
+Yeah. So that link again is uh yeah,
+
+758
+00:27:58,109 --> 00:28:01,109
+dev.neo4j.com/martinsnotes.
+
+759
+00:28:01,309 --> 00:28:06,609
+I'll stick that in
+
+760
+00:28:03,509 --> 00:28:06,609
+chat as well
+
+761
+00:28:07,109 --> 00:28:10,809
+so people have that. Right.
+
+762
+00:28:09,264 --> 00:28:13,509
+[snorts]
+
+763
+00:28:10,809 --> 00:28:13,509
+Okay. So
+
+764
+00:28:13,809 --> 00:28:18,489
+Oh, I need to
+
+765
+00:28:16,469 --> 00:28:18,489
+[clears throat]
+
+766
+00:28:19,409 --> 00:28:22,109
+I need that as well.
+
+767
+00:28:25,709 --> 00:28:28,009
+Nice.
+
+768
+00:28:31,109 --> 00:28:34,610
+All right.
+
+769
+00:28:33,209 --> 00:28:36,710
+Yeah, just a reminder that link,
+
+770
+00:28:34,610 --> 00:28:38,710
+dev.neo4j.com/martinsnotes.
+
+771
+00:28:36,710 --> 00:28:39,710
+That's where you'll find the open AI API
+
+772
+00:28:38,710 --> 00:28:40,610
+key.
+
+773
+00:28:39,710 --> 00:28:42,810
+Cool.
+
+774
+00:28:40,610 --> 00:28:44,410
+So, you should have an environment uh
+
+775
+00:28:42,810 --> 00:28:47,210
+variable, a set of environment variables
+
+776
+00:28:44,410 --> 00:28:48,510
+that looks a little bit like this.
+
+777
+00:28:47,210 --> 00:28:50,610
+Right.
+
+778
+00:28:48,510 --> 00:28:50,610
+Cool.
+
+779
+00:28:51,110 --> 00:28:54,010
+Um
+
+780
+00:28:52,110 --> 00:28:55,510
+and we can now test our setup. So, you
+
+781
+00:28:54,010 --> 00:28:57,910
+can test your setup. There's a I
+
+782
+00:28:55,510 --> 00:29:00,210
+included a little testing test
+
+783
+00:28:57,910 --> 00:29:01,810
+environment programming in here.
+
+784
+00:29:00,210 --> 00:29:03,210
+Um you don't have to change it, just run
+
+785
+00:29:01,810 --> 00:29:04,810
+it.
+
+786
+00:29:03,210 --> 00:29:08,010
+Um so I've just opened up this test
+
+787
+00:29:04,810 --> 00:29:10,210
+environment.py file. If I run it,
+
+788
+00:29:08,010 --> 00:29:13,110
+it should test
+
+789
+00:29:10,210 --> 00:29:14,610
+everything has been created.
+
+790
+00:29:13,110 --> 00:29:16,310
+So, it should run five tests and you
+
+791
+00:29:14,610 --> 00:29:19,410
+should get an okay back. Now, obviously
+
+792
+00:29:16,310 --> 00:29:19,410
+if you don't get an okay back,
+
+793
+00:29:19,610 --> 00:29:22,310
+done something wrong.
+
+794
+00:29:21,410 --> 00:29:23,110
+Right.
+
+795
+00:29:22,310 --> 00:29:24,410
+But what that's going to test, it's
+
+796
+00:29:23,110 --> 00:29:25,710
+going to test for the existence of that
+
+797
+00:29:24,410 --> 00:29:26,510
+environment variable. It's going to test
+
+798
+00:29:25,710 --> 00:29:27,810
+the
+
+799
+00:29:26,510 --> 00:29:29,610
+uh open AI connection. It's going to
+
+800
+00:29:27,810 --> 00:29:31,310
+test the connection to the neo4j
+
+801
+00:29:29,610 --> 00:29:32,510
+database as well.
+
+802
+00:29:31,310 --> 00:29:34,510
+All right.
+
+803
+00:29:32,510 --> 00:29:36,910
+Give me feedback.
+
+804
+00:29:34,510 --> 00:29:36,910
+Look at me.
+
+805
+00:29:37,110 --> 00:29:39,610
+Oh yes.
+
+806
+00:29:38,210 --> 00:29:41,410
+So, yeah, the link if you need it for
+
+807
+00:29:39,610 --> 00:29:44,210
+those in the room, um it's
+
+808
+00:29:41,410 --> 00:29:45,910
+dev.neo4j.com/martinsnotes.
+
+809
+00:29:44,210 --> 00:29:47,010
+Uh it's if you're online, it's in the
+
+810
+00:29:45,910 --> 00:29:47,910
+little chat.
+
+811
+00:29:47,010 --> 00:29:49,410
+You should find that link as well and
+
+812
+00:29:47,910 --> 00:29:52,010
+that's where you'll find your open AI
+
+813
+00:29:49,410 --> 00:29:52,910
+API key.
+
+814
+00:29:52,010 --> 00:29:55,810
+So,
+
+815
+00:29:52,910 --> 00:29:55,810
+give people a moment.
+
+816
+00:29:56,310 --> 00:30:00,110
+Yeah. And like I say, you know, if you
+
+817
+00:29:58,110 --> 00:30:01,310
+want to like progress at your own pace,
+
+818
+00:30:00,110 --> 00:30:03,110
+feel free.
+
+819
+00:30:01,310 --> 00:30:04,510
+Um you know, once you've got your your
+
+820
+00:30:03,110 --> 00:30:06,110
+uh you've tested your setup, you can
+
+821
+00:30:04,510 --> 00:30:07,210
+carry on and just
+
+822
+00:30:06,110 --> 00:30:08,810
+you know, you can read the content, you
+
+823
+00:30:07,210 --> 00:30:10,110
+know. I will go through it as well and
+
+824
+00:30:08,810 --> 00:30:12,410
+until you need to
+
+825
+00:30:10,110 --> 00:30:13,310
+you know, wait for me.
+
+826
+00:30:12,410 --> 00:30:14,310
+Um
+
+827
+00:30:13,310 --> 00:30:15,680
+you know, I'll pull out interesting
+
+828
+00:30:14,310 --> 00:30:16,710
+things along the way.
+
+829
+00:30:15,680 --> 00:30:17,910
+[snorts]
+
+830
+00:30:16,710 --> 00:30:19,910
+Yeah, so I'll sort of give everybody a
+
+831
+00:30:17,910 --> 00:30:21,510
+moment just to kind of um
+
+832
+00:30:19,910 --> 00:30:23,710
+get themselves to that point.
+
+833
+00:30:21,510 --> 00:30:27,610
+The things that may go wrong typically
+
+834
+00:30:23,710 --> 00:30:30,110
+at this point is tend to be related to
+
+835
+00:30:27,610 --> 00:30:31,110
+uh local restrictions on your computer.
+
+836
+00:30:30,110 --> 00:30:32,710
+Yeah.
+
+837
+00:30:31,110 --> 00:30:35,110
+Can't connect to open AI web socket,
+
+838
+00:30:32,710 --> 00:30:36,911
+blah blah blah blah blah. Yeah. Um
+
+839
+00:30:35,110 --> 00:30:38,911
+but the tests I 've done this morning
+
+840
+00:30:36,911 --> 00:30:40,812
+here suggest that
+
+841
+00:30:38,911 --> 00:30:42,312
+either installing it locally or running
+
+842
+00:30:40,812 --> 00:30:44,212
+it through Gitpod,
+
+843
+00:30:42,312 --> 00:30:46,411
+we seem to be fine.
+
+844
+00:30:44,212 --> 00:30:46,411
+All right?
+
+845
+00:30:47,111 --> 00:30:49,411
+Okay.
+
+846
+00:30:50,212 --> 00:30:53,911
+Is anybody not cool so far?
+
+847
+00:30:56,712 --> 00:31:00,011
+No, all good?
+
+848
+00:30:58,011 --> 00:31:01,111
+So we're all good?
+
+849
+00:31:00,011 --> 00:31:02,212
+Yeah? Nice.
+
+850
+00:31:01,111 --> 00:31:04,411
+Okay brilliant.
+
+851
+00:31:02,212 --> 00:31:06,111
+Right, let's carry on then.
+
+852
+00:31:04,411 --> 00:31:08,411
+So we have we have gone through this
+
+853
+00:31:06,111 --> 00:31:12,312
+kind of get getting start started point.
+
+854
+00:31:08,411 --> 00:31:12,312
+Um so this um
+
+855
+00:31:12,911 --> 00:31:15,812
+this course is sort of split into two
+
+856
+00:31:14,411 --> 00:31:18,312
+workshops. There's one about knowledge
+
+857
+00:31:15,812 --> 00:31:21,011
+graphs, unstructured data and vectors,
+
+858
+00:31:18,312 --> 00:31:23,111
+and there's one about um LLMs, Python
+
+859
+00:31:21,011 --> 00:31:25,111
+and LangChain.
+
+860
+00:31:23,111 --> 00:31:27,411
+Um I've got
+
+861
+00:31:25,111 --> 00:31:28,911
+I've got so each of these modules is
+
+862
+00:31:27,411 --> 00:31:31,312
+split up into a number of lessons. We're
+
+863
+00:31:28,911 --> 00:31:33,111
+currently on the getting started lesson
+
+864
+00:31:31,312 --> 00:31:35,712
+uh and you know if we continue we'll
+
+865
+00:31:33,111 --> 00:31:37,312
+move over to semantic search, vectors
+
+866
+00:31:35,712 --> 00:31:40,011
+and embeddings. And like I say, you are
+
+867
+00:31:37,312 --> 00:31:41,611
+welcome to read the content that exists
+
+868
+00:31:40,011 --> 00:31:43,212
+on Graph Academy or you can follow along
+
+869
+00:31:41,611 --> 00:31:45,312
+with me, I don't mind.
+
+870
+00:31:43,212 --> 00:31:45,312
+Right.
+
+871
+00:31:46,611 --> 00:31:49,212
+But yeah, so the first thing we're going
+
+872
+00:31:47,712 --> 00:31:50,911
+to do is we're going to go through this
+
+873
+00:31:49,212 --> 00:31:52,312
+kind of first this first first first
+
+874
+00:31:50,911 --> 00:31:53,911
+workshop and kind of look at semantic
+
+875
+00:31:52,312 --> 00:31:56,212
+search.
+
+876
+00:31:53,911 --> 00:31:56,212
+So
+
+877
+00:32:00,712 --> 00:32:04,411
+the the the sort of example I always use
+
+878
+00:32:02,911 --> 00:32:06,511
+with semantic search
+
+879
+00:32:04,411 --> 00:32:08,712
+and I don't know where it stems from
+
+880
+00:32:06,511 --> 00:32:09,812
+is this idea of an apple,
+
+881
+00:32:08,712 --> 00:32:10,712
+right?
+
+882
+00:32:09,812 --> 00:32:12,911
+So
+
+883
+00:32:10,712 --> 00:32:16,312
+if I've got a piece of text or if I if I
+
+884
+00:32:12,911 --> 00:32:17,511
+want to search for you know an apple,
+
+885
+00:32:16,312 --> 00:32:19,611
+like what am I searching for? Am I
+
+886
+00:32:17,511 --> 00:32:21,411
+searching for the fruit? Am I searching
+
+887
+00:32:19,611 --> 00:32:23,712
+for the tech company?
+
+888
+00:32:21,411 --> 00:32:24,812
+Uh am I searching for the color?
+
+889
+00:32:23,712 --> 00:32:27,111
+You know
+
+890
+00:32:24,812 --> 00:32:28,812
+apple colored paint or something? Yeah,
+
+891
+00:32:27,111 --> 00:32:32,011
+you know what is the what is the sort of
+
+892
+00:32:28,812 --> 00:32:34,511
+meaning behind that kind of word apple?
+
+893
+00:32:32,011 --> 00:32:37,011
+Um and this is where semantic search and
+
+894
+00:32:34,511 --> 00:32:38,011
+embeddings can help us, yeah.
+
+895
+00:32:37,011 --> 00:32:39,511
+Um
+
+896
+00:32:38,011 --> 00:32:41,913
+so
+
+897
+00:32:39,511 --> 00:32:44,013
+you know, I have um,
+
+898
+00:32:41,913 --> 00:32:46,313
+created an embedding. So, what I did was
+
+899
+00:32:44,013 --> 00:32:49,213
+I used an embedding model to turn the
+
+900
+00:32:46,313 --> 00:32:51,013
+word apple into a series of numbers,
+
+901
+00:32:49,213 --> 00:32:54,413
+yeah. And each one of those numbers
+
+902
+00:32:51,013 --> 00:32:56,713
+represents a different dimension of
+
+903
+00:32:54,413 --> 00:32:58,713
+the thing apple, whether that's color,
+
+904
+00:32:56,713 --> 00:33:00,113
+taste whatever
+
+905
+00:32:58,713 --> 00:33:03,013
+tech,
+
+906
+00:33:00,113 --> 00:33:05,713
+phone, who knows, right? Yeah. Um, I'm
+
+907
+00:33:03,013 --> 00:33:07,713
+just for interest I used OpenAI's Ada
+
+908
+00:33:05,713 --> 00:33:10,113
+two embedding model, which includes
+
+909
+00:33:07,713 --> 00:33:12,313
+something like 1,536
+
+910
+00:33:10,113 --> 00:33:14,513
+different dimensions, right?
+
+911
+00:33:12,313 --> 00:33:16,113
+But we don't just have to
+
+912
+00:33:14,513 --> 00:33:17,913
+um,
+
+913
+00:33:16,113 --> 00:33:19,413
+create embeddings for words. We can
+
+914
+00:33:17,913 --> 00:33:21,113
+write embeddings for phrases, whole
+
+915
+00:33:19,413 --> 00:33:22,713
+documents, bits of documents, you know,
+
+916
+00:33:21,113 --> 00:33:23,813
+any piece of text that we think is
+
+917
+00:33:22,713 --> 00:33:25,713
+appropriate.
+
+918
+00:33:23,813 --> 00:33:28,113
+Um, and once we've created these
+
+919
+00:33:25,713 --> 00:33:30,313
+embeddings, we can use vectors
+
+920
+00:33:28,113 --> 00:33:32,713
+to gauge the similarity between them.
+
+921
+00:33:30,313 --> 00:33:34,613
+Um, you know, and if I'm looking at you
+
+922
+00:33:32,713 --> 00:33:37,513
+know,
+
+923
+00:33:34,613 --> 00:33:39,613
+vectors for apple and fruit, yeah, if I
+
+924
+00:33:37,513 --> 00:33:41,513
+gauge the angle or distance between
+
+925
+00:33:39,613 --> 00:33:44,713
+those two things, I can gauge how
+
+926
+00:33:41,513 --> 00:33:46,213
+semantically similar they are, yeah.
+
+927
+00:33:44,713 --> 00:33:48,313
+And the embedding model I used is
+
+928
+00:33:46,213 --> 00:33:50,813
+particularly there to find semantically
+
+929
+00:33:48,313 --> 00:33:52,213
+similar results, right?
+
+930
+00:33:50,813 --> 00:33:54,013
+Um,
+
+931
+00:33:52,213 --> 00:33:56,113
+okay, cool. Anyway, that's what all of
+
+932
+00:33:54,013 --> 00:33:58,513
+that says.
+
+933
+00:33:56,113 --> 00:34:01,113
+Like I say, feel free to read it. Um,
+
+934
+00:33:58,513 --> 00:34:04,713
+now we can use
+
+935
+00:34:01,113 --> 00:34:07,213
+we can use it um, embeddings and vectors
+
+936
+00:34:04,713 --> 00:34:10,113
+uh, within Neo4j to find semantically
+
+937
+00:34:07,213 --> 00:34:10,113
+similar results.
+
+938
+00:34:11,113 --> 00:34:14,913
+So,
+
+939
+00:34:13,013 --> 00:34:16,313
+um, we're using the same database that
+
+940
+00:34:14,913 --> 00:34:19,013
+we had a very quick look at earlier,
+
+941
+00:34:16,313 --> 00:34:21,813
+that kind of database of movies.
+
+942
+00:34:19,013 --> 00:34:25,613
+Um, and I have um, loaded into that
+
+943
+00:34:21,813 --> 00:34:27,513
+uh, in into the database you've got um,
+
+944
+00:34:25,613 --> 00:34:28,913
+some embeddings for movie plots. So, we
+
+945
+00:34:27,513 --> 00:34:30,013
+saw that with for every movie there was
+
+946
+00:34:28,913 --> 00:34:31,212
+a plot like you know, this blah blah
+
+947
+00:34:30,013 --> 00:34:32,913
+blah blah blah.
+
+948
+00:34:31,212 --> 00:34:33,913
+Um, and I've loaded embeddings for them.
+
+949
+00:34:32,913 --> 00:34:35,113
+So, hopefully we can see those
+
+950
+00:34:33,913 --> 00:34:37,013
+embeddings.
+
+951
+00:34:35,113 --> 00:34:38,712
+Yeah, so I've just gone back and like
+
+952
+00:34:37,013 --> 00:34:40,413
+returned
+
+953
+00:34:38,712 --> 00:34:42,214
+find all the all the
+
+954
+00:34:40,413 --> 00:34:44,513
+uh, movie nodes that have got a plot
+
+955
+00:34:42,214 --> 00:34:47,714
+embedding, i.e. it's not null, right?
+
+956
+00:34:44,513 --> 00:34:49,714
+So for example, Toy Story uh
+
+957
+00:34:47,714 --> 00:34:51,814
+um sorry the plot for Toy Story is a
+
+958
+00:34:49,714 --> 00:34:53,414
+cowboy doll is profoundly threatened and
+
+959
+00:34:51,814 --> 00:34:55,714
+jealous when a spaceman
+
+960
+00:34:53,414 --> 00:34:56,914
+figure supplants him as the top player.
+
+961
+00:34:55,714 --> 00:34:58,514
+If you've seen the movie that that's
+
+962
+00:34:56,914 --> 00:35:00,714
+cool right?
+
+963
+00:34:58,514 --> 00:35:04,014
+Um and
+
+964
+00:35:00,714 --> 00:35:06,514
+for each one of these plots
+
+965
+00:35:04,014 --> 00:35:08,114
+I've created an embedding, yeah? So I
+
+966
+00:35:06,514 --> 00:35:10,514
+went off and I used that embedding model
+
+967
+00:35:08,114 --> 00:35:12,614
+to create a vector, yeah? Big big old
+
+968
+00:35:10,514 --> 00:35:13,814
+list of numbers uh for each one of those
+
+969
+00:35:12,614 --> 00:35:15,414
+plots.
+
+970
+00:35:13,814 --> 00:35:19,814
+So this is the one for Toy Story. It's
+
+971
+00:35:15,414 --> 00:35:19,814
+massive. It goes on forever, right? Oh.
+
+972
+00:35:21,114 --> 00:35:25,214
+So I pressed back by mistake.
+
+973
+00:35:23,614 --> 00:35:27,614
+Um
+
+974
+00:35:25,214 --> 00:35:29,014
+but I can use that embedding model to
+
+975
+00:35:27,614 --> 00:35:31,514
+find
+
+976
+00:35:29,014 --> 00:35:33,014
+similar movies, right?
+
+977
+00:35:31,514 --> 00:35:35,914
+So there's a piece this is this piece of
+
+978
+00:35:33,014 --> 00:35:35,914
+cipher we're looking at here.
+
+979
+00:35:36,714 --> 00:35:40,514
+Um and if I just sort of just talk
+
+980
+00:35:39,014 --> 00:35:44,214
+through how this works
+
+981
+00:35:40,514 --> 00:35:46,614
+um so this match goes off and finds
+
+982
+00:35:44,214 --> 00:35:48,514
+that pattern. We talk about patterns,
+
+983
+00:35:46,614 --> 00:35:50,814
+right? In this case it's looking for a
+
+984
+00:35:48,514 --> 00:35:53,114
+node that has a label of movie that has
+
+985
+00:35:50,814 --> 00:35:55,214
+a title property of Toy Story, yeah? So
+
+986
+00:35:53,114 --> 00:35:56,514
+it goes off and finds
+
+987
+00:35:55,214 --> 00:35:57,414
+that pattern.
+
+988
+00:35:56,514 --> 00:35:58,914
+Um
+
+989
+00:35:57,414 --> 00:36:00,814
+there and it uses this function
+
+990
+00:35:58,914 --> 00:36:02,814
+db.index.vector.query
+
+991
+00:36:00,814 --> 00:36:04,814
+nodes. So there's a vector index, so a
+
+992
+00:36:02,814 --> 00:36:05,814
+way of searching vectors,
+
+993
+00:36:04,814 --> 00:36:08,014
+yeah?
+
+994
+00:36:05,814 --> 00:36:09,514
+Um it happens to be called movie plots.
+
+995
+00:36:08,014 --> 00:36:10,814
+Um that's just because I decided that
+
+996
+00:36:09,514 --> 00:36:12,914
+was what I wanted to call it. So I'm
+
+997
+00:36:10,814 --> 00:36:15,214
+saying query the nodes within the movie
+
+998
+00:36:12,914 --> 00:36:17,214
+plots vector index. I want six results
+
+999
+00:36:15,214 --> 00:36:19,714
+back and what I want you to query them
+
+1000
+00:36:17,214 --> 00:36:21,414
+against is
+
+1001
+00:36:19,714 --> 00:36:24,514
+the plot embedding
+
+1002
+00:36:21,414 --> 00:36:25,714
+for the movie I just got back.
+
+1003
+00:36:24,514 --> 00:36:28,214
+Yeah?
+
+1004
+00:36:25,714 --> 00:36:29,614
+Right? Um yield give me the node and the
+
+1005
+00:36:28,214 --> 00:36:30,514
+score, right? Let's just run it we'll
+
+1006
+00:36:29,614 --> 00:36:32,714
+have a look.
+
+1007
+00:36:30,514 --> 00:36:34,514
+So if I run this the output of running
+
+1008
+00:36:32,714 --> 00:36:36,514
+this is I basically said
+
+1009
+00:36:34,514 --> 00:36:38,714
+you know find me movies that are similar
+
+1010
+00:36:36,514 --> 00:36:40,514
+to Toy Story, yeah? And I get a score
+
+1011
+00:36:38,714 --> 00:36:41,314
+back which is a value between zero and
+
+1012
+00:36:40,514 --> 00:36:42,514
+one.
+
+1013
+00:36:41,314 --> 00:36:45,716
+Now this is like
+
+1014
+00:36:42,514 --> 00:36:47,916
+so the first most similar movie to the
+
+1015
+00:36:45,716 --> 00:36:50,816
+to to Toy Story is Toy Story, yeah? With
+
+1016
+00:36:47,916 --> 00:36:51,716
+a you know 0.96 beer, basically one,
+
+1017
+00:36:50,816 --> 00:36:53,916
+yeah?
+
+1018
+00:36:51,716 --> 00:36:56,916
+Um but then it gives me
+
+1019
+00:36:53,916 --> 00:36:59,016
+other movies that in terms of its plot,
+
+1020
+00:36:56,916 --> 00:37:01,716
+yeah, are similar
+
+1021
+00:36:59,016 --> 00:37:04,316
+uh to to Toy Story. So you know a young
+
+1022
+00:37:01,716 --> 00:37:05,115
+boy must restore order and it gives me a
+
+1023
+00:37:04,316 --> 00:37:07,115
+you know
+
+1024
+00:37:05,115 --> 00:37:10,615
+a a score out of one in terms of how
+
+1025
+00:37:07,115 --> 00:37:11,615
+semantically similar that is, right?
+
+1026
+00:37:10,615 --> 00:37:13,016
+Um
+
+1027
+00:37:11,615 --> 00:37:14,716
+cool.
+
+1028
+00:37:13,016 --> 00:37:16,816
+If you're having a have a go, run that
+
+1029
+00:37:14,716 --> 00:37:18,016
+query. You should be able to run it.
+
+1030
+00:37:16,816 --> 00:37:19,216
+Um
+
+1031
+00:37:18,016 --> 00:37:21,416
+have a look at different movies. I'm
+
+1032
+00:37:19,216 --> 00:37:21,416
+going to
+
+1033
+00:37:23,615 --> 00:37:28,115
+Anybody on movie they particularly like?
+
+1034
+00:37:25,615 --> 00:37:28,115
+People's
+
+1035
+00:37:31,916 --> 00:37:34,615
+>> Avatar.
+
+1036
+00:37:32,716 --> 00:37:35,615
+>> Avatar.
+
+1037
+00:37:34,615 --> 00:37:37,416
+I'm not sure that's in the database.
+
+1038
+00:37:35,615 --> 00:37:40,216
+I'll find out find out in a minute. Is
+
+1039
+00:37:37,416 --> 00:37:40,216
+that right? Avatar?
+
+1040
+00:37:40,516 --> 00:37:43,216
+Yeah, it's not there.
+
+1041
+00:37:47,216 --> 00:37:49,316
+Um
+
+1042
+00:37:50,115 --> 00:37:53,316
+I think I think there's a weird
+
+1043
+00:37:56,716 --> 00:37:59,816
+asked
+
+1044
+00:37:58,615 --> 00:38:02,416
+So I think do you reckon it's the full
+
+1045
+00:37:59,816 --> 00:38:02,416
+title though?
+
+1046
+00:38:04,216 --> 00:38:06,716
+Yeah, hang on.
+
+1047
+00:38:08,115 --> 00:38:11,016
+So the thing that I did is I didn't
+
+1048
+00:38:09,516 --> 00:38:14,516
+create embeddings for all of the movies
+
+1049
+00:38:11,016 --> 00:38:16,115
+that might be why I'm having problems.
+
+1050
+00:38:14,516 --> 00:38:18,316
+So let's this is the list of all the
+
+1051
+00:38:16,115 --> 00:38:20,615
+films that have embeddings.
+
+1052
+00:38:18,316 --> 00:38:22,115
+Uh if we go go go
+
+1053
+00:38:20,615 --> 00:38:23,416
+further up there's a there's there's
+
+1054
+00:38:22,115 --> 00:38:27,516
+that query that lists all the movies
+
+1055
+00:38:23,416 --> 00:38:27,516
+that have embeddings. I don't know. Uh
+
+1056
+00:38:27,615 --> 00:38:30,615
+Ace Ventura Nature Calls. I can't
+
+1057
+00:38:29,316 --> 00:38:34,016
+imagine what is
+
+1058
+00:38:30,615 --> 00:38:34,016
+semantically similar to that.
+
+1059
+00:38:38,316 --> 00:38:40,416
+Uh
+
+1060
+00:38:41,115 --> 00:38:43,816
+so
+
+1061
+00:38:42,615 --> 00:38:45,816
+I mean that's interesting I suppose,
+
+1062
+00:38:43,816 --> 00:38:48,317
+isn't it? The movie that's most similar
+
+1063
+00:38:45,816 --> 00:38:50,917
+to Ace Ventura When Nature Calls, which
+
+1064
+00:38:48,317 --> 00:38:53,317
+I believe is the sequel to Ace Ventura:
+
+1065
+00:38:50,917 --> 00:38:54,817
+Pet Detective. Right?
+
+1066
+00:38:53,317 --> 00:38:56,017
+Um,
+
+1067
+00:38:54,817 --> 00:38:58,617
+return of the Pink Panther, blah blah
+
+1068
+00:38:56,017 --> 00:38:58,617
+blah blah blah. Anyway.
+
+1069
+00:38:58,717 --> 00:39:01,017
+Um,
+
+1070
+00:39:02,117 --> 00:39:07,517
+but that's how we can use embeddings
+
+1071
+00:39:04,917 --> 00:39:09,617
+and vectors to find semantically similar
+
+1072
+00:39:07,517 --> 00:39:11,417
+or similar results of unstructured data.
+
+1073
+00:39:09,617 --> 00:39:13,617
+Right? Um, they're a they're a helpful
+
+1074
+00:39:11,417 --> 00:39:13,617
+tool.
+
+1075
+00:39:14,017 --> 00:39:17,917
+Um,
+
+1076
+00:39:15,517 --> 00:39:17,917
+and
+
+1077
+00:39:23,117 --> 00:39:28,617
+we can also use Cipher to find
+
+1078
+00:39:26,317 --> 00:39:31,517
+uh and to create our own embeddings. So
+
+1079
+00:39:28,617 --> 00:39:33,817
+in the last query what the last um query
+
+1080
+00:39:31,517 --> 00:39:35,417
+that we saw what what I did was I went
+
+1081
+00:39:33,817 --> 00:39:37,717
+and found a movie that had an embedding
+
+1082
+00:39:35,417 --> 00:39:40,717
+then went found similar movies to that.
+
+1083
+00:39:37,717 --> 00:39:43,717
+Um, we can also use a function in Cipher
+
+1084
+00:39:40,717 --> 00:39:47,517
+to generate our own embedding.
+
+1085
+00:39:43,717 --> 00:39:50,617
+Right? So so for example, um
+
+1086
+00:39:47,517 --> 00:39:50,617
+if I use this query
+
+1087
+00:39:51,317 --> 00:39:56,017
+I'm going to have to put in my OpenAI
+
+1088
+00:39:53,117 --> 00:39:58,717
+token that I shared with you guys.
+
+1089
+00:39:56,017 --> 00:39:58,717
+This one here.
+
+1090
+00:39:58,817 --> 00:40:00,917
+Um,
+
+1091
+00:40:02,217 --> 00:40:05,417
+so let's just talk about what this does.
+
+1092
+00:40:03,717 --> 00:40:06,817
+So this uses a function to create an
+
+1093
+00:40:05,417 --> 00:40:08,617
+encoding. So to
+
+1094
+00:40:06,817 --> 00:40:10,817
+encode a piece of text. In this case the
+
+1095
+00:40:08,617 --> 00:40:11,717
+text is a mysterious spaceship lands on
+
+1096
+00:40:10,817 --> 00:40:13,517
+Earth.
+
+1097
+00:40:11,717 --> 00:40:15,017
+Um, we have to pass our token because
+
+1098
+00:40:13,517 --> 00:40:16,517
+we're going to use OpenAI's embedding
+
+1099
+00:40:15,017 --> 00:40:17,717
+model to do that.
+
+1100
+00:40:16,517 --> 00:40:19,517
+Um, and then it's going to do exactly
+
+1101
+00:40:17,717 --> 00:40:20,817
+the same thing. It's going to query it's
+
+1102
+00:40:19,517 --> 00:40:23,317
+going to query those nodes using that
+
+1103
+00:40:20,817 --> 00:40:24,617
+vector index and then return stuff.
+
+1104
+00:40:23,317 --> 00:40:26,617
+And we see you know we see the same
+
+1105
+00:40:24,617 --> 00:40:28,017
+results but now
+
+1106
+00:40:26,617 --> 00:40:30,317
+I don't have to pass it something that
+
+1107
+00:40:28,017 --> 00:40:32,317
+already exists. I can pass it any
+
+1108
+00:40:30,317 --> 00:40:34,017
+any kind of query. Yeah, any kind of
+
+1109
+00:40:32,317 --> 00:40:35,917
+like you know so this is you know a
+
+1110
+00:40:34,017 --> 00:40:38,517
+mysterious spaceship lands on Earth. You
+
+1111
+00:40:35,917 --> 00:40:38,517
+know uh
+
+1112
+00:40:41,617 --> 00:40:44,317
+revenge
+
+1113
+00:40:44,617 --> 00:40:48,117
+and love.
+
+1114
+00:40:45,917 --> 00:40:48,117
+Well,
+
+1115
+00:40:49,017 --> 00:40:52,118
+Heavenly Creatures, not a film I've ever
+
+1116
+00:40:50,618 --> 00:40:53,518
+seen,
+
+1117
+00:40:52,118 --> 00:40:55,218
+Um,
+
+1118
+00:40:53,518 --> 00:40:56,918
+but now we can start to see that sort of
+
+1119
+00:40:55,218 --> 00:40:59,118
+connection between, you know, prompts
+
+1120
+00:40:56,918 --> 00:41:01,818
+and questions and finding relevant
+
+1121
+00:40:59,118 --> 00:41:03,918
+informa relevant unstructured data.
+
+1122
+00:41:01,818 --> 00:41:03,918
+Yeah.
+
+1123
+00:41:05,818 --> 00:41:10,018
+Right.
+
+1124
+00:41:07,618 --> 00:41:10,018
+You all okay?
+
+1125
+00:41:11,018 --> 00:41:13,618
+Yeah.
+
+1126
+00:41:12,218 --> 00:41:16,318
+I'm just going to quickly check on the
+
+1127
+00:41:13,618 --> 00:41:16,318
+chat to make sure
+
+1128
+00:41:21,318 --> 00:41:25,618
+Oh, it sounds like there's some
+
+1129
+00:41:22,818 --> 00:41:27,618
+challenges with the live feed.
+
+1130
+00:41:25,618 --> 00:41:28,818
+Oh, okay. All right. I'll
+
+1131
+00:41:27,618 --> 00:41:30,118
+Okay. I'll
+
+1132
+00:41:28,818 --> 00:41:32,318
+I'll leave that to you.
+
+1133
+00:41:30,118 --> 00:41:34,318
+Right. So just in the room,
+
+1134
+00:41:32,318 --> 00:41:35,418
+anybody got to this stage?
+
+1135
+00:41:34,318 --> 00:41:37,418
+People following along? Yeah, you've
+
+1136
+00:41:35,418 --> 00:41:38,118
+correct written your own little query?
+
+1137
+00:41:37,418 --> 00:41:39,718
+Yeah.
+
+1138
+00:41:38,118 --> 00:41:41,118
+Nice.
+
+1139
+00:41:39,718 --> 00:41:42,818
+Yeah.
+
+1140
+00:41:41,118 --> 00:41:46,018
+Person in yellow, you've been very
+
+1141
+00:41:42,818 --> 00:41:47,618
+helpful and waved at me. You all good?
+
+1142
+00:41:46,018 --> 00:41:49,318
+Good. Okay, right.
+
+1143
+00:41:47,618 --> 00:41:50,218
+All right, lovely.
+
+1144
+00:41:49,318 --> 00:41:51,918
+So
+
+1145
+00:41:50,218 --> 00:41:54,718
+just to kind of other thing I wanted to
+
+1146
+00:41:51,918 --> 00:41:55,818
+show you is um how we can use Python to
+
+1147
+00:41:54,718 --> 00:41:57,618
+create these embeddings. You know,
+
+1148
+00:41:55,818 --> 00:41:58,818
+creating these embeddings was not magic,
+
+1149
+00:41:57,618 --> 00:42:01,118
+right? You know, um there was a
+
+1150
+00:41:58,818 --> 00:42:03,418
+relatively simple program, simple Python
+
+1151
+00:42:01,118 --> 00:42:06,718
+program that I created to do that. Um,
+
+1152
+00:42:03,418 --> 00:42:08,718
+so if we uh go back to our go go go to
+
+1153
+00:42:06,718 --> 00:42:10,218
+our environment,
+
+1154
+00:42:08,718 --> 00:42:11,618
+our dev environment, we'll see under
+
+1155
+00:42:10,218 --> 00:42:13,918
+this first
+
+1156
+00:42:11,618 --> 00:42:17,018
+one-dash knowledge graphs and vectors,
+
+1157
+00:42:13,918 --> 00:42:18,818
+um there is a program that that I
+
+1158
+00:42:17,018 --> 00:42:20,818
+created called
+
+1159
+00:42:18,818 --> 00:42:23,018
+create embeddings. Yeah.
+
+1160
+00:42:20,818 --> 00:42:25,718
+Um, and you know, I can pass some any
+
+1161
+00:42:23,018 --> 00:42:25,718
+piece of text to it.
+
+1162
+00:42:26,118 --> 00:42:29,118
+Yeah.
+
+1163
+00:42:26,918 --> 00:42:29,118
+So here
+
+1164
+00:42:31,718 --> 00:42:35,518
+Uh and if I run that
+
+1165
+00:42:37,018 --> 00:42:41,418
+Uh uh
+
+1166
+00:42:38,718 --> 00:42:41,418
+Yeah, stop it.
+
+1167
+00:42:41,918 --> 00:42:45,818
+I run that
+
+1168
+00:42:43,718 --> 00:42:47,618
+um I get an embedding back, right?
+
+1169
+00:42:45,818 --> 00:42:49,618
+So I just kind of wanted to show that
+
+1170
+00:42:47,618 --> 00:42:51,418
+creating creating embeddings is not a
+
+1171
+00:42:49,618 --> 00:42:52,720
+difficult process, right? You know, and
+
+1172
+00:42:51,418 --> 00:42:55,020
+essentially what I did was I created a
+
+1173
+00:42:52,720 --> 00:42:56,120
+program that uh ran that a thousand
+
+1174
+00:42:55,020 --> 00:42:58,020
+times,
+
+1175
+00:42:56,120 --> 00:43:00,820
+yeah, and just inserted those embeddings
+
+1176
+00:42:58,020 --> 00:43:01,920
+into the database, yeah.
+
+1177
+00:43:00,820 --> 00:43:03,920
+All right.
+
+1178
+00:43:01,920 --> 00:43:04,920
+Cool.
+
+1179
+00:43:03,920 --> 00:43:07,820
+All right.
+
+1180
+00:43:04,920 --> 00:43:07,820
+We feeling good? Should we move on?
+
+1181
+00:43:10,520 --> 00:43:13,420
+Yes, of course.
+
+1182
+00:43:11,520 --> 00:43:14,520
+>> From the cipher text when you're calling
+
+1183
+00:43:13,420 --> 00:43:16,920
+OpenAI,
+
+1184
+00:43:14,520 --> 00:43:18,120
+is that a function you define
+
+1185
+00:43:16,920 --> 00:43:20,520
+or is that a method?
+
+1186
+00:43:18,120 --> 00:43:22,120
+>> Uh so
+
+1187
+00:43:20,520 --> 00:43:23,320
+the question I've been asked is what is
+
+1188
+00:43:22,120 --> 00:43:25,220
+this?
+
+1189
+00:43:23,320 --> 00:43:26,820
+Yeah, so that is a that is a cipher
+
+1190
+00:43:25,220 --> 00:43:27,920
+function. It's a function that is part
+
+1191
+00:43:26,820 --> 00:43:29,120
+of cipher.
+
+1192
+00:43:27,920 --> 00:43:33,020
+Yeah.
+
+1193
+00:43:29,120 --> 00:43:33,020
+Yeah, that one is uh there's um
+
+1194
+00:43:33,220 --> 00:43:36,920
+slight aside um
+
+1195
+00:43:34,920 --> 00:43:38,520
+uh there are there are plugins for near
+
+1196
+00:43:36,920 --> 00:43:40,320
+for near for J that we, you know,
+
+1197
+00:43:38,520 --> 00:43:43,220
+provide as part of near for J. There is
+
+1198
+00:43:40,320 --> 00:43:44,320
+a GenAI plugin and it that just happens
+
+1199
+00:43:43,220 --> 00:43:45,720
+to be that one that just got that
+
+1200
+00:43:44,320 --> 00:43:47,620
+function in it.
+
+1201
+00:43:45,720 --> 00:43:49,320
+Yeah. There are other useful functions
+
+1202
+00:43:47,620 --> 00:43:50,510
+for working with GenAI applications in
+
+1203
+00:43:49,320 --> 00:43:51,920
+that plugin.
+
+1204
+00:43:50,510 --> 00:43:54,220
+[snorts]
+
+1205
+00:43:51,920 --> 00:43:57,220
+All right. So um let's go through a
+
+1206
+00:43:54,220 --> 00:43:59,220
+process of like creating a vector index.
+
+1207
+00:43:57,220 --> 00:44:00,820
+So again um one of the things that I
+
+1208
+00:43:59,220 --> 00:44:02,720
+that I I suppose I just wanted to sort
+
+1209
+00:44:00,820 --> 00:44:05,920
+of note is, you know, we're thinking
+
+1210
+00:44:02,720 --> 00:44:07,320
+mostly about unstructured text data.
+
+1211
+00:44:05,920 --> 00:44:08,920
+Yeah, but it doesn't have to be. It
+
+1212
+00:44:07,320 --> 00:44:12,020
+could be it
+
+1213
+00:44:08,920 --> 00:44:13,520
+You can create embeddings for any type
+
+1214
+00:44:12,020 --> 00:44:15,820
+of data providing there isn't it there
+
+1215
+00:44:13,520 --> 00:44:18,520
+is an embedding model by which to do it.
+
+1216
+00:44:15,820 --> 00:44:20,820
+Um so I have loaded um one of the things
+
+1217
+00:44:18,520 --> 00:44:23,020
+that this database of movies contains is
+
+1218
+00:44:20,820 --> 00:44:24,120
+the posters of the movies.
+
+1219
+00:44:23,020 --> 00:44:26,020
+Yeah.
+
+1220
+00:44:24,120 --> 00:44:27,320
+Um so there are
+
+1221
+00:44:26,020 --> 00:44:28,920
+uh movie posters in there. So for
+
+1222
+00:44:27,320 --> 00:44:30,420
+example this is the
+
+1223
+00:44:28,920 --> 00:44:32,020
+I don't know why I always use Toy Story.
+
+1224
+00:44:30,420 --> 00:44:33,520
+This is the poster for the movie Toy
+
+1225
+00:44:32,020 --> 00:44:35,520
+Story yeah and if you kind of run that
+
+1226
+00:44:33,520 --> 00:44:39,120
+cipher you can see it. Um so I and I
+
+1227
+00:44:35,520 --> 00:44:41,020
+have created an a poster embedding for
+
+1228
+00:44:39,120 --> 00:44:43,520
+the movies or a thousand of the movies
+
+1229
+00:44:41,020 --> 00:44:45,220
+that are that are in this database.
+
+1230
+00:44:43,520 --> 00:44:47,320
+Um so if you want to kind of go through
+
+1231
+00:44:45,220 --> 00:44:48,620
+that process of creating a vector index
+
+1232
+00:44:47,320 --> 00:44:50,920
+I've kind of keep giving you the cipher
+
+1233
+00:44:48,620 --> 00:44:53,820
+to do it uh and then
+
+1234
+00:44:50,920 --> 00:44:58,021
+um you can use the same process
+
+1235
+00:44:53,820 --> 00:45:00,021
+uh to find similar movie posters.
+
+1236
+00:44:58,021 --> 00:45:00,021
+Yeah.
+
+1237
+00:45:01,321 --> 00:45:04,121
+So I'm just going to create the index.
+
+1238
+00:45:03,121 --> 00:45:05,621
+It's nothing particularly difficult
+
+1239
+00:45:04,121 --> 00:45:09,221
+about it. I won't go into detail. You
+
+1240
+00:45:05,621 --> 00:45:11,621
+can read it if you if you want. Um
+
+1241
+00:45:09,221 --> 00:45:13,021
+I can show the index indexes if it's see
+
+1242
+00:45:11,621 --> 00:45:14,621
+if it's there. It is there. It's been
+
+1243
+00:45:13,021 --> 00:45:15,621
+created. That's good.
+
+1244
+00:45:14,621 --> 00:45:17,421
+Um
+
+1245
+00:45:15,621 --> 00:45:20,921
+and then I can use a very similar query.
+
+1246
+00:45:17,421 --> 00:45:23,521
+So in this case I'm matching the um
+
+1247
+00:45:20,921 --> 00:45:25,321
+the the the movie Babe, right? The one
+
+1248
+00:45:23,521 --> 00:45:26,921
+the one about the pig. Um and then I'm
+
+1249
+00:45:25,321 --> 00:45:30,121
+using the same query to query that
+
+1250
+00:45:26,921 --> 00:45:33,121
+vector again, but instead of finding um
+
+1251
+00:45:30,121 --> 00:45:34,921
+movie posters, I'm finding sorry, movie
+
+1252
+00:45:33,121 --> 00:45:37,321
+plots, I'm finding movie posters that
+
+1253
+00:45:34,921 --> 00:45:37,321
+are similar.
+
+1254
+00:45:37,621 --> 00:45:42,821
+So yeah, have a go.
+
+1255
+00:45:40,521 --> 00:45:44,921
+So in this case uh you know um Babe,
+
+1256
+00:45:42,821 --> 00:45:47,621
+Spankingly Similar, Lassie and before
+
+1257
+00:45:44,921 --> 00:45:50,221
+the rain. I kind of get it. I used the I
+
+1258
+00:45:47,621 --> 00:45:52,621
+used an embedding model called Clip.
+
+1259
+00:45:50,221 --> 00:45:52,621
+You okay?
+
+1260
+00:45:53,921 --> 00:45:57,221
+>> Yeah, um can we create embeddings
+
+1261
+00:46:01,621 --> 00:46:04,721
+>> Uh yeah, I mean if there's an embedding
+
+1262
+00:46:03,221 --> 00:46:06,321
+model uh
+
+1263
+00:46:04,721 --> 00:46:08,921
+that supports what you're trying to
+
+1264
+00:46:06,321 --> 00:46:11,721
+embed, then absolutely. Yeah.
+
+1265
+00:46:08,921 --> 00:46:11,721
+Yeah. Um
+
+1266
+00:46:13,321 --> 00:46:16,521
+I'm not sure of the use case around
+
+1267
+00:46:14,821 --> 00:46:18,721
+creating an embedding for like tables of
+
+1268
+00:46:16,521 --> 00:46:19,621
+text, but it should you know it's
+
+1269
+00:46:18,721 --> 00:46:21,221
+Yeah.
+
+1270
+00:46:19,621 --> 00:46:24,421
+I mean a table of text is just formatted
+
+1271
+00:46:21,221 --> 00:46:24,421
+text, so yeah.
+
+1272
+00:46:25,921 --> 00:46:28,121
+All right.
+
+1273
+00:46:28,821 --> 00:46:33,321
+Um
+
+1274
+00:46:30,921 --> 00:46:33,321
+cool.
+
+1275
+00:46:34,821 --> 00:46:37,821
+Right. So let's just kind of take a
+
+1276
+00:46:36,121 --> 00:46:39,521
+moment to sort of you know while you
+
+1277
+00:46:37,821 --> 00:46:41,321
+while you're having a go sort of trying
+
+1278
+00:46:39,521 --> 00:46:42,421
+some of these some some of these
+
+1279
+00:46:41,321 --> 00:46:44,121
+queries.
+
+1280
+00:46:42,421 --> 00:46:46,221
+Uh let's just sort of recap where we
+
+1281
+00:46:44,121 --> 00:46:46,221
+are.
+
+1282
+00:46:47,221 --> 00:46:50,121
+We have
+
+1283
+00:46:48,421 --> 00:46:52,821
+um
+
+1284
+00:46:50,121 --> 00:46:53,821
+looked at how we can find unstructured
+
+1285
+00:46:52,821 --> 00:46:56,421
+data
+
+1286
+00:46:53,821 --> 00:46:57,621
+that is similar to other unstructured
+
+1287
+00:46:56,421 --> 00:46:59,022
+data. Now
+
+1288
+00:46:57,621 --> 00:47:01,622
+and we've looked what we've looked at in
+
+1289
+00:46:59,022 --> 00:47:03,722
+this case is movie plots, right?
+
+1290
+00:47:01,622 --> 00:47:06,822
+But it could be
+
+1291
+00:47:03,722 --> 00:47:09,222
+technical documentation, it could be
+
+1292
+00:47:06,822 --> 00:47:11,122
+passages of a book, it could be
+
+1293
+00:47:09,222 --> 00:47:13,422
+uh
+
+1294
+00:47:11,122 --> 00:47:15,322
+customer feedback, yeah? It doesn't
+
+1295
+00:47:13,422 --> 00:47:16,522
+matter what it is, yeah?
+
+1296
+00:47:15,322 --> 00:47:20,422
+Um
+
+1297
+00:47:16,522 --> 00:47:22,622
+um so we have used embeddings,
+
+1298
+00:47:20,422 --> 00:47:24,922
+so we big list of numbers that represent
+
+1299
+00:47:22,622 --> 00:47:27,722
+something about some unstructured data
+
+1300
+00:47:24,922 --> 00:47:29,122
+um and we have used a vector index to
+
+1301
+00:47:27,722 --> 00:47:31,422
+index that
+
+1302
+00:47:29,122 --> 00:47:33,022
+those embeddings and use the index to be
+
+1303
+00:47:31,422 --> 00:47:36,022
+able to search against them, to be able
+
+1304
+00:47:33,022 --> 00:47:36,022
+to find things that are similar.
+
+1305
+00:47:36,422 --> 00:47:38,622
+All good?
+
+1306
+00:47:42,622 --> 00:47:47,022
+Okay.
+
+1307
+00:47:44,822 --> 00:47:49,022
+All right, let's move on.
+
+1308
+00:47:47,022 --> 00:47:51,222
+So we've been talking a lot about
+
+1309
+00:47:49,022 --> 00:47:52,922
+unstructured data and and you know, you
+
+1310
+00:47:51,222 --> 00:47:54,822
+guys have been using data that I have
+
+1311
+00:47:52,922 --> 00:47:58,122
+prepared for you. Um what we're going to
+
+1312
+00:47:54,822 --> 00:48:01,422
+move into now is actually looking and um
+
+1313
+00:47:58,122 --> 00:48:04,122
+at how we can create our own
+
+1314
+00:48:01,422 --> 00:48:04,822
+our own graph from unstructured data.
+
+1315
+00:48:04,122 --> 00:48:06,222
+Yeah?
+
+1316
+00:48:04,822 --> 00:48:07,522
+Um
+
+1317
+00:48:06,222 --> 00:48:08,822
+so there's a couple of things to talk
+
+1318
+00:48:07,522 --> 00:48:10,022
+about, you know, we've talked about
+
+1319
+00:48:08,822 --> 00:48:11,822
+we've talked about vectors, we've talked
+
+1320
+00:48:10,022 --> 00:48:13,522
+about graphs.
+
+1321
+00:48:11,822 --> 00:48:16,422
+We need to talk about chunking.
+
+1322
+00:48:13,522 --> 00:48:18,122
+Um so
+
+1323
+00:48:16,422 --> 00:48:19,722
+when we deal with you know, the plots
+
+1324
+00:48:18,122 --> 00:48:21,522
+that those movie plots that we looked at
+
+1325
+00:48:19,722 --> 00:48:24,522
+were relatively short. There were small
+
+1326
+00:48:21,522 --> 00:48:26,722
+pieces of piece pieces pieces of data.
+
+1327
+00:48:24,522 --> 00:48:28,122
+When we deal with large larger pieces of
+
+1328
+00:48:26,722 --> 00:48:30,322
+data, we need to think about how we
+
+1329
+00:48:28,122 --> 00:48:32,722
+break that data down into something that
+
+1330
+00:48:30,322 --> 00:48:34,222
+is first of all more digestible, but
+
+1331
+00:48:32,722 --> 00:48:35,322
+also something that's more relevant,
+
+1332
+00:48:34,222 --> 00:48:37,122
+right?
+
+1333
+00:48:35,322 --> 00:48:38,922
+Um so again, if we're using that use
+
+1334
+00:48:37,122 --> 00:48:40,522
+case of being able to semantically
+
+1335
+00:48:38,922 --> 00:48:41,622
+search for something
+
+1336
+00:48:40,522 --> 00:48:45,122
+um
+
+1337
+00:48:41,622 --> 00:48:47,222
+if I have got like a whole novel, right?
+
+1338
+00:48:45,122 --> 00:48:48,922
+It's going to appear in loads and loads
+
+1339
+00:48:47,222 --> 00:48:50,922
+and loads of things that are similar,
+
+1340
+00:48:48,922 --> 00:48:54,122
+yeah? But probably to a very low score,
+
+1341
+00:48:50,922 --> 00:48:56,922
+yeah? I need to find ways of making that
+
+1342
+00:48:54,122 --> 00:48:56,922
+uh that data
+
+1343
+00:48:57,022 --> 00:49:00,724
+more relevant, yeah?
+
+1344
+00:48:58,722 --> 00:49:02,324
+And splitting it into bits. And that's
+
+1345
+00:49:00,724 --> 00:49:04,224
+and that's what what we mean what we
+
+1346
+00:49:02,324 --> 00:49:06,424
+mean by chunking.
+
+1347
+00:49:04,224 --> 00:49:09,624
+So like, what you are going to do is you
+
+1348
+00:49:06,424 --> 00:49:10,924
+are going to take um
+
+1349
+00:49:09,624 --> 00:49:12,724
+the well, you you're going to take some
+
+1350
+00:49:10,924 --> 00:49:15,524
+unstructured data. In this case, it's
+
+1351
+00:49:12,724 --> 00:49:17,324
+it's the text for a course, yeah?
+
+1352
+00:49:15,524 --> 00:49:18,524
+Yeah. Um
+
+1353
+00:49:17,324 --> 00:49:20,824
+it but again, it doesn't matter what it
+
+1354
+00:49:18,524 --> 00:49:22,824
+is. Uh and we're going to create this
+
+1355
+00:49:20,824 --> 00:49:24,924
+idea of a of a graph structure which is,
+
+1356
+00:49:22,824 --> 00:49:26,324
+you know, a course has modules, modules
+
+1357
+00:49:24,924 --> 00:49:28,524
+have lessons, lessons contain
+
+1358
+00:49:26,324 --> 00:49:29,724
+paragraphs, yeah? Uh and I want you to
+
+1359
+00:49:28,524 --> 00:49:32,024
+go through that process of actually
+
+1360
+00:49:29,724 --> 00:49:34,424
+creating a graph, creating the
+
+1361
+00:49:32,024 --> 00:49:35,324
+embeddings for each one of those bits,
+
+1362
+00:49:34,424 --> 00:49:36,524
+yeah?
+
+1363
+00:49:35,324 --> 00:49:37,824
+So in this case, the chunks of the
+
+1364
+00:49:36,524 --> 00:49:40,724
+paragraphs, so we break them into
+
+1365
+00:49:37,824 --> 00:49:44,024
+paragraphs um and yeah, kind of moving
+
+1366
+00:49:40,724 --> 00:49:45,724
+on to on onto create to create a graph.
+
+1367
+00:49:44,024 --> 00:49:49,024
+All right.
+
+1368
+00:49:45,724 --> 00:49:49,024
+So let's do some programming.
+
+1369
+00:49:49,124 --> 00:49:54,624
+If we look in here, one of the things
+
+1370
+00:49:51,424 --> 00:49:56,224
+you'll notice under this 1- Knowledge
+
+1371
+00:49:54,624 --> 00:49:57,424
+Graphs and Vectors, there is a data
+
+1372
+00:49:56,224 --> 00:49:59,124
+folder.
+
+1373
+00:49:57,424 --> 00:50:01,824
+This is the this is the unstructured
+
+1374
+00:49:59,124 --> 00:50:04,024
+data that I that um we're going to
+
+1375
+00:50:01,824 --> 00:50:05,624
+create a graph from, create embeddings
+
+1376
+00:50:04,024 --> 00:50:07,024
+for. We're going to chunk each one of
+
+1377
+00:50:05,624 --> 00:50:10,524
+these lessons and we're going to create
+
+1378
+00:50:07,024 --> 00:50:12,424
+embeddings for each one of these um
+
+1379
+00:50:10,524 --> 00:50:14,524
+each one of these lessons
+
+1380
+00:50:12,424 --> 00:50:15,924
+so we can ultimately so we so we can
+
+1381
+00:50:14,524 --> 00:50:17,524
+search it.
+
+1382
+00:50:15,924 --> 00:50:19,024
+All right. Um so if we look, you know,
+
+1383
+00:50:17,524 --> 00:50:21,724
+this data here
+
+1384
+00:50:19,024 --> 00:50:24,924
+um is this too small? I just suddenly
+
+1385
+00:50:21,724 --> 00:50:24,924
+realised this is tiny, isn't it?
+
+1386
+00:50:25,024 --> 00:50:28,124
+Let me make it bigger. That better?
+
+1387
+00:50:28,324 --> 00:50:34,524
+Okay, nice. So each one of these folders
+
+1388
+00:50:30,524 --> 00:50:34,524
+contains uh a
+
+1389
+00:50:35,924 --> 00:50:38,624
+a lesson,
+
+1390
+00:50:37,424 --> 00:50:41,224
+yeah?
+
+1391
+00:50:38,624 --> 00:50:43,424
+Um and it's it's just unstructured text.
+
+1392
+00:50:41,224 --> 00:50:46,324
+It's it's a course that I wrote about
+
+1393
+00:50:43,424 --> 00:50:47,624
+LLMs, about large large language models.
+
+1394
+00:50:46,324 --> 00:50:50,024
+Again, it doesn't matter what it is.
+
+1395
+00:50:47,624 --> 00:50:51,324
+It's just a big blob of text, yeah? It
+
+1396
+00:50:50,024 --> 00:50:52,424
+could be PDF documents, it could be
+
+1397
+00:50:51,324 --> 00:50:54,224
+whatever.
+
+1398
+00:50:52,424 --> 00:50:56,024
+Um that's what so that's what we are
+
+1399
+00:50:54,224 --> 00:50:58,024
+going to do.
+
+1400
+00:50:56,024 --> 00:50:59,324
+Um
+
+1401
+00:50:58,024 --> 00:51:02,524
+so
+
+1402
+00:50:59,324 --> 00:51:03,325
+there is a program in here. So the first
+
+1403
+00:51:02,524 --> 00:51:04,325
+thing we're going to do is we're going
+
+1404
+00:51:03,325 --> 00:51:05,925
+to load that concept, we're going to
+
+1405
+00:51:04,325 --> 00:51:07,125
+load all those text documents we're
+
+1406
+00:51:05,925 --> 00:51:08,625
+going to and we're and we're going to
+
+1407
+00:51:07,125 --> 00:51:13,025
+chunk it.
+
+1408
+00:51:08,625 --> 00:51:14,425
+So if we look in here, there is a
+
+1409
+00:51:13,025 --> 00:51:16,025
+program called
+
+1410
+00:51:14,425 --> 00:51:17,525
+create vector,
+
+1411
+00:51:16,025 --> 00:51:19,525
+yeah,
+
+1412
+00:51:17,525 --> 00:51:21,425
+um which loads the lesson lesson
+
+1413
+00:51:19,525 --> 00:51:23,225
+documents, creates a text splitter, so
+
+1414
+00:51:21,425 --> 00:51:25,125
+we use a uh we're going to split that
+
+1415
+00:51:23,225 --> 00:51:26,625
+text up, um we're going to split
+
+1416
+00:51:25,125 --> 00:51:28,125
+documents into chunks and then we're
+
+1417
+00:51:26,625 --> 00:51:31,025
+going to um
+
+1418
+00:51:28,125 --> 00:51:33,325
+create a vector from it, right?
+
+1419
+00:51:31,025 --> 00:51:33,325
+So
+
+1420
+00:51:33,425 --> 00:51:38,325
+there you go, have a go.
+
+1421
+00:51:35,525 --> 00:51:39,725
+Um I'll do the same same as well.
+
+1422
+00:51:38,325 --> 00:51:41,525
+Um but yeah,
+
+1423
+00:51:39,725 --> 00:51:43,225
+if we open up this program here, it's
+
+1424
+00:51:41,525 --> 00:51:45,325
+create vector file.
+
+1425
+00:51:43,225 --> 00:51:48,525
+This is the starter program
+
+1426
+00:51:45,325 --> 00:51:50,025
+and our job, you know, is to fill it in.
+
+1427
+00:51:48,525 --> 00:51:51,825
+So we're going to create that character
+
+1428
+00:51:50,025 --> 00:51:54,325
+text splitter
+
+1429
+00:51:51,825 --> 00:51:54,325
+first of all.
+
+1430
+00:51:58,425 --> 00:52:01,825
+So I'm going to create my text splitter.
+
+1431
+00:52:00,225 --> 00:52:03,125
+Um
+
+1432
+00:52:01,825 --> 00:52:04,825
+sorry, I missed that important point.
+
+1433
+00:52:03,125 --> 00:52:07,125
+We're using LangChain to do this. If you
+
+1434
+00:52:04,825 --> 00:52:08,316
+don't know, LangChain is a uh
+
+1435
+00:52:07,125 --> 00:52:09,525
+um
+
+1436
+00:52:08,316 --> 00:52:11,825
+[snorts] a Python package for
+
+1437
+00:52:09,525 --> 00:52:14,125
+orchestrating GenAI
+
+1438
+00:52:11,825 --> 00:52:14,925
+orchestrating GenAI GenAI applications,
+
+1439
+00:52:14,125 --> 00:52:16,825
+yeah.
+
+1440
+00:52:14,925 --> 00:52:18,525
+Um
+
+1441
+00:52:16,825 --> 00:52:19,925
+so um I'm and I'm going to use the
+
+1442
+00:52:18,525 --> 00:52:20,925
+character splitter. What the character
+
+1443
+00:52:19,925 --> 00:52:22,025
+splitter does is splits on the
+
+1444
+00:52:20,925 --> 00:52:24,025
+character. In this case, I'm going to
+
+1445
+00:52:22,025 --> 00:52:26,125
+split on two carriage returns, so
+
+1446
+00:52:24,025 --> 00:52:27,025
+basically every paragraph.
+
+1447
+00:52:26,125 --> 00:52:28,825
+Yeah.
+
+1448
+00:52:27,025 --> 00:52:29,725
+Oh, sorry, I've gone I've gone the wrong
+
+1449
+00:52:28,825 --> 00:52:30,925
+way.
+
+1450
+00:52:29,725 --> 00:52:32,725
+So that's my that's my character
+
+1451
+00:52:30,925 --> 00:52:35,625
+splitter and I can then use that to
+
+1452
+00:52:32,725 --> 00:52:38,025
+split the documents into text.
+
+1453
+00:52:35,625 --> 00:52:39,725
+Uh so let's just do that.
+
+1454
+00:52:38,025 --> 00:52:41,525
+So I use the text splitter I've just
+
+1455
+00:52:39,725 --> 00:52:43,425
+created to split the documents.
+
+1456
+00:52:41,525 --> 00:52:45,125
+Documents are the ones that I loaded
+
+1457
+00:52:43,425 --> 00:52:46,425
+from this from that directory structure
+
+1458
+00:52:45,125 --> 00:52:48,125
+that we store
+
+1459
+00:52:46,425 --> 00:52:49,925
+um and I'm going to print out those
+
+1460
+00:52:48,125 --> 00:52:51,925
+chunks. And and actually I can run this
+
+1461
+00:52:49,925 --> 00:52:53,725
+now. If I run this program,
+
+1462
+00:52:51,925 --> 00:52:55,225
+what we'll see it run ran pretty
+
+1463
+00:52:53,725 --> 00:52:57,625
+quickly,
+
+1464
+00:52:55,225 --> 00:53:00,925
+but we can see that we get back a series
+
+1465
+00:52:57,625 --> 00:53:03,325
+of this is quite uh a series of
+
+1466
+00:53:00,925 --> 00:53:04,827
+documents document objects here
+
+1467
+00:53:03,325 --> 00:53:06,427
+that have a little bit of metadata is
+
+1468
+00:53:04,827 --> 00:53:07,927
+basically like
+
+1469
+00:53:06,427 --> 00:53:09,827
+what file they were
+
+1470
+00:53:07,927 --> 00:53:11,027
+uh it was going from, and some page
+
+1471
+00:53:09,827 --> 00:53:13,227
+content.
+
+1472
+00:53:11,027 --> 00:53:15,127
+So, if each one of those each each one
+
+1473
+00:53:13,227 --> 00:53:16,927
+of those texts text documents, I have
+
+1474
+00:53:15,127 --> 00:53:21,021
+split that
+
+1475
+00:53:16,927 --> 00:53:22,227
+uh into a series of chunks.
+
+1476
+00:53:21,021 --> 00:53:23,427
+[snorts]
+
+1477
+00:53:22,227 --> 00:53:26,527
+And then
+
+1478
+00:53:23,427 --> 00:53:29,727
+I can use um
+
+1479
+00:53:26,527 --> 00:53:30,827
+uh Neo4j to create my vector index.
+
+1480
+00:53:29,727 --> 00:53:35,127
+So, the first thing I need to do is I
+
+1481
+00:53:30,827 --> 00:53:39,627
+need to create a connection to Neo4j.
+
+1482
+00:53:35,127 --> 00:53:42,127
+So, here's my Neo my Neo4j connection.
+
+1483
+00:53:39,627 --> 00:53:44,327
+Oh, I keep doing that.
+
+1484
+00:53:42,127 --> 00:53:48,227
+I'm going to create my connection.
+
+1485
+00:53:44,327 --> 00:53:48,227
+And I'm going to use that
+
+1486
+00:53:49,227 --> 00:53:54,927
+Neo4j connection to
+
+1487
+00:53:51,827 --> 00:53:56,827
+create a uh a vector.
+
+1488
+00:53:54,927 --> 00:53:58,727
+So, what I'm saying is
+
+1489
+00:53:56,827 --> 00:54:00,827
+I'm making a connection to the graph.
+
+1490
+00:53:58,727 --> 00:54:03,627
+Fine. It uses the credentials uh that we
+
+1491
+00:54:00,827 --> 00:54:06,127
+set up in environ environment earlier.
+
+1492
+00:54:03,627 --> 00:54:08,627
+And I'm using this uh this class called
+
+1493
+00:54:06,127 --> 00:54:10,627
+uh Neo4j vector to say create a vector
+
+1494
+00:54:08,627 --> 00:54:12,327
+create a vector index from a series of
+
+1495
+00:54:10,627 --> 00:54:13,527
+documents. The documents I want it to
+
+1496
+00:54:12,327 --> 00:54:15,027
+create
+
+1497
+00:54:13,527 --> 00:54:17,727
+are the series of chunks that I just
+
+1498
+00:54:15,027 --> 00:54:19,127
+created from the big text thing. Yeah?
+
+1499
+00:54:17,727 --> 00:54:21,527
+Um
+
+1500
+00:54:19,127 --> 00:54:22,527
+and I'm going to call it I got I I need
+
+1501
+00:54:21,527 --> 00:54:23,827
+to give it a name. I'm going to call it
+
+1502
+00:54:22,527 --> 00:54:25,327
+chunk vector.
+
+1503
+00:54:23,827 --> 00:54:27,127
+I need to give it a node. So, I'm going
+
+1504
+00:54:25,327 --> 00:54:28,127
+to put all the chunks into nodes called
+
+1505
+00:54:27,127 --> 00:54:28,827
+chunk.
+
+1506
+00:54:28,127 --> 00:54:30,827
+Yeah?
+
+1507
+00:54:28,827 --> 00:54:32,527
+And I'm going to shove in some text and
+
+1508
+00:54:30,827 --> 00:54:34,827
+the embedding for each each one of those
+
+1509
+00:54:32,527 --> 00:54:36,427
+things. This this bit here
+
+1510
+00:54:34,827 --> 00:54:38,027
+and I'm going to use OpenAI's embedding
+
+1511
+00:54:36,427 --> 00:54:40,227
+model to create the embedding.
+
+1512
+00:54:38,027 --> 00:54:40,227
+So,
+
+1513
+00:54:40,427 --> 00:54:44,427
+go over over that again. I'm going to
+
+1514
+00:54:42,227 --> 00:54:46,727
+create a Neo4j vector from a series of
+
+1515
+00:54:44,427 --> 00:54:48,327
+documents. The documents I'm using are
+
+1516
+00:54:46,727 --> 00:54:49,327
+the chunks that I just created from that
+
+1517
+00:54:48,327 --> 00:54:51,227
+text.
+
+1518
+00:54:49,327 --> 00:54:53,027
+I am going to use OpenAI to create those
+
+1519
+00:54:51,227 --> 00:54:54,527
+embeddings. And I'm going to stick them
+
+1520
+00:54:53,027 --> 00:54:56,327
+in this graph, which is the one that
+
+1521
+00:54:54,527 --> 00:54:59,527
+I've just made a connection to
+
+1522
+00:54:56,327 --> 00:55:00,727
+with these you know sets of attributes.
+
+1523
+00:54:59,527 --> 00:55:02,327
+It's called chunk vector. I'm going to
+
+1524
+00:55:00,727 --> 00:55:04,327
+put it in a node node called chunk. It's
+
+1525
+00:55:02,327 --> 00:55:06,227
+going to have a property called text and
+
+1526
+00:55:04,327 --> 00:55:08,228
+a and in and another property which
+
+1527
+00:55:06,227 --> 00:55:10,028
+holds the for embedding.
+
+1528
+00:55:08,228 --> 00:55:11,328
+All right.
+
+1529
+00:55:10,028 --> 00:55:12,128
+We got that point. Give it a run because
+
+1530
+00:55:11,328 --> 00:55:14,228
+this
+
+1531
+00:55:12,128 --> 00:55:15,028
+and it's going to run.
+
+1532
+00:55:14,228 --> 00:55:17,528
+Um
+
+1533
+00:55:15,028 --> 00:55:19,328
+and what and as this runs it for each
+
+1534
+00:55:17,528 --> 00:55:21,728
+one of those chunks, each one of those
+
+1535
+00:55:19,328 --> 00:55:23,528
+bits of documents, yeah,
+
+1536
+00:55:21,728 --> 00:55:26,228
+uh it goes off to OpenAI, creates an
+
+1537
+00:55:23,528 --> 00:55:28,128
+embedding, yeah, so it creates you know
+
+1538
+00:55:26,228 --> 00:55:30,528
+an embedding for each one of those each
+
+1539
+00:55:28,128 --> 00:55:33,628
+one of those things.
+
+1540
+00:55:30,528 --> 00:55:33,628
+Why did I get a warning back?
+
+1541
+00:55:37,128 --> 00:55:40,728
+Oh,
+
+1542
+00:55:38,028 --> 00:55:42,528
+I'm now using a deprecated feature.
+
+1543
+00:55:40,728 --> 00:55:44,928
+That's fine. We'll sort that out later.
+
+1544
+00:55:42,528 --> 00:55:44,928
+Um
+
+1545
+00:55:45,528 --> 00:55:48,128
+yeah but
+
+1546
+00:55:48,228 --> 00:55:50,928
+you all good? Everybody managed to
+
+1547
+00:55:49,328 --> 00:55:52,928
+create some
+
+1548
+00:55:50,928 --> 00:55:53,928
+yeah?
+
+1549
+00:55:52,928 --> 00:55:55,428
+Right.
+
+1550
+00:55:53,928 --> 00:55:58,528
+Either things are going brilliantly or
+
+1551
+00:55:55,428 --> 00:55:58,528
+you're all just smiling at me.
+
+1552
+00:55:58,878 --> 00:56:00,428
+[laughter]
+
+1553
+00:55:59,628 --> 00:56:02,228
+All right.
+
+1554
+00:56:00,428 --> 00:56:03,328
+Um anyway,
+
+1555
+00:56:02,228 --> 00:56:06,228
+once we have done that, once we've kind
+
+1556
+00:56:03,328 --> 00:56:08,328
+of run that program, yeah, uh so
+
+1557
+00:56:06,228 --> 00:56:11,328
+you know those chunks have been created
+
+1558
+00:56:08,328 --> 00:56:13,128
+in this database, in this Neo4j sandbox
+
+1559
+00:56:11,328 --> 00:56:13,928
+that that you know we've created for
+
+1560
+00:56:13,128 --> 00:56:16,028
+you.
+
+1561
+00:56:13,928 --> 00:56:17,428
+So actually, you know we can uh go and
+
+1562
+00:56:16,028 --> 00:56:19,528
+have a look at them in the
+
+1563
+00:56:17,428 --> 00:56:21,528
+in in the database. So if we just run
+
+1564
+00:56:19,528 --> 00:56:24,128
+this query here, we will see
+
+1565
+00:56:21,528 --> 00:56:27,128
+that we get back
+
+1566
+00:56:24,128 --> 00:56:29,328
+a series of chunk nodes. And if we look
+
+1567
+00:56:27,128 --> 00:56:30,928
+at one of these chunks,
+
+1568
+00:56:29,328 --> 00:56:33,628
+we can indeed see that it has a source
+
+1569
+00:56:30,928 --> 00:56:35,228
+which is the document that we that um
+
+1570
+00:56:33,628 --> 00:56:36,128
+the text document that we that we took
+
+1571
+00:56:35,228 --> 00:56:38,328
+it from.
+
+1572
+00:56:36,128 --> 00:56:41,728
+It has some text which is you know
+
+1573
+00:56:38,328 --> 00:56:43,228
+this this part of the chunk, yeah,
+
+1574
+00:56:41,728 --> 00:56:45,128
+um and it has an embedding. So it has
+
+1575
+00:56:43,228 --> 00:56:47,628
+the things that we expected to be in it.
+
+1576
+00:56:45,128 --> 00:56:48,828
+Yeah, we have created a chunk node um
+
+1577
+00:56:47,628 --> 00:56:50,828
+that's got some text in it, it's got
+
+1578
+00:56:48,828 --> 00:56:51,828
+some embeddings.
+
+1579
+00:56:50,828 --> 00:56:55,428
+And
+
+1580
+00:56:51,828 --> 00:56:58,428
+as we did earlier, we can use the vector
+
+1581
+00:56:55,428 --> 00:57:00,628
+index to search for things. So this
+
+1582
+00:56:58,428 --> 00:57:01,828
+course, the course that we've just
+
+1583
+00:57:00,628 --> 00:57:04,528
+chunked up,
+
+1584
+00:57:01,828 --> 00:57:06,428
+yeah, created embeddings for is a course
+
+1585
+00:57:04,528 --> 00:57:09,228
+on large language models.
+
+1586
+00:57:06,428 --> 00:57:09,228
+Um so
+
+1587
+00:57:10,428 --> 00:57:17,129
+I I use the same that we did before, you
+
+1588
+00:57:13,029 --> 00:57:18,729
+know, to ask questions about
+
+1589
+00:57:17,129 --> 00:57:20,229
+content of the course.
+
+1590
+00:57:18,729 --> 00:57:21,729
+I need my
+
+1591
+00:57:20,229 --> 00:57:25,429
+I need this bit.
+
+1592
+00:57:21,729 --> 00:57:25,429
+I need my very long
+
+1593
+00:57:26,029 --> 00:57:29,629
+OpenAI API key.
+
+1594
+00:57:29,929 --> 00:57:34,129
+So what this is going to do, it's going
+
+1595
+00:57:31,429 --> 00:57:35,929
+to use that function that we saw before
+
+1596
+00:57:34,129 --> 00:57:37,529
+to encode a piece of text. In this case,
+
+1597
+00:57:35,929 --> 00:57:39,529
+the text is what does hallucination
+
+1598
+00:57:37,529 --> 00:57:42,129
+mean? It's going to use OpenAI to do it.
+
+1599
+00:57:39,529 --> 00:57:43,529
+It's going to pass that token
+
+1600
+00:57:42,129 --> 00:57:45,129
+um and it's going to use that that
+
+1601
+00:57:43,529 --> 00:57:46,929
+vector index
+
+1602
+00:57:45,129 --> 00:57:49,929
+that we just created
+
+1603
+00:57:46,929 --> 00:57:52,629
+to find semantically similar documents.
+
+1604
+00:57:49,929 --> 00:57:54,429
+So what I'm hoping I get back is a list
+
+1605
+00:57:52,629 --> 00:57:58,029
+of
+
+1606
+00:57:54,429 --> 00:57:59,529
+is text about what is hallucination.
+
+1607
+00:57:58,029 --> 00:58:01,329
+Because that is, you know, text
+
+1608
+00:57:59,529 --> 00:58:03,029
+contained within that course. Yeah, and
+
+1609
+00:58:01,329 --> 00:58:05,029
+the first node I get back is LLMs are
+
+1610
+00:58:03,029 --> 00:58:06,529
+fine-tuned to be as helpful as possible,
+
+1611
+00:58:05,029 --> 00:58:07,929
+blah blah blah blah, right?
+
+1612
+00:58:06,529 --> 00:58:10,529
+And the next one I get back is how to
+
+1613
+00:58:07,929 --> 00:58:12,229
+avoid hallucinations. Yeah.
+
+1614
+00:58:10,529 --> 00:58:15,529
+But, you know, I can provide it with
+
+1615
+00:58:12,229 --> 00:58:15,529
+different input. Uh
+
+1616
+00:58:19,729 --> 00:58:24,729
+What is an LLM?
+
+1617
+00:58:22,629 --> 00:58:24,729
+Oh.
+
+1618
+00:58:27,729 --> 00:58:31,629
+Oh what have I done here? That's better.
+
+1619
+00:58:30,129 --> 00:58:35,129
+Yeah, what is an LLM? And again, I get
+
+1620
+00:58:31,629 --> 00:58:37,529
+back similar document uh information.
+
+1621
+00:58:35,129 --> 00:58:39,029
+This this course that we've also
+
+1622
+00:58:37,529 --> 00:58:41,229
+chunked has also got stuff about
+
+1623
+00:58:39,029 --> 00:58:42,929
+LangChain in it, so
+
+1624
+00:58:41,229 --> 00:58:43,529
+yeah, introduction to LangChain.
+
+1625
+00:58:42,929 --> 00:58:45,729
+Hello.
+
+1626
+00:58:43,529 --> 00:58:46,929
+>> Um if you are using
+
+1627
+00:58:45,729 --> 00:58:48,929
+uh
+
+1628
+00:58:46,929 --> 00:58:50,629
+vector pools instead
+
+1629
+00:58:48,929 --> 00:58:52,429
+of your LLM here, would you have to
+
+1630
+00:58:50,629 --> 00:58:53,729
+recreate your index
+
+1631
+00:58:52,429 --> 00:58:55,329
+because
+
+1632
+00:58:53,729 --> 00:58:57,329
+your index is
+
+1633
+00:58:55,329 --> 00:58:58,529
+only three to four values
+
+1634
+00:58:57,329 --> 00:58:59,729
+so [clears throat]
+
+1635
+00:58:58,529 --> 00:59:02,529
+hopefully I
+
+1636
+00:58:59,729 --> 00:59:04,529
+>> Okay, so the index doesn't care.
+
+1637
+00:59:02,529 --> 00:59:06,229
+Yeah, yeah. So the index doesn't doesn't
+
+1638
+00:59:04,529 --> 00:59:07,629
+care what embedding model you're using.
+
+1639
+00:59:06,229 --> 00:59:10,329
+The only things it thing that it cares
+
+1640
+00:59:07,629 --> 00:59:11,229
+about is that it gets a list of numbers,
+
+1641
+00:59:10,329 --> 00:59:13,229
+right?
+
+1642
+00:59:11,229 --> 00:59:15,831
+Um Um yeah, so the index doesn't matter.
+
+1643
+00:59:13,229 --> 00:59:18,331
+Uh what the the thing you have to do
+
+1644
+00:59:15,831 --> 00:59:21,031
+is if you created your embeddings using
+
+1645
+00:59:18,331 --> 00:59:22,831
+uh Claude's embedding model, yeah, you
+
+1646
+00:59:21,031 --> 00:59:25,131
+have to pass into it a query that's been
+
+1647
+00:59:22,831 --> 00:59:26,431
+embedded using Claude, yeah, otherwise
+
+1648
+00:59:25,131 --> 00:59:28,931
+you're not going to get anything sense
+
+1649
+00:59:26,431 --> 00:59:30,531
+sen sen sensible back, yeah. But yeah,
+
+1650
+00:59:28,931 --> 00:59:32,331
+yeah, the the index doesn't care, it's
+
+1651
+00:59:30,531 --> 00:59:33,721
+just a list of numbers.
+
+1652
+00:59:32,331 --> 00:59:35,131
+Yeah.
+
+1653
+00:59:33,721 --> 00:59:37,431
+[snorts]
+
+1654
+00:59:35,131 --> 00:59:38,631
+All right, cool.
+
+1655
+00:59:37,431 --> 00:59:40,131
+Yes.
+
+1656
+00:59:38,631 --> 00:59:43,230
+Questions are good. I love questions.
+
+1657
+00:59:40,131 --> 00:59:43,230
+They're really helpful. Yeah.
+
+1658
+00:59:45,431 --> 00:59:49,431
+Okay, yeah, so um
+
+1659
+00:59:47,131 --> 00:59:50,931
+um so uh
+
+1660
+00:59:49,431 --> 00:59:53,431
+this as as we kind of talked about this
+
+1661
+00:59:50,931 --> 00:59:56,131
+is a function in uh in Cypher. It's a
+
+1662
+00:59:53,431 --> 00:59:58,931
+Cypher function. Um we have to yield uh
+
+1663
+00:59:56,131 --> 00:59:59,831
+variable variables from it into our
+
+1664
+00:59:58,931 --> 01:00:01,230
+uh
+
+1665
+00:59:59,831 --> 01:00:03,431
+query yeah.
+
+1666
+01:00:01,230 --> 01:00:05,331
+Um so we take
+
+1667
+01:00:03,431 --> 01:00:07,631
+function function runs, it gives us some
+
+1668
+01:00:05,331 --> 01:00:10,831
+data back which we yield, yeah.
+
+1669
+01:00:07,631 --> 01:00:13,631
+Return returns data actually as part of
+
+1670
+01:00:10,831 --> 01:00:13,631
+the query. Yeah.
+
+1671
+01:00:13,931 --> 01:00:16,831
+Um yeah, so in short,
+
+1672
+01:00:15,531 --> 01:00:18,131
+that's stuff we get out out the
+
+1673
+01:00:16,831 --> 01:00:20,031
+function.
+
+1674
+01:00:18,131 --> 01:00:21,531
+That's the stuff we want to return at
+
+1675
+01:00:20,031 --> 01:00:23,531
+the end of our query.
+
+1676
+01:00:21,531 --> 01:00:24,730
+Yeah.
+
+1677
+01:00:23,531 --> 01:00:26,730
+Is that all good?
+
+1678
+01:00:24,730 --> 01:00:29,730
+All right, nice.
+
+1679
+01:00:26,730 --> 01:00:31,031
+Cool. Okay, so that's cool.
+
+1680
+01:00:29,730 --> 01:00:32,431
+Um
+
+1681
+01:00:31,031 --> 01:00:34,131
+I'm going to move on.
+
+1682
+01:00:32,431 --> 01:00:36,331
+Again, I'm you know.
+
+1683
+01:00:34,131 --> 01:00:36,331
+So
+
+1684
+01:00:36,631 --> 01:00:41,331
+what we're going to kind of move on to
+
+1685
+01:00:37,931 --> 01:00:42,531
+now is building um a graph.
+
+1686
+01:00:41,331 --> 01:00:44,031
+Yeah, is actually creating a more
+
+1687
+01:00:42,531 --> 01:00:45,331
+sophisticated graph. Because at the
+
+1688
+01:00:44,031 --> 01:00:46,331
+moment what we've done is we've just
+
+1689
+01:00:45,331 --> 01:00:47,831
+created
+
+1690
+01:00:46,331 --> 01:00:49,931
+nodes that aren't connected to anything,
+
+1691
+01:00:47,831 --> 01:00:51,631
+which isn't particularly helpful to us.
+
+1692
+01:00:49,931 --> 01:00:54,730
+Um so we're going to start and look at
+
+1693
+01:00:51,631 --> 01:00:56,631
+actually how do we create uh a graph
+
+1694
+01:00:54,730 --> 01:00:58,730
+that includes both structured data,
+
+1695
+01:00:56,631 --> 01:01:02,031
+which uh sorry, both unstructured data,
+
+1696
+01:00:58,730 --> 01:01:04,931
+which is in this case text about LLM,
+
+1697
+01:01:02,031 --> 01:01:08,631
+yeah, and structured data um
+
+1698
+01:01:04,931 --> 01:01:08,631
+unstructured data. Um
+
+1699
+01:01:09,931 --> 01:01:13,431
+there's information here that you can
+
+1700
+01:01:11,131 --> 01:01:16,132
+read about what is about definitions of
+
+1701
+01:01:13,431 --> 01:01:18,432
+knowledge graphs. Um but I think you
+
+1702
+01:01:16,132 --> 01:01:20,332
+know, I'd, I'll, I'll sort of stop here
+
+1703
+01:01:18,432 --> 01:01:21,332
+for a moment and just talk a little bit
+
+1704
+01:01:20,332 --> 01:01:24,632
+about
+
+1705
+01:01:21,332 --> 01:01:26,532
+um, how we can use graphs to to describe
+
+1706
+01:01:24,632 --> 01:01:28,632
+relation to describe entities and the
+
+1707
+01:01:26,532 --> 01:01:30,832
+relationships between them. And like I
+
+1708
+01:01:28,632 --> 01:01:33,832
+created this relatively simple uh,
+
+1709
+01:01:30,832 --> 01:01:36,432
+knowledge graph about, you know,
+
+1710
+01:01:33,832 --> 01:01:38,532
+about representing Neo4j, yeah.
+
+1711
+01:01:36,432 --> 01:01:42,032
+Um, but really what we what we're here
+
+1712
+01:01:38,532 --> 01:01:43,732
+to do is to, you know, integrate
+
+1713
+01:01:42,032 --> 01:01:44,732
+source of of of information from
+
+1714
+01:01:43,732 --> 01:01:47,032
+different places to find the
+
+1715
+01:01:44,732 --> 01:01:48,132
+relationships between them, yeah.
+
+1716
+01:01:47,032 --> 01:01:49,732
+But
+
+1717
+01:01:48,132 --> 01:01:53,032
+so we are going to go through a
+
+1718
+01:01:49,732 --> 01:01:56,532
+relatively simple process
+
+1719
+01:01:53,032 --> 01:01:58,532
+um, of building a graph using Cypher. So
+
+1720
+01:01:56,532 --> 01:01:59,832
+we can use the same data and the data
+
+1721
+01:01:58,532 --> 01:02:01,432
+model we're going to create looks like
+
+1722
+01:01:59,832 --> 01:02:02,432
+this.
+
+1723
+01:02:01,432 --> 01:02:05,032
+So
+
+1724
+01:02:02,432 --> 01:02:08,332
+we're going to create nodes for courses.
+
+1725
+01:02:05,032 --> 01:02:10,532
+So courses have multiple modules,
+
+1726
+01:02:08,332 --> 01:02:13,632
+modules have multiple lessons, lessons
+
+1727
+01:02:10,532 --> 01:02:15,632
+contain multiple paragraphs, yeah. Um,
+
+1728
+01:02:13,632 --> 01:02:17,532
+and if we think about that mix of
+
+1729
+01:02:15,632 --> 01:02:19,532
+structured and unstructured data, what I
+
+1730
+01:02:17,532 --> 01:02:21,532
+have here is my unstructured data is my
+
+1731
+01:02:19,532 --> 01:02:23,832
+paragraphs, my lessons my lesson
+
+1732
+01:02:21,532 --> 01:02:26,032
+content. My structured data in this case
+
+1733
+01:02:23,832 --> 01:02:28,532
+is where it came from, what it relates
+
+1734
+01:02:26,032 --> 01:02:30,532
+to, yeah. And we can build our our graph
+
+1735
+01:02:28,532 --> 01:02:31,632
+as big as we want it to be or as small
+
+1736
+01:02:30,532 --> 01:02:34,632
+as we want
+
+1737
+01:02:31,632 --> 01:02:34,632
+as we want it to be.
+
+1738
+01:02:35,332 --> 01:02:37,532
+All right.
+
+1739
+01:02:45,332 --> 01:02:47,532
+So,
+
+1740
+01:02:46,232 --> 01:02:49,432
+let's just have a little think about
+
+1741
+01:02:47,532 --> 01:02:51,632
+where we're going to get our structured
+
+1742
+01:02:49,432 --> 01:02:53,432
+data from. Because, you know, this is a
+
+1743
+01:02:51,632 --> 01:02:55,232
+simple,
+
+1744
+01:02:53,432 --> 01:02:58,632
+a simple data model with a,
+
+1745
+01:02:55,232 --> 01:03:00,432
+with a simple set of, of, of data. But
+
+1746
+01:02:58,632 --> 01:03:02,432
+the where, but where we can get the
+
+1747
+01:03:00,432 --> 01:03:03,532
+information, the metadata from this
+
+1748
+01:03:02,432 --> 01:03:06,132
+actually, we can extract it from the
+
+1749
+01:03:03,532 --> 01:03:07,632
+file path, right? It's pretty simple.
+
+1750
+01:03:06,132 --> 01:03:08,932
+Which is
+
+1751
+01:03:07,632 --> 01:03:10,932
+I want to get the course name. The
+
+1752
+01:03:08,932 --> 01:03:12,432
+course name is this bit here. This
+
+1753
+01:03:10,932 --> 01:03:14,832
+course is actually called LLM
+
+1754
+01:03:12,432 --> 01:03:17,132
+Fundamentals. The module name is the
+
+1755
+01:03:14,832 --> 01:03:20,233
+next bit.
+
+1756
+01:03:17,132 --> 01:03:22,233
+And the lesson name is the next bit.
+
+1757
+01:03:20,233 --> 01:03:23,533
+So if I look at that actually in the
+
+1758
+01:03:22,233 --> 01:03:25,733
+code,
+
+1759
+01:03:23,533 --> 01:03:28,133
+we can see if I look at this data
+
+1760
+01:03:25,733 --> 01:03:29,333
+structure,
+
+1761
+01:03:28,133 --> 01:03:31,233
+that's the course name, LLM
+
+1762
+01:03:29,333 --> 01:03:33,533
+Fundamentals.
+
+1763
+01:03:31,233 --> 01:03:35,933
+That's the module name, in this case one
+
+1764
+01:03:33,533 --> 01:03:38,033
+introduction. That's the lesson name one
+
+1765
+01:03:35,933 --> 01:03:40,433
+dash near for gen gen AI yeah or
+
+1766
+01:03:38,033 --> 01:03:41,433
+hallucination or grounding yeah.
+
+1767
+01:03:40,433 --> 01:03:44,233
+So that's where we're going to obtain
+
+1768
+01:03:41,433 --> 01:03:44,233
+our metadata from.
+
+1769
+01:03:46,333 --> 01:03:49,333
+Uh
+
+1770
+01:03:47,864 --> 01:03:52,133
+[gasps]
+
+1771
+01:03:49,333 --> 01:03:52,133
+Cool. So
+
+1772
+01:03:52,433 --> 01:03:58,033
+in this program here, so knowledge graph
+
+1773
+01:03:55,233 --> 01:04:00,533
+slash build graph uh
+
+1774
+01:03:58,033 --> 01:04:02,333
+this one here. Let's just close all
+
+1775
+01:04:00,533 --> 01:04:04,133
+this.
+
+1776
+01:04:02,333 --> 01:04:06,033
+There is this starter program. So I've
+
+1777
+01:04:04,133 --> 01:04:08,133
+provided
+
+1778
+01:04:06,033 --> 01:04:09,733
+you know the boilerplate code uh which
+
+1779
+01:04:08,133 --> 01:04:11,533
+in this case is the code that loads all
+
+1780
+01:04:09,733 --> 01:04:13,233
+the all those documents that we just did
+
+1781
+01:04:11,533 --> 01:04:14,733
+before,
+
+1782
+01:04:13,233 --> 01:04:16,633
+creates our text splitter which we just
+
+1783
+01:04:14,733 --> 01:04:17,833
+did before and then splits them into
+
+1784
+01:04:16,633 --> 01:04:19,133
+documents.
+
+1785
+01:04:17,833 --> 01:04:21,133
+Um so we're going to go through that
+
+1786
+01:04:19,133 --> 01:04:23,533
+process of taking that
+
+1787
+01:04:21,133 --> 01:04:26,233
+structured unstructured data adding
+
+1788
+01:04:23,533 --> 01:04:27,933
+adding uh the graph to it um and you
+
+1789
+01:04:26,233 --> 01:04:30,733
+know creating
+
+1790
+01:04:27,933 --> 01:04:31,833
+um our you know relatively simple graph
+
+1791
+01:04:30,733 --> 01:04:33,633
+of
+
+1792
+01:04:31,833 --> 01:04:35,933
+course data.
+
+1793
+01:04:33,633 --> 01:04:37,533
+Um so
+
+1794
+01:04:35,933 --> 01:04:40,033
+the first thing I need to do is I need
+
+1795
+01:04:37,533 --> 01:04:41,933
+to as we kind of saw before uh we need
+
+1796
+01:04:40,033 --> 01:04:44,233
+to create embeddings. Uh in this case
+
+1797
+01:04:41,933 --> 01:04:47,533
+I'm going to go off to OpenAI OpenAI to
+
+1798
+01:04:44,233 --> 01:04:49,233
+do that. So I'm just going to use
+
+1799
+01:04:47,533 --> 01:04:52,033
+this getting bedding getting get
+
+1800
+01:04:49,233 --> 01:04:52,033
+embeddings function.
+
+1801
+01:04:56,533 --> 01:05:00,333
+Oh
+
+1802
+01:04:58,733 --> 01:05:01,233
+um
+
+1803
+01:05:00,333 --> 01:05:02,535
+you know
+
+1804
+01:05:01,233 --> 01:05:04,333
+it needs an LLM
+
+1805
+01:05:02,535 --> 01:05:05,333
+[snorts] yeah. So we need to pass it
+
+1806
+01:05:04,333 --> 01:05:07,233
+something that's going to create the
+
+1807
+01:05:05,333 --> 01:05:08,533
+embedding for us uh and if we pass it a
+
+1808
+01:05:07,233 --> 01:05:10,533
+piece of text
+
+1809
+01:05:08,533 --> 01:05:13,433
+um
+
+1810
+01:05:10,533 --> 01:05:13,433
+uh it will
+
+1811
+01:05:14,133 --> 01:05:18,433
+pass out an embedding right. So we oh
+
+1812
+01:05:18,733 --> 01:05:21,835
+So I'm going to create a function for
+
+1813
+01:05:20,033 --> 01:05:23,535
+that. I'm also going to create a second
+
+1814
+01:05:21,835 --> 01:05:25,435
+function which uh will create that
+
+1815
+01:05:23,535 --> 01:05:26,735
+course data for me.
+
+1816
+01:05:25,435 --> 01:05:28,335
+So, this is actually going to look at
+
+1817
+01:05:26,735 --> 01:05:29,435
+that file path and actually split out
+
+1818
+01:05:28,335 --> 01:05:31,635
+the bits that are important, which is
+
+1819
+01:05:29,435 --> 01:05:33,335
+the course, the module, the lesson, in
+
+1820
+01:05:31,635 --> 01:05:35,435
+this case a URL as well, and get that
+
+1821
+01:05:33,335 --> 01:05:37,835
+out as well, um the text and the
+
+1822
+01:05:35,435 --> 01:05:37,835
+embedding.
+
+1823
+01:05:39,335 --> 01:05:43,235
+So, I need another function to do that.
+
+1824
+01:05:43,735 --> 01:05:47,235
+All right. So, I've got two functions,
+
+1825
+01:05:45,435 --> 01:05:49,735
+one that one that gets an embedding and
+
+1826
+01:05:47,235 --> 01:05:51,835
+one that actually extracts the the
+
+1827
+01:05:49,735 --> 01:05:53,535
+uh the structured data from the file
+
+1828
+01:05:51,835 --> 01:05:55,235
+path.
+
+1829
+01:05:53,535 --> 01:05:56,935
+I keep
+
+1830
+01:05:55,235 --> 01:05:58,635
+So,
+
+1831
+01:05:56,935 --> 01:06:00,235
+um and the next thing I can do is I can
+
+1832
+01:05:58,635 --> 01:06:02,435
+then start to create the graph. So, I've
+
+1833
+01:06:00,235 --> 01:06:04,035
+got a mechanism of getting my data out
+
+1834
+01:06:02,435 --> 01:06:05,535
+and create start to create a mechanism
+
+1835
+01:06:04,035 --> 01:06:07,835
+for creating that graph. I'm going to
+
+1836
+01:06:05,535 --> 01:06:11,535
+need an OpenAI object because I need to
+
+1837
+01:06:07,835 --> 01:06:11,535
+create to create embeddings.
+
+1838
+01:06:11,735 --> 01:06:17,735
+Um so that's
+
+1839
+01:06:14,535 --> 01:06:19,635
+and I need to connect to Neo for J.
+
+1840
+01:06:17,735 --> 01:06:21,635
+So, I need a
+
+1841
+01:06:19,635 --> 01:06:24,035
+I'm going to use
+
+1842
+01:06:21,635 --> 01:06:25,635
+the Neo for J driver to do that. So,
+
+1843
+01:06:24,035 --> 01:06:27,235
+again I'm just creating a connection to
+
+1844
+01:06:25,635 --> 01:06:29,035
+Neo for J which uses the environment
+
+1845
+01:06:27,235 --> 01:06:31,335
+variables we set up earlier.
+
+1846
+01:06:29,035 --> 01:06:33,535
+Uh this verify connection
+
+1847
+01:06:31,335 --> 01:06:34,535
+That's pretty self-explanatory. Verifies
+
+1848
+01:06:33,535 --> 01:06:38,035
+the connection.
+
+1849
+01:06:34,535 --> 01:06:38,035
+Just make sure make sure it's up.
+
+1850
+01:06:38,735 --> 01:06:43,835
+Um so once I've done that um
+
+1851
+01:06:41,535 --> 01:06:45,335
+I am going to use um
+
+1852
+01:06:43,835 --> 01:06:47,135
+there's a function here called create
+
+1853
+01:06:45,335 --> 01:06:50,635
+chunk. And what create chunk's job is to
+
+1854
+01:06:47,135 --> 01:06:52,135
+do is to create those nodes within those
+
+1855
+01:06:50,635 --> 01:06:53,035
+nodes and relationships within the
+
+1856
+01:06:52,135 --> 01:06:54,935
+graph.
+
+1857
+01:06:53,035 --> 01:06:57,935
+Um
+
+1858
+01:06:54,935 --> 01:07:01,235
+you've you've seen uh and some of you
+
+1859
+01:06:57,935 --> 01:07:04,335
+have used match to find data in with
+
+1860
+01:07:01,235 --> 01:07:06,235
+within the graph. Uh merge creates data
+
+1861
+01:07:04,335 --> 01:07:08,935
+within the graph. Yeah. The reason it's
+
+1862
+01:07:06,235 --> 01:07:10,635
+called merge is is if is if the pattern
+
+1863
+01:07:08,935 --> 01:07:12,235
+this is the pattern if the pattern
+
+1864
+01:07:10,635 --> 01:07:13,535
+already exists
+
+1865
+01:07:12,235 --> 01:07:15,735
+doesn't recreate it.
+
+1866
+01:07:13,535 --> 01:07:17,935
+Right? Yeah. It merges data rather than
+
+1867
+01:07:15,735 --> 01:07:19,335
+just like blindly create.
+
+1868
+01:07:17,935 --> 01:07:21,235
+Um so yeah I'm going to need a a
+
+1869
+01:07:19,335 --> 01:07:24,136
+function to create
+
+1870
+01:07:21,235 --> 01:07:24,136
+um chunk.
+
+1871
+01:07:24,636 --> 01:07:27,736
+Right.
+
+1872
+01:07:26,736 --> 01:07:29,936
+Oh.
+
+1873
+01:07:27,736 --> 01:07:31,136
+And then once I've done that, I'm going
+
+1874
+01:07:29,936 --> 01:07:32,136
+to
+
+1875
+01:07:31,136 --> 01:07:34,636
+uh
+
+1876
+01:07:32,136 --> 01:07:36,536
+iterate through my chunks. So I I took
+
+1877
+01:07:34,636 --> 01:07:37,936
+my documents, I loaded them, I
+
+1878
+01:07:36,536 --> 01:07:39,236
+I used that text splitter to chunk them
+
+1879
+01:07:37,936 --> 01:07:40,636
+up, and now I now I'm going to go
+
+1880
+01:07:39,236 --> 01:07:42,336
+through them. So, I'm, I'm going to say,
+
+1881
+01:07:40,636 --> 01:07:43,736
+for every chunk,
+
+1882
+01:07:42,336 --> 01:07:46,636
+um,
+
+1883
+01:07:43,736 --> 01:07:48,336
+use the AFJ to execute a write you know,
+
+1884
+01:07:46,636 --> 01:07:49,936
+write some data
+
+1885
+01:07:48,336 --> 01:07:51,336
+use that create chunk function that we
+
+1886
+01:07:49,936 --> 01:07:52,436
+just created, this one here, which
+
+1887
+01:07:51,336 --> 01:07:54,636
+creates
+
+1888
+01:07:52,436 --> 01:07:56,436
+those nodes and those relationships,
+
+1889
+01:07:54,636 --> 01:07:58,836
+gets the course data, and the course
+
+1890
+01:07:56,436 --> 01:08:00,836
+data in this case being
+
+1891
+01:07:58,836 --> 01:08:03,136
+this function, which, you know, extracts
+
+1892
+01:08:00,836 --> 01:08:05,236
+the path information, extracts, extracts
+
+1893
+01:08:03,136 --> 01:08:07,236
+the data from the path,
+
+1894
+01:08:05,236 --> 01:08:09,036
+and then uses the get embedding function
+
+1895
+01:08:07,236 --> 01:08:10,136
+we created to create an embedding for
+
+1896
+01:08:09,036 --> 01:08:12,236
+the text.
+
+1897
+01:08:10,136 --> 01:08:12,236
+Yeah.
+
+1898
+01:08:13,236 --> 01:08:18,735
+All right, let's so let's
+
+1899
+01:08:16,136 --> 01:08:21,336
+let's create that graph.
+
+1900
+01:08:18,735 --> 01:08:22,735
+And then finally, because I'm a
+
+1901
+01:08:21,336 --> 01:08:25,235
+good software developer, I close my
+
+1902
+01:08:22,735 --> 01:08:25,235
+connections.
+
+1903
+01:08:27,136 --> 01:08:31,936
+Good is debatable. Average at best.
+
+1904
+01:08:30,836 --> 01:08:33,936
+All right.
+
+1905
+01:08:31,936 --> 01:08:35,836
+So this is my this is this is this is
+
+1906
+01:08:33,936 --> 01:08:37,836
+this is my program, right?
+
+1907
+01:08:35,836 --> 01:08:38,936
+Um, as we saw before, it's going to load
+
+1908
+01:08:37,836 --> 01:08:40,536
+data,
+
+1909
+01:08:38,936 --> 01:08:42,036
+it's going to split it into chunks, it's
+
+1910
+01:08:40,536 --> 01:08:43,936
+going to create embeddings for that, for
+
+1911
+01:08:42,036 --> 01:08:46,036
+each one of those chunks, and it's going
+
+1912
+01:08:43,936 --> 01:08:48,235
+to create that simple graph of
+
+1913
+01:08:46,036 --> 01:08:50,735
+course module lesson
+
+1914
+01:08:48,235 --> 01:08:51,436
+uh, and then um,
+
+1915
+01:08:50,735 --> 01:08:53,636
+uh,
+
+1916
+01:08:51,436 --> 01:08:55,936
+uh chunks for each, each individual
+
+1917
+01:08:53,636 --> 01:08:57,136
+lesson,
+
+1918
+01:08:55,936 --> 01:08:59,336
+or paragraphs, sorry, for each
+
+1919
+01:08:57,136 --> 01:09:00,536
+individual lesson.
+
+1920
+01:08:59,336 --> 01:09:02,235
+All right.
+
+1921
+01:09:00,536 --> 01:09:03,336
+I'm going to give this a run.
+
+1922
+01:09:02,235 --> 01:09:06,235
+And I run it, and it's going to do it
+
+1923
+01:09:03,336 --> 01:09:06,235
+and it's going to do its work.
+
+1924
+01:09:08,536 --> 01:09:13,336
+Occasionally see Well, you will see uh
+
+1925
+01:09:10,836 --> 01:09:15,136
+you'll see these uh creators a chunk of
+
+1926
+01:09:13,336 --> 01:09:16,536
+2,848,
+
+1927
+01:09:15,136 --> 01:09:17,836
+which is longer than the specified
+
+1928
+01:09:16,536 --> 01:09:19,536
+1,500.
+
+1929
+01:09:17,836 --> 01:09:21,436
+Uh the chunking
+
+1930
+01:09:19,536 --> 01:09:23,436
+text splitter I created I said
+
+1931
+01:09:21,436 --> 01:09:25,136
+use a maximum of 1,500, but it can't
+
+1932
+01:09:23,436 --> 01:09:25,836
+create a chunk that's that small.
+
+1933
+01:09:25,136 --> 01:09:26,736
+Yeah.
+
+1934
+01:09:25,836 --> 01:09:27,937
+Basically. So it's just giving me a
+
+1935
+01:09:26,736 --> 01:09:28,637
+warning.
+
+1936
+01:09:27,937 --> 01:09:29,337
+Yeah.
+
+1937
+01:09:28,637 --> 01:09:32,637
+But it's going to go through that
+
+1938
+01:09:29,337 --> 01:09:34,937
+process of, you know, creating uh that
+
+1939
+01:09:32,637 --> 01:09:34,937
+that graph.
+
+1940
+01:09:35,337 --> 01:09:39,236
+Can I get some feedback from people in
+
+1941
+01:09:36,937 --> 01:09:39,236
+the room?
+
+1942
+01:09:39,337 --> 01:09:42,637
+Yeah? Thumbs up?
+
+1943
+01:09:41,236 --> 01:09:45,038
+Got something running? They're building
+
+1944
+01:09:42,637 --> 01:09:45,038
+a graph?
+
+1945
+01:09:45,437 --> 01:09:49,837
+Anybody else got
+
+1946
+01:09:47,137 --> 01:09:52,538
+Just do this or that.
+
+1947
+01:09:49,837 --> 01:09:53,937
+This? Anyone? Anyone
+
+1948
+01:09:52,538 --> 01:09:55,538
+terribly sad?
+
+1949
+01:09:53,937 --> 01:09:58,137
+Oh mate.
+
+1950
+01:09:55,538 --> 01:10:00,337
+>> I'm not sure what happened but um
+
+1951
+01:09:58,137 --> 01:10:00,337
+yeah.
+
+1952
+01:10:00,437 --> 01:10:02,837
+>> Oh really?
+
+1953
+01:10:05,237 --> 01:10:09,437
+So it sort of suggests that it can't
+
+1954
+01:10:07,038 --> 01:10:09,437
+find it.
+
+1955
+01:10:09,937 --> 01:10:13,637
+Is it this bit here?
+
+1956
+01:10:11,437 --> 01:10:13,637
+>> Yeah.
+
+1957
+01:10:17,237 --> 01:10:20,737
+>> Mm.
+
+1958
+01:10:19,038 --> 01:10:22,038
+Are you using Gitpod or are you using
+
+1959
+01:10:20,737 --> 01:10:23,038
+>> Uh I'm using
+
+1960
+01:10:22,038 --> 01:10:23,937
+um
+
+1961
+01:10:23,038 --> 01:10:25,837
+>> Yeah.
+
+1962
+01:10:23,937 --> 01:10:28,137
+Yeah yeah yeah.
+
+1963
+01:10:25,837 --> 01:10:28,137
+Okay.
+
+1964
+01:10:30,837 --> 01:10:33,737
+Hopefully you get
+
+1965
+01:10:31,937 --> 01:10:34,337
+>> I might be on the file run.
+
+1966
+01:10:33,737 --> 01:10:35,837
+>> You what, sorry?
+
+1967
+01:10:34,337 --> 01:10:38,337
+>> I might be running the file run.
+
+1968
+01:10:35,837 --> 01:10:40,538
+>> Oh okay. Oh uh
+
+1969
+01:10:38,337 --> 01:10:40,538
+yeah.
+
+1970
+01:10:44,137 --> 01:10:46,437
+Yeah, if you do if you use the little
+
+1971
+01:10:45,538 --> 01:10:48,237
+run
+
+1972
+01:10:46,437 --> 01:10:50,538
+because I suspect it's running it from
+
+1973
+01:10:48,237 --> 01:10:51,937
+the context of like
+
+1974
+01:10:50,538 --> 01:10:53,837
+Yeah yeah. Yeah, do the little run
+
+1975
+01:10:51,937 --> 01:10:55,937
+Python file.
+
+1976
+01:10:53,837 --> 01:10:58,737
+See how you going.
+
+1977
+01:10:55,937 --> 01:10:58,737
+Anybody built a graph?
+
+1978
+01:10:58,937 --> 01:11:01,937
+Yeah?
+
+1979
+01:11:00,137 --> 01:11:02,937
+Cool. Right.
+
+1980
+01:11:01,937 --> 01:11:05,137
+So if you have built a graph, you can
+
+1981
+01:11:02,937 --> 01:11:07,538
+then explore the graph, right?
+
+1982
+01:11:05,137 --> 01:11:11,337
+So you know, this cipher query uh query
+
+1983
+01:11:07,538 --> 01:11:12,937
+that that we've got here basically uses
+
+1984
+01:11:11,337 --> 01:11:14,637
+that
+
+1985
+01:11:12,937 --> 01:11:16,637
+that graph that we just created, which
+
+1986
+01:11:14,637 --> 01:11:19,137
+was course modules,
+
+1987
+01:11:16,637 --> 01:11:20,937
+courses have modules which have lessons
+
+1988
+01:11:19,137 --> 01:11:22,937
+which contain paragraphs. And if we run
+
+1989
+01:11:20,937 --> 01:11:25,437
+that, we get back a a graph that
+
+1990
+01:11:22,937 --> 01:11:27,337
+represents
+
+1991
+01:11:25,437 --> 01:11:28,539
+that unstructured data that starts from
+
+1992
+01:11:27,337 --> 01:11:31,539
+a course,
+
+1993
+01:11:28,539 --> 01:11:31,539
+goes out to a module,
+
+1994
+01:11:31,639 --> 01:11:35,039
+and goes out to individual lessons,
+
+1995
+01:11:33,939 --> 01:11:38,039
+and then goes out to individual
+
+1996
+01:11:35,039 --> 01:11:39,039
+paragraphs. Yeah.
+
+1997
+01:11:38,039 --> 01:11:39,939
+Um
+
+1998
+01:11:39,039 --> 01:11:42,139
+and
+
+1999
+01:11:39,939 --> 01:11:44,039
+if we create a vector index against
+
+2000
+01:11:42,139 --> 01:11:46,139
+those paragraphs, which is what this
+
+2001
+01:11:44,039 --> 01:11:47,539
+does. So create vector index paragraph.
+
+2002
+01:11:46,139 --> 01:11:50,539
+Um
+
+2003
+01:11:47,539 --> 01:11:50,539
+I run this.
+
+2004
+01:11:51,139 --> 01:11:55,139
+Oh.
+
+2005
+01:11:53,139 --> 01:11:57,939
+Yeah. So create create vector index.
+
+2006
+01:11:55,139 --> 01:11:59,739
+I've created one index. I can then use
+
+2007
+01:11:57,939 --> 01:12:02,539
+that index
+
+2008
+01:11:59,739 --> 01:12:05,439
+to find relevant information about uh
+
+2009
+01:12:02,539 --> 01:12:05,439
+about this data.
+
+2010
+01:12:13,839 --> 01:12:17,339
+So
+
+2011
+01:12:14,839 --> 01:12:17,339
+I'm going to
+
+2012
+01:12:20,439 --> 01:12:24,239
+Cool.
+
+2013
+01:12:22,139 --> 01:12:26,739
+So you know I searched I used a vector
+
+2014
+01:12:24,239 --> 01:12:29,439
+index so I said search the paragraphs to
+
+2015
+01:12:26,739 --> 01:12:31,539
+find you know how does RAG um help
+
+2016
+01:12:29,439 --> 01:12:33,739
+ground in LLM? You know I know that's
+
+2017
+01:12:31,539 --> 01:12:35,739
+contact that it's context that
+
+2018
+01:12:33,739 --> 01:12:37,439
+I know that's content that exists within
+
+2019
+01:12:35,739 --> 01:12:38,339
+that unstructured data.
+
+2020
+01:12:37,439 --> 01:12:39,339
+Um
+
+2021
+01:12:38,339 --> 01:12:42,139
+and
+
+2022
+01:12:39,339 --> 01:12:44,439
+what I what I get back is
+
+2023
+01:12:42,139 --> 01:12:46,539
+so I get back a a node.
+
+2024
+01:12:44,439 --> 01:12:49,639
+I then use that node
+
+2025
+01:12:46,539 --> 01:12:51,439
+to find the lessons
+
+2026
+01:12:49,639 --> 01:12:53,639
+to find the lesson that is that contains
+
+2027
+01:12:51,439 --> 01:12:55,339
+that node. Yeah. So to find you know so
+
+2028
+01:12:53,639 --> 01:12:57,239
+this node represents a paragraph within
+
+2029
+01:12:55,339 --> 01:12:59,439
+a lesson. I then use the contains
+
+2030
+01:12:57,239 --> 01:13:00,539
+relationship to find the lesson. And now
+
+2031
+01:12:59,439 --> 01:13:01,739
+I can find
+
+2032
+01:13:00,539 --> 01:13:04,139
+the lesson.
+
+2033
+01:13:01,739 --> 01:13:06,239
+Yeah. It the lesson's name, its URL, and
+
+2034
+01:13:04,139 --> 01:13:08,039
+the score that that it that it that it's
+
+2035
+01:13:06,239 --> 01:13:10,339
+representative of. All right. And if I
+
+2036
+01:13:08,039 --> 01:13:12,239
+click on that, it should take me to that
+
+2037
+01:13:10,339 --> 01:13:14,239
+lesson that is part of
+
+2038
+01:13:12,239 --> 01:13:17,439
+Yeah. Um you know Graph Academy it's
+
+2039
+01:13:14,239 --> 01:13:19,739
+this LLM's Fundamentals course.
+
+2040
+01:13:17,439 --> 01:13:22,039
+All right.
+
+2041
+01:13:19,739 --> 01:13:22,039
+Um
+
+2042
+01:13:23,739 --> 01:13:26,939
+cool. We all good?
+
+2043
+01:13:25,439 --> 01:13:28,539
+So everybody got a graph that's built
+
+2044
+01:13:26,939 --> 01:13:31,239
+from unstructured data.
+
+2045
+01:13:28,539 --> 01:13:32,239
+Yeah. Everybody you know can see you
+
+2046
+01:13:31,239 --> 01:13:33,039
+still
+
+2047
+01:13:32,239 --> 01:13:34,140
+>> That's all right.
+
+2048
+01:13:33,039 --> 01:13:35,340
+>> Are you good?
+
+2049
+01:13:34,140 --> 01:13:37,240
+>> Yeah, I couldn't get it to work.
+
+2050
+01:13:35,340 --> 01:13:38,740
+>> Oh, I'm sorry.
+
+2051
+01:13:37,240 --> 01:13:41,440
+Um maybe if there is somebody's got it
+
+2052
+01:13:38,740 --> 01:13:43,440
+to work, I don't know your name.
+
+2053
+01:13:41,440 --> 01:13:44,240
+Maybe somebody could give Sam a helping
+
+2054
+01:13:43,440 --> 01:13:47,140
+hand.
+
+2055
+01:13:44,240 --> 01:13:47,140
+Yeah um
+
+2056
+01:13:47,340 --> 01:13:50,140
+Okay cool.
+
+2057
+01:13:48,840 --> 01:13:51,540
+But we've got a graph that's built.
+
+2058
+01:13:50,140 --> 01:13:52,340
+Yeah?
+
+2059
+01:13:51,540 --> 01:13:53,740
+Right.
+
+2060
+01:13:52,340 --> 01:13:55,240
+And this is kind of represents our first
+
+2061
+01:13:53,740 --> 01:13:58,540
+step and if we think right back to that
+
+2062
+01:13:55,240 --> 01:13:59,740
+start of how do I find out yeah
+
+2063
+01:13:58,540 --> 01:14:02,040
+um
+
+2064
+01:13:59,740 --> 01:14:03,840
+what data I need, I can then use those
+
+2065
+01:14:02,040 --> 01:14:05,240
+embeddings, I can use that vector index
+
+2066
+01:14:03,840 --> 01:14:07,440
+to narrow down my search. So if
+
+2067
+01:14:05,240 --> 01:14:10,240
+somebody's you know so here
+
+2068
+01:14:07,440 --> 01:14:12,740
+I don't have a surfing chatbot, I have a
+
+2069
+01:14:10,240 --> 01:14:14,840
+you know LLM Gen AI helpy chatbot, yeah
+
+2070
+01:14:12,740 --> 01:14:17,640
+that's and I ask it a question which is
+
+2071
+01:14:14,840 --> 01:14:21,140
+how does RAG help ground an LLM?
+
+2072
+01:14:17,640 --> 01:14:23,640
+I can use my vector index, I can use my
+
+2073
+01:14:21,140 --> 01:14:25,540
+graph to find out
+
+2074
+01:14:23,640 --> 01:14:27,540
+the paragraphs of text that are related
+
+2075
+01:14:25,540 --> 01:14:28,640
+to the question that's being asked.
+
+2076
+01:14:27,540 --> 01:14:30,640
+Yeah?
+
+2077
+01:14:28,640 --> 01:14:33,740
+Um I can include that text within my
+
+2078
+01:14:30,640 --> 01:14:36,540
+prompt to be then be able to send that
+
+2079
+01:14:33,740 --> 01:14:38,440
+to the LLM to get more relevant data
+
+2080
+01:14:36,540 --> 01:14:39,340
+back, right? And again it doesn't have
+
+2081
+01:14:38,440 --> 01:14:41,640
+to be
+
+2082
+01:14:39,340 --> 01:14:43,840
+data like this, it could be
+
+2083
+01:14:41,640 --> 01:14:45,940
+privately available technical
+
+2084
+01:14:43,840 --> 01:14:47,640
+documentation or anything else that we
+
+2085
+01:14:45,940 --> 01:14:49,440
+felt was a you know
+
+2086
+01:14:47,640 --> 01:14:50,640
+important enough to be able to pass to
+
+2087
+01:14:49,440 --> 01:14:51,540
+to our LLM.
+
+2088
+01:14:50,640 --> 01:14:52,940
+All right.
+
+2089
+01:14:51,540 --> 01:14:55,840
+So
+
+2090
+01:14:52,940 --> 01:14:58,540
+we've got about half an hour left.
+
+2091
+01:14:55,840 --> 01:15:01,640
+What I would like to do
+
+2092
+01:14:58,540 --> 01:15:04,940
+uh is let's kind of move straight onto
+
+2093
+01:15:01,640 --> 01:15:08,440
+actually using Python
+
+2094
+01:15:04,940 --> 01:15:10,940
+um and using LLMs yeah and actually like
+
+2095
+01:15:08,440 --> 01:15:11,940
+create some very simple applications.
+
+2096
+01:15:10,940 --> 01:15:14,240
+Yeah?
+
+2097
+01:15:11,940 --> 01:15:15,840
+That good?
+
+2098
+01:15:14,240 --> 01:15:17,540
+Yeah.
+
+2099
+01:15:15,840 --> 01:15:18,940
+All right.
+
+2100
+01:15:17,540 --> 01:15:20,240
+Yeah, so um you know if you want to
+
+2101
+01:15:18,940 --> 01:15:22,040
+spend some time you know like I say
+
+2102
+01:15:20,240 --> 01:15:24,140
+you'll have access to this content for
+
+2103
+01:15:22,040 --> 01:15:25,740
+as as long as you want it. Um there are
+
+2104
+01:15:24,140 --> 01:15:27,840
+some additional activities where you can
+
+2105
+01:15:25,740 --> 01:15:31,040
+go on expand the graph and
+
+2106
+01:15:27,840 --> 01:15:32,240
+um and kind of get moving as well. All
+
+2107
+01:15:31,040 --> 01:15:34,140
+right.
+
+2108
+01:15:32,240 --> 01:15:35,742
+So um the next thing we're going to look
+
+2109
+01:15:34,140 --> 01:15:37,242
+at is if we go to the next module here,
+
+2110
+01:15:35,742 --> 01:15:40,441
+which is this uh
+
+2111
+01:15:37,242 --> 01:15:42,842
+LLMs, RAG, Python, and LangChain.
+
+2112
+01:15:40,441 --> 01:15:44,041
+Yeah. Um, what we're going to do now is
+
+2113
+01:15:42,842 --> 01:15:45,842
+we won't get to the end of this
+
+2114
+01:15:44,041 --> 01:15:47,742
+unfortunately in, the time, in the time
+
+2115
+01:15:45,842 --> 01:15:48,941
+that we've got. Uh, but what we can do
+
+2116
+01:15:47,742 --> 01:15:51,842
+is we can kind of make a start and
+
+2117
+01:15:48,941 --> 01:15:54,441
+actually look at how we can, uh, create,
+
+2118
+01:15:51,842 --> 01:15:56,842
+um, or how we can start to interact with
+
+2119
+01:15:54,441 --> 01:16:00,041
+graphs and with, um,
+
+2120
+01:15:56,842 --> 01:16:01,541
+uh, LLMs using Python.
+
+2121
+01:16:00,041 --> 01:16:03,642
+All right.
+
+2122
+01:16:01,541 --> 01:16:03,642
+So,
+
+2123
+01:16:04,642 --> 01:16:07,242
+you don't need to do this. Hopefully,
+
+2124
+01:16:05,941 --> 01:16:09,541
+you've already got got yourself into
+
+2125
+01:16:07,242 --> 01:16:12,142
+position where everything works um and
+
+2126
+01:16:09,541 --> 01:16:16,642
+we can kind of like go go straight
+
+2127
+01:16:12,142 --> 01:16:16,642
+straight into uh into the workshop.
+
+2128
+01:16:17,142 --> 01:16:20,441
+All right.
+
+2129
+01:16:18,842 --> 01:16:22,041
+So, we know what large language models
+
+2130
+01:16:20,441 --> 01:16:24,441
+are. If you feel that you want a
+
+2131
+01:16:22,041 --> 01:16:25,742
+refresher, feel free to read this text.
+
+2132
+01:16:24,441 --> 01:16:28,342
+Yeah. But essentially, what it's doing
+
+2133
+01:16:25,742 --> 01:16:29,642
+is it's telling is it's uh the text here
+
+2134
+01:16:28,342 --> 01:16:31,342
+and the content here, please take it
+
+2135
+01:16:29,642 --> 01:16:33,242
+home and read it if if you want to. It's
+
+2136
+01:16:31,342 --> 01:16:35,041
+essentially describing the problem the
+
+2137
+01:16:33,242 --> 01:16:36,541
+problems that we explored right at the
+
+2138
+01:16:35,041 --> 01:16:38,242
+start of this workshop, which is they
+
+2139
+01:16:36,541 --> 01:16:40,842
+make stuff up, yeah, and they don't have
+
+2140
+01:16:38,242 --> 01:16:44,041
+access to data. Yeah.
+
+2141
+01:16:40,842 --> 01:16:46,142
+Um, so if we move on, um
+
+2142
+01:16:44,041 --> 01:16:50,041
+we are going to create uh let's call it
+
+2143
+01:16:46,142 --> 01:16:51,941
+the simplest of simple uh
+
+2144
+01:16:50,041 --> 01:16:53,441
+LLM programs. Right.
+
+2145
+01:16:51,941 --> 01:16:56,242
+So, uh again, if you look at code
+
+2146
+01:16:53,441 --> 01:16:57,441
+repository, we're going to move on to uh
+
+2147
+01:16:56,242 --> 01:17:00,441
+folder number two where there's a
+
+2148
+01:16:57,441 --> 01:17:00,441
+two-LLM-RAG-Python-LangChain.
+
+2149
+01:17:01,842 --> 01:17:04,541
+Uh so I'm just going to collapse these
+
+2150
+01:17:03,142 --> 01:17:05,642
+just so we can see what we're doing. So,
+
+2151
+01:17:04,541 --> 01:17:07,642
+it's this one here.
+
+2152
+01:17:05,642 --> 01:17:08,842
+Two This is, you know, the second part
+
+2153
+01:17:07,642 --> 01:17:11,842
+of the workshop
+
+2154
+01:17:08,842 --> 01:17:14,142
+there and there is a program called LLM
+
+2155
+01:17:11,842 --> 01:17:16,441
+Invoke.
+
+2156
+01:17:14,142 --> 01:17:18,941
+And what LLM Invoke will do is very
+
+2157
+01:17:16,441 --> 01:17:21,041
+simply is we'll call OpenAI, pass it
+
+2158
+01:17:18,941 --> 01:17:22,742
+something. In this case, it is the
+
+2159
+01:17:21,041 --> 01:17:24,041
+phrase what is near for J. Feel free to
+
+2160
+01:17:22,742 --> 01:17:25,441
+change that.
+
+2161
+01:17:24,041 --> 01:17:27,342
+Um the narcissist amongst you are
+
+2162
+01:17:25,441 --> 01:17:29,342
+welcome to put your own name.
+
+2163
+01:17:27,342 --> 01:17:30,441
+I've done it. We've all done it. Right.
+
+2164
+01:17:29,342 --> 01:17:32,642
+Um
+
+2165
+01:17:30,441 --> 01:17:34,142
+um and it it will print and it it will
+
+2166
+01:17:32,642 --> 01:17:36,943
+print a response. So, in this case, I'm
+
+2167
+01:17:34,142 --> 01:17:36,943
+just going run that program.
+
+2168
+01:17:40,343 --> 01:17:44,042
+And I get back Neo4j is a graph database
+
+2169
+01:17:42,243 --> 01:17:46,542
+management system. It uses graph graph
+
+2170
+01:17:44,042 --> 01:17:46,542
+structures.
+
+2171
+01:17:49,243 --> 01:17:53,542
+And this is, you know, a simple way of
+
+2172
+01:17:51,243 --> 01:17:56,042
+programmatically
+
+2173
+01:17:53,542 --> 01:17:56,042
+calling
+
+2174
+01:17:56,143 --> 01:17:59,042
+uh an LLM.
+
+2175
+01:17:57,443 --> 01:18:01,243
+You know, and I can change I can change
+
+2176
+01:17:59,042 --> 01:18:03,042
+the prompts, call do whatever I want,
+
+2177
+01:18:01,243 --> 01:18:05,743
+and I get back a different a different a
+
+2178
+01:18:03,042 --> 01:18:05,743
+different response.
+
+2179
+01:18:11,042 --> 01:18:14,643
+I'm just reading how
+
+2180
+01:18:12,443 --> 01:18:17,843
+accurate or not non-accurate this is.
+
+2181
+01:18:14,643 --> 01:18:17,843
+That's actually not bad to be honest.
+
+2182
+01:18:20,943 --> 01:18:23,243
+Okay cool.
+
+2183
+01:18:22,443 --> 01:18:24,743
+Sorry.
+
+2184
+01:18:23,243 --> 01:18:26,943
+Feel free to do it yourself.
+
+2185
+01:18:24,743 --> 01:18:28,643
+Um
+
+2186
+01:18:26,943 --> 01:18:31,243
+All right. So that is the simplest way
+
+2187
+01:18:28,643 --> 01:18:34,143
+that we can invoke an LLM. You know, we
+
+2188
+01:18:31,243 --> 01:18:36,943
+pass it pass it some some information uh
+
+2189
+01:18:34,143 --> 01:18:38,542
+and we get and we get a response back.
+
+2190
+01:18:36,943 --> 01:18:39,643
+Um
+
+2191
+01:18:38,542 --> 01:18:41,743
+What we're going to do though is we are
+
+2192
+01:18:39,643 --> 01:18:43,343
+going to create a prompt. So prompts
+
+2193
+01:18:41,743 --> 01:18:45,843
+allow us to
+
+2194
+01:18:43,343 --> 01:18:48,243
+um tailor the input before we send it to
+
+2195
+01:18:45,843 --> 01:18:49,943
+it, right? You know, it's very very rare
+
+2196
+01:18:48,243 --> 01:18:51,643
+that we would send a hard-coded string
+
+2197
+01:18:49,943 --> 01:18:53,643
+to anything, right? Yeah.
+
+2198
+01:18:51,643 --> 01:18:56,743
+Um so there is a there is another
+
+2199
+01:18:53,643 --> 01:18:59,343
+program called uh LLM prompt
+
+2200
+01:18:56,743 --> 01:19:01,042
+which is this fellow here.
+
+2201
+01:18:59,343 --> 01:19:02,643
+So we got two actions to do. We need to
+
+2202
+01:19:01,042 --> 01:19:04,943
+create a prompt template. So the
+
+2203
+01:19:02,643 --> 01:19:06,542
+template is, as it sounds, a template
+
+2204
+01:19:04,943 --> 01:19:07,843
+for the prompt that we're going to the
+
+2205
+01:19:06,542 --> 01:19:10,843
+that we're going to send it, and we can
+
+2206
+01:19:07,843 --> 01:19:14,042
+insert values into that template before
+
+2207
+01:19:10,843 --> 01:19:17,042
+we then send it to our LLM.
+
+2208
+01:19:14,042 --> 01:19:18,943
+So um
+
+2209
+01:19:17,042 --> 01:19:21,343
+we've moved on from surface to cockney
+
+2210
+01:19:18,943 --> 01:19:22,143
+fruit and veg sellers.
+
+2211
+01:19:21,343 --> 01:19:23,943
+Yeah.
+
+2212
+01:19:22,143 --> 01:19:25,743
+Uh so this is so this is the the
+
+2213
+01:19:23,943 --> 01:19:27,042
+template that I'm going to use. Again,
+
+2214
+01:19:25,743 --> 01:19:29,743
+feel free to provide your own
+
+2215
+01:19:27,042 --> 01:19:30,743
+instruction. I wholeheartedly encourage
+
+2216
+01:19:29,743 --> 01:19:31,843
+it.
+
+2217
+01:19:30,743 --> 01:19:34,042
+Um
+
+2218
+01:19:31,843 --> 01:19:36,743
+so I'm just going to create a template.
+
+2219
+01:19:34,042 --> 01:19:38,143
+So what my template says is um it gives
+
+2220
+01:19:36,743 --> 01:19:40,644
+it some instruction.
+
+2221
+01:19:38,143 --> 01:19:42,444
+So in this case setting up a role. Yeah,
+
+2222
+01:19:40,644 --> 01:19:44,244
+yeah, you are this sort of person. You
+
+2223
+01:19:42,444 --> 01:19:45,844
+are going to do these things. And it's
+
+2224
+01:19:44,244 --> 01:19:47,944
+going to, you know, tell me about the
+
+2225
+01:19:45,844 --> 01:19:49,144
+following fruit.
+
+2226
+01:19:47,944 --> 01:19:50,944
+And
+
+2227
+01:19:49,144 --> 01:19:53,544
+where I've got here
+
+2228
+01:19:50,944 --> 01:19:55,744
+in the sort of curly braces is the
+
+2229
+01:19:53,544 --> 01:19:57,144
+variables that make up the prompt.
+
+2230
+01:19:55,744 --> 01:19:58,544
+Yeah. So, in this case, there's only
+
+2231
+01:19:57,144 --> 01:19:59,844
+one, which is a piece of fruit, but I
+
+2232
+01:19:58,544 --> 01:20:00,744
+could have have as many as I wanted.
+
+2233
+01:19:59,844 --> 01:20:02,944
+Yeah.
+
+2234
+01:20:00,744 --> 01:20:04,644
+Um
+
+2235
+01:20:02,944 --> 01:20:06,944
+so, once I have my
+
+2236
+01:20:04,644 --> 01:20:08,744
+prompt, I can then call my LLM, invoke
+
+2237
+01:20:06,944 --> 01:20:09,944
+my LLM using the prompt that I've just
+
+2238
+01:20:08,744 --> 01:20:11,044
+created.
+
+2239
+01:20:09,944 --> 01:20:13,344
+Um so,
+
+2240
+01:20:11,044 --> 01:20:15,244
+I'm going to invoke it. I'm going to
+
+2241
+01:20:13,344 --> 01:20:16,844
+use the template I just used. I'm going
+
+2242
+01:20:15,244 --> 01:20:19,744
+to format it. I'm going to say the
+
+2243
+01:20:16,844 --> 01:20:21,444
+variable fruit should be equal to apple.
+
+2244
+01:20:19,744 --> 01:20:22,844
+Uh so,
+
+2245
+01:20:21,444 --> 01:20:25,444
+again, I'm going to then print the
+
+2246
+01:20:22,844 --> 01:20:28,544
+response. So, what I get back is I get
+
+2247
+01:20:25,444 --> 01:20:30,844
+back a well, mate, apples be the bee's
+
+2248
+01:20:28,544 --> 01:20:33,300
+knees, ain't they?
+
+2249
+01:20:30,844 --> 01:20:34,344
+Oh my god, what are we doing here?
+
+2250
+01:20:33,300 --> 01:20:36,644
+[gasps]
+
+2251
+01:20:34,344 --> 01:20:38,044
+But uh yeah, and some like slight
+
+2252
+01:20:36,644 --> 01:20:40,344
+profanity
+
+2253
+01:20:38,044 --> 01:20:42,344
+uh along the lines of a cockney fruit
+
+2254
+01:20:40,344 --> 01:20:43,244
+fruit fruit and veg seller.
+
+2255
+01:20:42,344 --> 01:20:44,444
+All right. [snorts]
+
+2256
+01:20:43,244 --> 01:20:46,344
+Um
+
+2257
+01:20:44,444 --> 01:20:48,944
+but that's what but that's uh what
+
+2258
+01:20:46,344 --> 01:20:50,544
+prompting and what templating is. Yeah.
+
+2259
+01:20:48,944 --> 01:20:52,244
+Uh prompts allow us to generate
+
+2260
+01:20:50,544 --> 01:20:53,944
+something that uh provides a level of
+
+2261
+01:20:52,244 --> 01:20:57,244
+instruction. Templates allow us to
+
+2262
+01:20:53,944 --> 01:20:58,191
+create dynamically creatable prompts.
+
+2263
+01:20:57,244 --> 01:21:00,444
+Yeah.
+
+2264
+01:20:58,191 --> 01:21:01,844
+[snorts] Um
+
+2265
+01:21:00,444 --> 01:21:02,844
+yeah. All right.
+
+2266
+01:21:01,844 --> 01:21:05,144
+So,
+
+2267
+01:21:02,844 --> 01:21:05,144
+um
+
+2268
+01:21:07,144 --> 01:21:10,044
+LangChain is called LangChain because it
+
+2269
+01:21:08,744 --> 01:21:11,444
+uses chains.
+
+2270
+01:21:10,044 --> 01:21:13,744
+That sort of feels
+
+2271
+01:21:11,444 --> 01:21:15,044
+feels like a accurate statement. Yeah.
+
+2272
+01:21:13,744 --> 01:21:17,944
+But we need to think about what chains
+
+2273
+01:21:15,044 --> 01:21:20,444
+are. Um so, chains are are like reusable
+
+2274
+01:21:17,944 --> 01:21:22,644
+components. Yeah, reusable large
+
+2275
+01:21:20,444 --> 01:21:25,044
+language model components. Um and, you
+
+2276
+01:21:22,644 --> 01:21:27,444
+know, the simplest chain uh is a prompt
+
+2277
+01:21:25,044 --> 01:21:29,544
+plus an LLM. So, I've got a prompt. I
+
+2278
+01:21:27,444 --> 01:21:32,544
+pass it to an LLM and I get an output.
+
+2279
+01:21:29,544 --> 01:21:34,644
+Um and and you can chain things together
+
+2280
+01:21:32,544 --> 01:21:37,744
+uh using this little pipe character. All
+
+2281
+01:21:34,644 --> 01:21:40,845
+right. So, again, if we go back to uh
+
+2282
+01:21:37,744 --> 01:21:43,745
+app app pro our code, there is a a
+
+2283
+01:21:40,845 --> 01:21:44,445
+program called LLM chain.
+
+2284
+01:21:43,745 --> 01:21:46,545
+Um,
+
+2285
+01:21:44,445 --> 01:21:48,145
+and this is just an adaptation of that
+
+2286
+01:21:46,545 --> 01:21:49,545
+program that we just saw.
+
+2287
+01:21:48,145 --> 01:21:50,845
+Um, but instead of, you know, going
+
+2288
+01:21:49,545 --> 01:21:52,245
+through that process of, you know, like
+
+2289
+01:21:50,845 --> 01:21:54,045
+formatting the template, passing
+
+2290
+01:21:52,245 --> 01:21:55,645
+information to it, I can create this
+
+2291
+01:21:54,045 --> 01:21:58,545
+idea of a chain.
+
+2292
+01:21:55,645 --> 01:22:01,145
+So in this case, my chain is a template
+
+2293
+01:21:58,545 --> 01:22:03,745
+plus or pipe an LLM, right? So I've
+
+2294
+01:22:01,145 --> 01:22:05,545
+created this like reusable component
+
+2295
+01:22:03,745 --> 01:22:07,945
+which will when I invoke it will always
+
+2296
+01:22:05,545 --> 01:22:08,845
+respond as a
+
+2297
+01:22:07,945 --> 01:22:10,345
+as a
+
+2298
+01:22:08,845 --> 01:22:11,645
+fruit and veg seller. I don't know why
+
+2299
+01:22:10,345 --> 01:22:12,645
+you might need that,
+
+2300
+01:22:11,645 --> 01:22:14,145
+but
+
+2301
+01:22:12,645 --> 01:22:15,145
+that's what it does.
+
+2302
+01:22:14,145 --> 01:22:16,345
+Uh, and again, if I run it, it's going
+
+2303
+01:22:15,145 --> 01:22:18,545
+to give the same it's going to give a
+
+2304
+01:22:16,345 --> 01:22:20,145
+similar a similar response, but I'm you
+
+2305
+01:22:18,545 --> 01:22:21,045
+know, but I'm using a chain rather than
+
+2306
+01:22:20,145 --> 01:22:22,445
+a
+
+2307
+01:22:21,045 --> 01:22:24,645
+um
+
+2308
+01:22:22,445 --> 01:22:25,345
+rather than something individual.
+
+2309
+01:22:24,645 --> 01:22:26,945
+Um,
+
+2310
+01:22:25,345 --> 01:22:29,345
+it's really typical when you create a
+
+2311
+01:22:26,945 --> 01:22:30,545
+chain to describe what you expect its
+
+2312
+01:22:29,345 --> 01:22:31,545
+output.
+
+2313
+01:22:30,545 --> 01:22:34,145
+Yeah?
+
+2314
+01:22:31,545 --> 01:22:36,045
+Um, so you know, I you know, the this in
+
+2315
+01:22:34,145 --> 01:22:37,945
+in this case it would be a string
+
+2316
+01:22:36,045 --> 01:22:39,645
+output, you know, I expect, you know, to
+
+2317
+01:22:37,945 --> 01:22:42,245
+always give me a string back.
+
+2318
+01:22:39,645 --> 01:22:44,445
+But it could just as well be a JSON
+
+2319
+01:22:42,245 --> 01:22:46,745
+output as well.
+
+2320
+01:22:44,445 --> 01:22:49,445
+So um I'm just going to kind of update
+
+2321
+01:22:46,745 --> 01:22:52,845
+this program just to um
+
+2322
+01:22:49,445 --> 01:22:54,145
+to to output JSON JSON instead, which
+
+2323
+01:22:52,845 --> 01:22:54,845
+you know, tends to be more useful if
+
+2324
+01:22:54,145 --> 01:22:55,945
+we're
+
+2325
+01:22:54,845 --> 01:22:58,245
+you know, if we're program
+
+2326
+01:22:55,945 --> 01:22:59,345
+programmatically creating something.
+
+2327
+01:22:58,245 --> 01:23:00,945
+So the first thing I need to do is I
+
+2328
+01:22:59,345 --> 01:23:03,545
+need to change my template because I
+
+2329
+01:23:00,945 --> 01:23:05,745
+need to tell uh I need to include within
+
+2330
+01:23:03,545 --> 01:23:07,845
+my instruction to the LLM
+
+2331
+01:23:05,745 --> 01:23:08,945
+output JSON, right? Otherwise it's just
+
+2332
+01:23:07,845 --> 01:23:10,745
+going to return
+
+2333
+01:23:08,945 --> 01:23:12,745
+probably text. Yeah, probably just a
+
+2334
+01:23:10,745 --> 01:23:15,445
+string, unstructured text.
+
+2335
+01:23:12,745 --> 01:23:18,045
+Um, and I can and I'm going to include
+
+2336
+01:23:15,445 --> 01:23:20,445
+within my prompt the JSON that I want it
+
+2337
+01:23:18,045 --> 01:23:21,645
+structured JSON I want it to to output,
+
+2338
+01:23:20,445 --> 01:23:23,445
+which is you know, in this case a
+
+2339
+01:23:21,645 --> 01:23:25,345
+description and then your response here.
+
+2340
+01:23:23,445 --> 01:23:26,745
+But again, like you know,
+
+2341
+01:23:25,345 --> 01:23:29,645
+we define our
+
+2342
+01:23:26,745 --> 01:23:33,445
+uh we define it as we need to.
+
+2343
+01:23:29,645 --> 01:23:33,445
+Um, and then finally I can
+
+2344
+01:23:34,645 --> 01:23:38,245
+actually modify my chain
+
+2345
+01:23:39,245 --> 01:23:43,345
+to include a there in this case it's
+
+2346
+01:23:41,745 --> 01:23:44,447
+what's what's called a simple JSON
+
+2347
+01:23:43,345 --> 01:23:45,647
+output parser. They been creating
+
+2348
+01:23:44,447 --> 01:23:47,147
+complex ones as well.
+
+2349
+01:23:45,647 --> 01:23:48,547
+Um, but this case, what it says is
+
+2350
+01:23:47,147 --> 01:23:49,747
+you're going to use this template, which
+
+2351
+01:23:48,547 --> 01:23:51,447
+is the prompt I just created. You're
+
+2352
+01:23:49,747 --> 01:23:53,347
+going to use this LLM, in which case
+
+2353
+01:23:51,447 --> 01:23:54,447
+this happens to be OpenAI.
+
+2354
+01:23:53,347 --> 01:23:56,647
+Uh, and then you're going to pass it
+
+2355
+01:23:54,447 --> 01:23:59,647
+through this JSON output parser.
+
+2356
+01:23:56,647 --> 01:24:01,947
+Um, and throughout this will ensure that
+
+2357
+01:23:59,647 --> 01:24:04,147
+whatever we get back
+
+2358
+01:24:01,947 --> 01:24:04,847
+has to be JSON.
+
+2359
+01:24:04,147 --> 01:24:07,047
+Yeah.
+
+2360
+01:24:04,847 --> 01:24:10,147
+Um, again, if I kind of run the same
+
+2361
+01:24:07,047 --> 01:24:10,147
+process now, we get back
+
+2362
+01:24:13,047 --> 01:24:17,347
+You know, essentially the same thing,
+
+2363
+01:24:15,347 --> 01:24:18,947
+yeah, but in a structured data format,
+
+2364
+01:24:17,347 --> 01:24:20,847
+in this case JSON.
+
+2365
+01:24:18,947 --> 01:24:22,747
+All right.
+
+2366
+01:24:20,847 --> 01:24:25,747
+Cool. Is that all good?
+
+2367
+01:24:22,747 --> 01:24:25,747
+Anybody else put their name in?
+
+2368
+01:24:29,103 --> 01:24:31,123
+[laughter]
+
+2369
+01:24:31,647 --> 01:24:36,363
+Oh, you Oh, really? Oh, that's a shame.
+
+2370
+01:24:34,343 --> 01:24:36,363
+[laughter]
+
+2371
+01:24:36,547 --> 01:24:40,747
+Um,
+
+2372
+01:24:38,347 --> 01:24:42,947
+for years when I for years when I when
+
+2373
+01:24:40,747 --> 01:24:44,247
+particularly OpenAI, when I asked OpenAI
+
+2374
+01:24:42,947 --> 01:24:46,347
+to say, you know, who is Martin
+
+2375
+01:24:44,247 --> 01:24:47,447
+O'Hanlon, it thought I was a researcher
+
+2376
+01:24:46,347 --> 01:24:49,647
+at Microsoft. I've never been a
+
+2377
+01:24:47,447 --> 01:24:50,847
+researcher at Microsoft. And I And as
+
+2378
+01:24:49,647 --> 01:24:52,247
+far as I can work out, there's never
+
+2379
+01:24:50,847 --> 01:24:53,947
+been a researcher at Microsoft called
+
+2380
+01:24:52,247 --> 01:24:55,847
+Martin O'Hanlon. So I I don't quite know
+
+2381
+01:24:53,947 --> 01:24:58,547
+how it's, you know,
+
+2382
+01:24:55,847 --> 01:25:01,247
+where it's got that data from.
+
+2383
+01:24:58,547 --> 01:25:03,047
+Um, okay. So when we're ready, we let
+
+2384
+01:25:01,247 --> 01:25:05,047
+let's let's move on. Okay. So what we
+
+2385
+01:25:03,047 --> 01:25:06,747
+what what what we have done is we have
+
+2386
+01:25:05,047 --> 01:25:08,347
+we have used Python to, you know,
+
+2387
+01:25:06,747 --> 01:25:11,247
+programmatically
+
+2388
+01:25:08,347 --> 01:25:14,347
+um interact with uh a large language
+
+2389
+01:25:11,247 --> 01:25:16,747
+model. We have structured the data
+
+2390
+01:25:14,347 --> 01:25:16,747
+and
+
+2391
+01:25:16,847 --> 01:25:22,247
+not moved on. Why aren't we moving on?
+
+2392
+01:25:20,047 --> 01:25:24,947
+Anybody else stuck moving on?
+
+2393
+01:25:22,247 --> 01:25:24,947
+Yeah. Okay.
+
+2394
+01:25:26,947 --> 01:25:30,947
+Uh, do we think do we think we have
+
+2395
+01:25:28,147 --> 01:25:30,947
+Wi-Fi problems?
+
+2396
+01:25:32,047 --> 01:25:35,247
+Oh, okay. Okay. All right, cool.
+
+2397
+01:25:41,247 --> 01:25:44,647
+We've been doing really well while we've
+
+2398
+01:25:42,947 --> 01:25:47,347
+been doing this.
+
+2399
+01:25:44,647 --> 01:25:47,347
+They've suddenly
+
+2400
+01:26:07,749 --> 01:26:11,548
+Is it just me that's got this problem or
+
+2401
+01:26:08,948 --> 01:26:11,548
+is everybody?
+
+2402
+01:26:22,548 --> 01:26:25,048
+Let's move on.
+
+2403
+01:26:39,849 --> 01:26:43,048
+All right, I'm going to hope this comes
+
+2404
+01:26:41,148 --> 01:26:45,948
+back.
+
+2405
+01:26:43,048 --> 01:26:45,948
+All right. Um
+
+2406
+01:26:46,048 --> 01:26:49,849
+let's move on to kind of
+
+2407
+01:26:47,648 --> 01:26:54,648
+um uh
+
+2408
+01:26:49,849 --> 01:26:54,648
+to grounding and and LLM.
+
+2409
+01:26:56,648 --> 01:27:01,048
+All right, so
+
+2410
+01:26:58,648 --> 01:27:03,749
+Oh, okay, here we go. Right. So
+
+2411
+01:27:01,048 --> 01:27:06,349
+um again, you know, this content content
+
+2412
+01:27:03,749 --> 01:27:07,648
+is yours. Please take it away, read it.
+
+2413
+01:27:06,349 --> 01:27:11,349
+You know, this is this is a more
+
+2414
+01:27:07,648 --> 01:27:13,249
+detailed um description of that idea of
+
+2415
+01:27:11,349 --> 01:27:14,548
+how we provide additional context
+
+2416
+01:27:13,249 --> 01:27:17,249
+through our
+
+2417
+01:27:14,548 --> 01:27:19,349
+uh our prompt to give more information.
+
+2418
+01:27:17,249 --> 01:27:20,849
+Uh yeah, to get a better response out of
+
+2419
+01:27:19,349 --> 01:27:22,648
+our LLM. You know, it's known as
+
+2420
+01:27:20,849 --> 01:27:24,948
+grounding.
+
+2421
+01:27:22,648 --> 01:27:24,948
+Um
+
+2422
+01:27:27,849 --> 01:27:31,148
+that's advanced chat models.
+
+2423
+01:27:36,648 --> 01:27:38,749
+Hm.
+
+2424
+01:27:47,048 --> 01:27:49,349
+All right.
+
+2425
+01:27:48,048 --> 01:27:51,350
+I'm going to
+
+2426
+01:27:49,349 --> 01:27:54,049
+wing it for a bit.
+
+2427
+01:27:51,350 --> 01:27:55,649
+And hopefully that and hopefully
+
+2428
+01:27:54,049 --> 01:27:57,350
+Is it just me that's experiencing this
+
+2429
+01:27:55,649 --> 01:27:58,850
+problem?
+
+2430
+01:27:57,350 --> 01:28:00,950
+Okay, fine. Right.
+
+2431
+01:27:58,850 --> 01:28:02,649
+Oh, here we go. Right. Okay, brilliant.
+
+2432
+01:28:00,950 --> 01:28:05,450
+Okay so
+
+2433
+01:28:02,649 --> 01:28:07,149
+let's move on to like chat
+
+2434
+01:28:05,450 --> 01:28:09,049
+into using chat models. And we're going
+
+2435
+01:28:07,149 --> 01:28:10,350
+to start to see that's for dude thing
+
+2436
+01:28:09,049 --> 01:28:11,649
+that we just
+
+2437
+01:28:10,350 --> 01:28:13,649
+that we just looked at.
+
+2438
+01:28:11,649 --> 01:28:15,350
+So if we look at this
+
+2439
+01:28:13,649 --> 01:28:17,549
+this chat model program, it's
+
+2440
+01:28:15,350 --> 01:28:18,950
+essentially replicating that
+
+2441
+01:28:17,549 --> 01:28:21,450
+that activity that we went through
+
+2442
+01:28:18,950 --> 01:28:22,850
+before, which is you know, giving
+
+2443
+01:28:21,450 --> 01:28:24,149
+creating
+
+2444
+01:28:22,850 --> 01:28:26,149
+a system message, which is in this case
+
+2445
+01:28:24,149 --> 01:28:28,250
+you're a surfer dude, and then a human
+
+2446
+01:28:26,149 --> 01:28:31,049
+question right?
+
+2447
+01:28:28,250 --> 01:28:34,950
+And it's very typical when you when you
+
+2448
+01:28:31,049 --> 01:28:37,049
+create or use chat models is is that you
+
+2449
+01:28:34,950 --> 01:28:38,750
+you define the the interaction with the
+
+2450
+01:28:37,049 --> 01:28:41,149
+LLM through
+
+2451
+01:28:38,750 --> 01:28:44,149
+system messages, AI messages and human
+
+2452
+01:28:41,149 --> 01:28:46,149
+messages. System messages being
+
+2453
+01:28:44,149 --> 01:28:47,250
+do this thing
+
+2454
+01:28:46,149 --> 01:28:48,750
+always
+
+2455
+01:28:47,250 --> 01:28:50,450
+take it.
+
+2456
+01:28:48,750 --> 01:28:52,250
+AI being actually the responses that you
+
+2457
+01:28:50,450 --> 01:28:53,750
+get back.
+
+2458
+01:28:52,250 --> 01:28:56,549
+And then human messages being the things
+
+2459
+01:28:53,750 --> 01:28:59,250
+that you want to prompt to to to ask and
+
+2460
+01:28:56,549 --> 01:28:59,250
+gain a response for.
+
+2461
+01:28:59,850 --> 01:29:02,450
+Yeah,
+
+2462
+01:29:01,250 --> 01:29:04,350
+if I run this
+
+2463
+01:29:02,450 --> 01:29:05,850
+if I run this problem, you know,
+
+2464
+01:29:04,350 --> 01:29:06,950
+we're going to see the same output that
+
+2465
+01:29:05,850 --> 01:29:09,149
+we saw earlier when I kind of
+
+2466
+01:29:06,950 --> 01:29:11,149
+demonstrated it, yeah.
+
+2467
+01:29:09,149 --> 01:29:12,149
+You know, that's that's interesting. You
+
+2468
+01:29:11,149 --> 01:29:15,049
+know, what we're going to look at now is
+
+2469
+01:29:12,149 --> 01:29:17,049
+how we provide context, how we actually
+
+2470
+01:29:15,049 --> 01:29:19,149
+how we go through that process of you
+
+2471
+01:29:17,049 --> 01:29:20,350
+know, doing what I did before and we
+
+2472
+01:29:19,149 --> 01:29:21,549
+went right back at the start of
+
+2473
+01:29:20,350 --> 01:29:23,950
+providing
+
+2474
+01:29:21,549 --> 01:29:25,049
+some some context
+
+2475
+01:29:23,950 --> 01:29:29,350
+to
+
+2476
+01:29:25,049 --> 01:29:29,350
+the LLM. In this case, what I do is
+
+2477
+01:29:31,250 --> 01:29:37,049
+Sorry, if I open up the chat model,
+
+2478
+01:29:34,750 --> 01:29:37,049
+where is it?
+
+2479
+01:29:42,950 --> 01:29:45,350
+Sorry.
+
+2480
+01:29:45,850 --> 01:29:49,149
+Is that we can see
+
+2481
+01:29:49,250 --> 01:29:52,951
+that actually I've modified this prompt
+
+2482
+01:29:50,750 --> 01:29:54,851
+to include a new system message which is
+
+2483
+01:29:52,951 --> 01:29:57,551
+uh
+
+2484
+01:29:54,851 --> 01:29:59,151
+introduction of some context. Yeah.
+
+2485
+01:29:57,551 --> 01:30:00,351
+Uh and this case the context is that you
+
+2486
+01:29:59,151 --> 01:30:01,251
+know that current weather that new
+
+2487
+01:30:00,351 --> 01:30:03,051
+weather
+
+2488
+01:30:01,251 --> 01:30:04,651
+the you know that that that current
+
+2489
+01:30:03,051 --> 01:30:06,051
+weather. And again you know like feel
+
+2490
+01:30:04,651 --> 01:30:07,451
+free to run it. We're going to see you
+
+2491
+01:30:06,051 --> 01:30:09,751
+know a similar response to what we saw
+
+2492
+01:30:07,451 --> 01:30:11,051
+when we were just you know playing with
+
+2493
+01:30:09,751 --> 01:30:14,051
+um
+
+2494
+01:30:11,051 --> 01:30:15,251
+uh playing with uh the LLM which is you
+
+2495
+01:30:14,051 --> 01:30:18,451
+know when I ask it what is the weather
+
+2496
+01:30:15,251 --> 01:30:19,951
+like on Watergate Bay it uses the data
+
+2497
+01:30:18,451 --> 01:30:21,151
+from Watergate Bay
+
+2498
+01:30:19,951 --> 01:30:24,451
+to
+
+2499
+01:30:21,151 --> 01:30:26,651
+provide a more accurate response.
+
+2500
+01:30:24,451 --> 01:30:26,651
+Um
+
+2501
+01:30:27,451 --> 01:30:29,551
+yeah.
+
+2502
+01:30:30,551 --> 01:30:32,851
+And like
+
+2503
+01:30:33,051 --> 01:30:37,151
+one of the challenges with creating
+
+2504
+01:30:34,951 --> 01:30:39,251
+these models is is that they are
+
+2505
+01:30:37,151 --> 01:30:41,351
+stateless in the fact that every
+
+2506
+01:30:39,251 --> 01:30:43,051
+question you ask it
+
+2507
+01:30:41,351 --> 01:30:44,651
+it's like it's a new thing
+
+2508
+01:30:43,051 --> 01:30:47,051
+and forgets instantly everything else
+
+2509
+01:30:44,651 --> 01:30:50,051
+that you've that you've asked it before.
+
+2510
+01:30:47,051 --> 01:30:50,051
+Um so
+
+2511
+01:30:50,651 --> 01:30:55,051
+we can
+
+2512
+01:30:52,251 --> 01:30:59,051
+uh we can we can give our chat model we
+
+2513
+01:30:55,051 --> 01:31:00,351
+can give our little program um a memory
+
+2514
+01:30:59,051 --> 01:31:03,351
+and we can
+
+2515
+01:31:00,351 --> 01:31:05,351
+save that memory um in uh in this case
+
+2516
+01:31:03,351 --> 01:31:06,451
+we're going to save it to Neo to Neo for
+
+2517
+01:31:05,351 --> 01:31:08,951
+J but obviously you can save it
+
+2518
+01:31:06,451 --> 01:31:12,251
+anywhere. Um
+
+2519
+01:31:08,951 --> 01:31:12,251
+so the first thing I'm going to do is
+
+2520
+01:31:14,151 --> 01:31:18,651
+I'm going to modify that program
+
+2521
+01:31:16,851 --> 01:31:21,051
+to uh
+
+2522
+01:31:18,651 --> 01:31:23,051
+you know have memory. Right? [snorts]
+
+2523
+01:31:21,051 --> 01:31:25,251
+Uh so first thing I'm going to do is I'm
+
+2524
+01:31:23,051 --> 01:31:27,351
+going to import a lot of stuff I need.
+
+2525
+01:31:25,251 --> 01:31:27,351
+Oh.
+
+2526
+01:31:27,551 --> 01:31:30,051
+And these these are the things I need. I
+
+2527
+01:31:28,951 --> 01:31:31,451
+need an
+
+2528
+01:31:30,051 --> 01:31:33,051
+I need some messages hold holder I need
+
+2529
+01:31:31,451 --> 01:31:34,351
+this thing called a runnable. I need a
+
+2530
+01:31:33,051 --> 01:31:37,251
+graph because I'm going to store it in
+
+2531
+01:31:34,351 --> 01:31:39,951
+my Neo for J uh graph and then I also
+
+2532
+01:31:37,251 --> 01:31:43,751
+need this message chat message history
+
+2533
+01:31:39,951 --> 01:31:43,751
+uh component component as well.
+
+2534
+01:31:44,051 --> 01:31:48,151
+So
+
+2535
+01:31:45,951 --> 01:31:51,851
+when I introduce like a chat history or
+
+2536
+01:31:48,151 --> 01:31:54,251
+a kind of memory um to uh to my
+
+2537
+01:31:51,851 --> 01:31:55,752
+chat model um
+
+2538
+01:31:54,251 --> 01:31:58,752
+I need to include
+
+2539
+01:31:55,752 --> 01:32:02,052
+the chat history in every prompt. So, in
+
+2540
+01:31:58,752 --> 01:32:04,052
+every time I send a message to the LLM,
+
+2541
+01:32:02,052 --> 01:32:06,152
+I need to include a summary of that chat
+
+2542
+01:32:04,052 --> 01:32:08,652
+of that chat history. Um, so the first
+
+2543
+01:32:06,152 --> 01:32:11,852
+thing I I do is I include that within my
+
+2544
+01:32:08,652 --> 01:32:13,852
+prompt. So, here's my prompt.
+
+2545
+01:32:11,852 --> 01:32:15,152
+I'm going to put in there uh messages
+
+2546
+01:32:13,852 --> 01:32:16,352
+placeholder. I don't have anything to
+
+2547
+01:32:15,152 --> 01:32:18,352
+put put in there at the moment, you
+
+2548
+01:32:16,352 --> 01:32:21,152
+know. Uh, so I'm going to put but that
+
+2549
+01:32:18,352 --> 01:32:22,352
+I'm going to call it chat history.
+
+2550
+01:32:21,152 --> 01:32:24,652
+Um,
+
+2551
+01:32:22,352 --> 01:32:26,352
+I need a session ID. So, every time I
+
+2552
+01:32:24,652 --> 01:32:30,652
+start a new program, I need to be able
+
+2553
+01:32:26,352 --> 01:32:32,252
+to uh have an a way of identifying that
+
+2554
+01:32:30,652 --> 01:32:33,952
+this
+
+2555
+01:32:32,252 --> 01:32:36,252
+that this chat
+
+2556
+01:32:33,952 --> 01:32:38,252
+is different to the last one I had. Um,
+
+2557
+01:32:36,252 --> 01:32:41,152
+and in in this case, I'm just I'm just
+
+2558
+01:32:38,252 --> 01:32:41,152
+using um
+
+2559
+01:32:42,752 --> 01:32:48,152
+I'm using uh a
+
+2560
+01:32:44,652 --> 01:32:49,852
+a UUID. Yeah, and I'm using the UUID
+
+2561
+01:32:48,152 --> 01:32:52,552
+that come uh package that comes in
+
+2562
+01:32:49,852 --> 01:32:53,752
+Python to create one.
+
+2563
+01:32:52,552 --> 01:32:56,352
+Um,
+
+2564
+01:32:53,752 --> 01:32:58,052
+so create my UUID. Um,
+
+2565
+01:32:56,352 --> 01:33:00,352
+so I'm going to store this chat history
+
+2566
+01:32:58,052 --> 01:33:02,752
+in Neo4j. So, I need a connection to my
+
+2567
+01:33:00,352 --> 01:33:02,752
+graph.
+
+2568
+01:33:02,952 --> 01:33:06,752
+Let's create Let's do that.
+
+2569
+01:33:04,852 --> 01:33:07,952
+Stick it anywhere.
+
+2570
+01:33:06,752 --> 01:33:10,552
+Um,
+
+2571
+01:33:07,952 --> 01:33:12,452
+and the way this works is is that um you
+
+2572
+01:33:10,552 --> 01:33:14,052
+have to provide you have to provide the
+
+2573
+01:33:12,452 --> 01:33:15,652
+chain with a callback function. The
+
+2574
+01:33:14,052 --> 01:33:16,552
+callback function returns the history
+
+2575
+01:33:15,652 --> 01:33:18,052
+for
+
+2576
+01:33:16,552 --> 01:33:19,552
+the chat that you've just um that you've
+
+2577
+01:33:18,052 --> 01:33:20,752
+just created.
+
+2578
+01:33:19,552 --> 01:33:22,252
+Um,
+
+2579
+01:33:20,752 --> 01:33:25,152
+so I need I I need a little callback
+
+2580
+01:33:22,252 --> 01:33:25,152
+function as well.
+
+2581
+01:33:25,352 --> 01:33:28,452
+And finally,
+
+2582
+01:33:28,752 --> 01:33:33,852
+I need
+
+2583
+01:33:30,252 --> 01:33:36,852
+to modify my chain.
+
+2584
+01:33:33,852 --> 01:33:36,852
+So, here's my chat chain.
+
+2585
+01:33:36,952 --> 01:33:41,952
+So, I need to modif Oh, so I need to
+
+2586
+01:33:40,752 --> 01:33:43,652
+Here's my chat chain, which is, you
+
+2587
+01:33:41,952 --> 01:33:46,352
+know, my prompt plus my LLM plus my
+
+2588
+01:33:43,652 --> 01:33:48,252
+output my output. And I need And I need
+
+2589
+01:33:46,352 --> 01:33:50,152
+to create um
+
+2590
+01:33:48,252 --> 01:33:51,652
+a new chain. Yeah, they're known they
+
+2591
+01:33:50,152 --> 01:33:53,252
+are known as runnables. This In this
+
+2592
+01:33:51,652 --> 01:33:55,252
+case, this is a runnable with message
+
+2593
+01:33:53,252 --> 01:33:56,654
+history. I pass it the chain that I
+
+2594
+01:33:55,252 --> 01:33:58,154
+created. That's the one I add want to
+
+2595
+01:33:56,654 --> 01:34:00,154
+add history to it.
+
+2596
+01:33:58,154 --> 01:34:01,854
+I pass it my get memory function, which
+
+2597
+01:34:00,154 --> 01:34:04,154
+is that callback that every time I call
+
+2598
+01:34:01,854 --> 01:34:05,554
+it will call the chat message history
+
+2599
+01:34:04,154 --> 01:34:06,554
+and return it to me.
+
+2600
+01:34:05,554 --> 01:34:08,554
+Um
+
+2601
+01:34:06,554 --> 01:34:09,754
+and I you know, I need to tell it
+
+2602
+01:34:08,554 --> 01:34:12,554
+where
+
+2603
+01:34:09,754 --> 01:34:15,954
+the history messages key is, right? So
+
+2604
+01:34:12,554 --> 01:34:17,754
+this is the chat history is stored in
+
+2605
+01:34:15,954 --> 01:34:19,954
+chat history in the prompt
+
+2606
+01:34:17,754 --> 01:34:23,154
+and the question I'm answering is stored
+
+2607
+01:34:19,954 --> 01:34:24,454
+as question in the prompt, right?
+
+2608
+01:34:23,154 --> 01:34:27,054
+All right.
+
+2609
+01:34:24,454 --> 01:34:28,554
+So let's just and then I'm going to make
+
+2610
+01:34:27,054 --> 01:34:31,154
+this slightly more complicated and I'm
+
+2611
+01:34:28,554 --> 01:34:31,154
+going to um
+
+2612
+01:34:31,354 --> 01:34:36,954
+so rather than just you know
+
+2613
+01:34:34,154 --> 01:34:39,454
+having this simple response print
+
+2614
+01:34:36,954 --> 01:34:40,754
+I'm going to put a loop in
+
+2615
+01:34:39,454 --> 01:34:42,054
+oh so we can have you know a
+
+2616
+01:34:40,754 --> 01:34:44,054
+conversation rather than just keep
+
+2617
+01:34:42,054 --> 01:34:45,554
+sending individual message. So what what
+
+2618
+01:34:44,054 --> 01:34:46,854
+this does it's going to give a little
+
+2619
+01:34:45,554 --> 01:34:48,654
+prompt saying you know what what do you
+
+2620
+01:34:46,854 --> 01:34:49,954
+want to ask?
+
+2621
+01:34:48,654 --> 01:34:52,354
+Every time you
+
+2622
+01:34:49,954 --> 01:34:53,654
+um ask a question it's going to
+
+2623
+01:34:52,354 --> 01:34:55,654
+call that
+
+2624
+01:34:53,654 --> 01:34:56,954
+chat that chat with message history.
+
+2625
+01:34:55,654 --> 01:34:58,354
+It's going to invoke it
+
+2626
+01:34:56,954 --> 01:34:59,654
+uh and it's going to pass that session
+
+2627
+01:34:58,354 --> 01:35:00,854
+ID.
+
+2628
+01:34:59,654 --> 01:35:05,354
+And
+
+2629
+01:35:00,854 --> 01:35:05,354
+yeah hopefully we can start to ask it oh
+
+2630
+01:35:06,154 --> 01:35:08,854
+uh what have I done here?
+
+2631
+01:35:10,554 --> 01:35:16,154
+I deleted something haven't I?
+
+2632
+01:35:13,454 --> 01:35:16,154
+What have I deleted?
+
+2633
+01:35:18,954 --> 01:35:22,354
+So well
+
+2634
+01:35:20,454 --> 01:35:24,954
+uh
+
+2635
+01:35:22,354 --> 01:35:27,154
+I think I uh accidentally deleted the
+
+2636
+01:35:24,954 --> 01:35:30,254
+output parser.
+
+2637
+01:35:27,154 --> 01:35:30,254
+There you go. Pop that in.
+
+2638
+01:35:33,354 --> 01:35:38,054
+All right. So
+
+2639
+01:35:35,554 --> 01:35:38,054
+let's just
+
+2640
+01:35:41,354 --> 01:35:46,054
+so it's wait it's waiting for me to ask
+
+2641
+01:35:43,554 --> 01:35:47,654
+it a question. Yeah. So you know and
+
+2642
+01:35:46,054 --> 01:35:49,954
+it's still this kind of like surfer dude
+
+2643
+01:35:47,654 --> 01:35:52,054
+thing so I can say you know uh you know
+
+2644
+01:35:49,954 --> 01:35:54,654
+um
+
+2645
+01:35:52,054 --> 01:35:57,654
+I'm at Watergate Bay, right? And
+
+2646
+01:35:54,654 --> 01:35:57,654
+hopefully it asks me
+
+2647
+01:35:58,754 --> 01:36:02,255
+oh hang on.
+
+2648
+01:36:00,854 --> 01:36:04,455
+I've got a load of warnings coming up.
+
+2649
+01:36:02,255 --> 01:36:05,755
+The reason I've got warnings is uh is
+
+2650
+01:36:04,455 --> 01:36:07,555
+that nodes that I'm creating for the
+
+2651
+01:36:05,755 --> 01:36:09,755
+history don't exist in the graph yet, so
+
+2652
+01:36:07,555 --> 01:36:11,755
+it's giving me a load of warnings to say
+
+2653
+01:36:09,755 --> 01:36:14,555
+um these are these are new nodes. What
+
+2654
+01:36:11,755 --> 01:36:14,555
+are you what what are you talking about?
+
+2655
+01:36:18,955 --> 01:36:21,955
+And it's also not doing anything.
+
+2656
+01:36:25,681 --> 01:36:27,701
+[snorts]
+
+2657
+01:36:34,755 --> 01:36:36,955
+Hmm.
+
+2658
+01:36:37,655 --> 01:36:43,555
+So have I done something wrong or
+
+2659
+01:36:41,555 --> 01:36:45,655
+is it just not responding because it
+
+2660
+01:36:43,555 --> 01:36:48,655
+can't respond to
+
+2661
+01:36:45,655 --> 01:36:48,655
+or has it already responded?
+
+2662
+01:36:49,255 --> 01:36:53,455
+It's just hidden in this
+
+2663
+01:36:50,855 --> 01:36:53,455
+I'm going to try that again.
+
+2664
+01:37:07,155 --> 01:37:10,255
+Okay, right. I don't I don't know what
+
+2665
+01:37:08,755 --> 01:37:12,187
+happened then, but uh
+
+2666
+01:37:10,255 --> 01:37:12,755
+I'm going to blame the internet.
+
+2667
+01:37:12,187 --> 01:37:13,555
+[snorts]
+
+2668
+01:37:12,755 --> 01:37:14,955
+Um
+
+2669
+01:37:13,555 --> 01:37:16,455
+so now now I get like, you know, right
+
+2670
+01:37:14,955 --> 01:37:17,955
+on dude, Watergate Bay is firing. So
+
+2671
+01:37:16,455 --> 01:37:20,355
+again, it's, you know, it's the it's the
+
+2672
+01:37:17,955 --> 01:37:23,055
+same thing, but um I should be able to
+
+2673
+01:37:20,355 --> 01:37:24,355
+now have a conversation where it uses
+
+2674
+01:37:23,055 --> 01:37:25,955
+the response in the prompt from the last
+
+2675
+01:37:24,355 --> 01:37:27,455
+one to say, you know,
+
+2676
+01:37:25,955 --> 01:37:29,155
+to so you know, to say, you know, where
+
+2677
+01:37:27,455 --> 01:37:30,955
+am I am I?
+
+2678
+01:37:29,155 --> 01:37:33,455
+And it should now it now knows I'm at
+
+2679
+01:37:30,955 --> 01:37:35,255
+Watergate Bay. Yeah.
+
+2680
+01:37:33,455 --> 01:37:38,355
+Because it's passing the conversation
+
+2681
+01:37:35,255 --> 01:37:41,755
+history that has been generated every
+
+2682
+01:37:38,355 --> 01:37:45,155
+time I call the LLM. It includes the
+
+2683
+01:37:41,755 --> 01:37:46,155
+conversation history within that prompt.
+
+2684
+01:37:45,155 --> 01:37:48,155
+Um
+
+2685
+01:37:46,155 --> 01:37:49,255
+and, you know, just to kind of like
+
+2686
+01:37:48,155 --> 01:37:50,655
+like
+
+2687
+01:37:49,255 --> 01:37:52,955
+again, it stores the conversation
+
+2688
+01:37:50,655 --> 01:37:55,855
+history as a graph. Yeah.
+
+2689
+01:37:52,955 --> 01:37:58,255
+And actually I can look at that graph.
+
+2690
+01:37:55,855 --> 01:37:58,255
+Um
+
+2691
+01:37:59,555 --> 01:38:03,156
+oh man.
+
+2692
+01:38:01,455 --> 01:38:05,256
+What? Oh god.
+
+2693
+01:38:03,156 --> 01:38:05,256
+Right.
+
+2694
+01:38:07,056 --> 01:38:12,957
+Some bad things have happened in here.
+
+2695
+01:38:10,556 --> 01:38:13,957
+I think it's just Okay, fine.
+
+2696
+01:38:12,957 --> 01:38:16,156
+Right okay.
+
+2697
+01:38:13,957 --> 01:38:17,756
+Right. Um so, you know, I've gone
+
+2698
+01:38:16,156 --> 01:38:19,356
+through it and it's stored that that
+
+2699
+01:38:17,756 --> 01:38:22,056
+history in a graph and it stores the
+
+2700
+01:38:19,356 --> 01:38:25,356
+history in a graph using
+
+2701
+01:38:22,056 --> 01:38:27,056
+this um com this this structure. So, it
+
+2702
+01:38:25,356 --> 01:38:29,457
+creates a session for every com
+
+2703
+01:38:27,056 --> 01:38:31,356
+conversation we start. Um sessions have
+
+2704
+01:38:29,457 --> 01:38:32,957
+messages and messages say, you know,
+
+2705
+01:38:31,356 --> 01:38:35,457
+next, next, next, next, next. And
+
+2706
+01:38:32,957 --> 01:38:37,856
+actually, if we look at that that graph,
+
+2707
+01:38:35,457 --> 01:38:39,256
+so we can see
+
+2708
+01:38:37,856 --> 01:38:40,356
+uh
+
+2709
+01:38:39,256 --> 01:38:42,356
+so
+
+2710
+01:38:40,356 --> 01:38:44,356
+this is the session.
+
+2711
+01:38:42,356 --> 01:38:47,356
+Make it a different colour.
+
+2712
+01:38:44,356 --> 01:38:47,356
+These are the messages.
+
+2713
+01:38:47,556 --> 01:38:51,156
+So, we can see this the last message of
+
+2714
+01:38:49,356 --> 01:38:53,957
+that session session was the AI
+
+2715
+01:38:51,156 --> 01:38:56,356
+responding with Europe Watergate Bay
+
+2716
+01:38:53,957 --> 01:38:58,356
+and then you know start starting with
+
+2717
+01:38:56,356 --> 01:39:00,556
+you know
+
+2718
+01:38:58,356 --> 01:39:02,356
+I'm human, blah blah blah blah blah.
+
+2719
+01:39:00,556 --> 01:39:04,656
+Yeah.
+
+2720
+01:39:02,356 --> 01:39:06,756
+Yeah. So, we end up with a history a
+
+2721
+01:39:04,656 --> 01:39:10,656
+history story within that graph.
+
+2722
+01:39:06,756 --> 01:39:10,656
+>> That um relationship always
+
+2723
+01:39:14,156 --> 01:39:17,256
+>> I mean, you you can change it to be
+
+2724
+01:39:15,556 --> 01:39:19,556
+whatever you want it to be. I think it's
+
+2725
+01:39:17,256 --> 01:39:21,156
+probably the best way to put it. Um
+
+2726
+01:39:19,556 --> 01:39:23,256
+the reason this structure looks like
+
+2727
+01:39:21,156 --> 01:39:24,457
+this is is that um
+
+2728
+01:39:23,256 --> 01:39:26,457
+you know like
+
+2729
+01:39:24,457 --> 01:39:28,656
+typically you wouldn't pass the whole
+
+2730
+01:39:26,457 --> 01:39:30,856
+message history, yeah? You may pass the
+
+2731
+01:39:28,656 --> 01:39:32,957
+last I don't know, three,
+
+2732
+01:39:30,856 --> 01:39:35,156
+yeah? Or actually what you might might
+
+2733
+01:39:32,957 --> 01:39:37,156
+might want to do summarize it.
+
+2734
+01:39:35,156 --> 01:39:39,556
+Yeah? So, actually, you know, create a
+
+2735
+01:39:37,156 --> 01:39:41,556
+summary of that message history and then
+
+2736
+01:39:39,556 --> 01:39:42,457
+and then summarize it.
+
+2737
+01:39:41,556 --> 01:39:44,957
+All right.
+
+2738
+01:39:42,457 --> 01:39:46,457
+Um so, the rest of this workshop um had
+
+2739
+01:39:44,957 --> 01:39:48,356
+we not had we started on time, we'd
+
+2740
+01:39:46,457 --> 01:39:50,856
+start to look at look at agents and how
+
+2741
+01:39:48,356 --> 01:39:51,856
+we use the vector indexes and the graph
+
+2742
+01:39:50,856 --> 01:39:53,756
+that we
+
+2743
+01:39:51,856 --> 01:39:58,156
+that we created for that unstructured
+
+2744
+01:39:53,756 --> 01:40:01,156
+data um to incorporate that into the
+
+2745
+01:39:58,156 --> 01:40:03,756
+prompts that we send to our LLM. Yeah?
+
+2746
+01:40:01,156 --> 01:40:05,658
+Um but we are about out of time.
+
+2747
+01:40:03,756 --> 01:40:08,458
+So, I just wanted
+
+2748
+01:40:05,658 --> 01:40:10,558
+like finish with a couple of slides
+
+2749
+01:40:08,458 --> 01:40:11,358
+and answer any questions.
+
+2750
+01:40:10,558 --> 01:40:13,658
+So like
+
+2751
+01:40:11,358 --> 01:40:16,458
+the first one is just just a like a
+
+2752
+01:40:13,658 --> 01:40:18,058
+point of note, like you and this is your
+
+2753
+01:40:16,458 --> 01:40:19,558
+workshop. This is your content. You can
+
+2754
+01:40:18,058 --> 01:40:20,658
+do it and take it home. Do whatever you
+
+2755
+01:40:19,558 --> 01:40:22,358
+want to do with it. I'm not going to
+
+2756
+01:40:20,658 --> 01:40:24,658
+take it off you. It's yours forever.
+
+2757
+01:40:22,358 --> 01:40:25,958
+Yeah, please, you know, go ahead finish.
+
+2758
+01:40:24,658 --> 01:40:29,958
+Um but the other the other point tonight
+
+2759
+01:40:25,958 --> 01:40:32,958
+is that is that this this workshop um is
+
+2760
+01:40:29,958 --> 01:40:35,558
+a um a sort of like an abridged version
+
+2761
+01:40:32,958 --> 01:40:37,758
+of courses that exist on Neo4j's Graph
+
+2762
+01:40:35,558 --> 01:40:39,558
+Academy platform, right? This is, and I
+
+2763
+01:40:37,758 --> 01:40:42,358
+do mean it, completely free. The only
+
+2764
+01:40:39,558 --> 01:40:44,558
+thing you have to do is sign up, right?
+
+2765
+01:40:42,358 --> 01:40:46,258
+Uh yeah, but you know, no nobody's going
+
+2766
+01:40:44,558 --> 01:40:47,358
+to spam you with emails if you say you
+
+2767
+01:40:46,258 --> 01:40:48,558
+don't want them.
+
+2768
+01:40:47,358 --> 01:40:50,158
+They will if you say you don't want
+
+2769
+01:40:48,558 --> 01:40:52,358
+them. You do want them.
+
+2770
+01:40:50,158 --> 01:40:54,158
+Yeah. Um but yeah, it's completely free
+
+2771
+01:40:52,358 --> 01:40:57,458
+and you'll find lots of kind of courses
+
+2772
+01:40:54,158 --> 01:40:59,258
+about uh about Neo4j and about uh and
+
+2773
+01:40:57,458 --> 01:41:01,858
+there are a lot of courses about using
+
+2774
+01:40:59,258 --> 01:41:04,258
+generic generative AI with graphs. Yeah.
+
+2775
+01:41:01,858 --> 01:41:07,558
+This has been the tester. Yeah.
+
+2776
+01:41:04,258 --> 01:41:09,058
+Uh but like I say, this this course
+
+2777
+01:41:07,558 --> 01:41:11,858
+is yours.
+
+2778
+01:41:09,058 --> 01:41:13,858
+You can have it forever and continue on.
+
+2779
+01:41:11,858 --> 01:41:16,458
+But yeah, um I'm I've got five minutes
+
+2780
+01:41:13,858 --> 01:41:19,558
+for any questions or thoughts or
+
+2781
+01:41:16,458 --> 01:41:19,558
+things you want to shout at me about.
+
+2782
+01:41:23,258 --> 01:41:28,058
+Uh so the the
+
+2783
+01:41:26,058 --> 01:41:31,358
+the the the question was does the Git
+
+2784
+01:41:28,058 --> 01:41:33,058
+Git Git Pod workspace persist? Uh yes.
+
+2785
+01:41:31,358 --> 01:41:35,658
+If you don't use it, it's going to shut
+
+2786
+01:41:33,058 --> 01:41:38,458
+it down and make it inactive. Um
+
+2787
+01:41:35,658 --> 01:41:40,458
+uh but yeah, what what what you can do
+
+2788
+01:41:38,458 --> 01:41:41,958
+is you can just fork that repo and then
+
+2789
+01:41:40,458 --> 01:41:43,558
+just commit that
+
+2790
+01:41:41,958 --> 01:41:45,158
+those um
+
+2791
+01:41:43,558 --> 01:41:46,758
+the changes that you've made to that
+
+2792
+01:41:45,158 --> 01:41:48,658
+from that repo to your own
+
+2793
+01:41:46,758 --> 01:41:50,458
+repo.
+
+2794
+01:41:48,658 --> 01:41:52,158
+Yeah. But you will find there's um if
+
+2795
+01:41:50,458 --> 01:41:53,058
+you look in the repo, all the solutions,
+
+2796
+01:41:52,158 --> 01:41:54,358
+I'm sure you've seen it, there's a
+
+2797
+01:41:53,058 --> 01:41:55,758
+solutions folder. You know, all the
+
+2798
+01:41:54,358 --> 01:41:57,958
+codes there for you anyway, so you know,
+
+2799
+01:41:55,758 --> 01:41:59,758
+if you find you you've lost your code,
+
+2800
+01:41:57,958 --> 01:42:02,758
+it's no difference to the solutions code
+
+2801
+01:41:59,758 --> 01:42:02,758
+in there in there.
+
+2802
+01:42:04,858 --> 01:42:08,559
+Any any questions, thoughts?
+
+2803
+01:42:10,059 --> 01:42:12,659
+No?
+
+2804
+01:42:11,259 --> 01:42:14,059
+All right.
+
+2805
+01:42:12,659 --> 01:42:15,359
+It's been a pleasure talking to you.
+
+2806
+01:42:14,059 --> 01:42:18,159
+I've enjoyed it very much. I'll be here
+
+2807
+01:42:15,359 --> 01:42:20,059
+for at least the next four minutes.
+
+2808
+01:42:18,159 --> 01:42:22,659
+Uh come and chat.
+
+2809
+01:42:20,059 --> 01:42:24,959
+Um if you want to win a drone,
+
+2810
+01:42:22,659 --> 01:42:27,859
+you come to the NFJ booth,
+
+2811
+01:42:24,959 --> 01:42:27,859
+register yourself.
+
+2812
+01:42:28,859 --> 01:42:32,486
+All right.
+
+2813
+01:42:30,259 --> 01:42:34,506
+Cool cool cool. Thank you very much.
+
+2814
+01:42:32,486 --> 01:42:34,506
+[applause]
+

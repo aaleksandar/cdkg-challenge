@@ -5745,5 +5745,44 @@
         "etl"
       ]
     }
+  },
+  {
+    "filename": "GenAI Beyond Chat with RAG, Knowledge Graphs and Python.txt",
+    "entities": {
+      "tag": [
+        "agents",
+        "ada 2",
+        "character text splitter",
+        "chatgpt",
+        "chunking",
+        "claude",
+        "clip",
+        "cypher",
+        "embeddings",
+        "generative ai",
+        "github",
+        "gitpod",
+        "gpt-4",
+        "graph academy",
+        "graph databases",
+        "grounding",
+        "json",
+        "knowledge graphs",
+        "langchain",
+        "large language models",
+        "neo4j",
+        "neo4j vector",
+        "openai",
+        "openai playground",
+        "prompt templates",
+        "prompting",
+        "python",
+        "retrieval augmented generation",
+        "runnables",
+        "semantic search",
+        "vector indexing",
+        "vs code"
+      ]
+    }
   }
 ]
